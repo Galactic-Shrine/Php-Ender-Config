@@ -33,8 +33,7 @@ configuration file paths or plugin-provided PHP config from untrusted users.
 File storage does not provide cross-process locking for database-like concurrent
 writes; consider a transactional backend for that use case.
 
-Doctrine/DB support will be provided by a separate future package and is **not
-included** here.
+Doctrine DBAL and its document store are available in the independent ender/doctrine-dbal package. The ender/storage-config bridge connects versioned stores to this configuration contract; neither is a required dependency of this component.
 
 ### Alpha.11 optional versioned storage
 
