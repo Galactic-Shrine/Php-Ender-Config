@@ -1,7 +1,13 @@
-<?php
-
-declare(strict_types=1);
-
+<?php declare(strict_types=1);
+/*
+ * This file is part of Ender\Config.
+ *
+ * Copyright (c) Galactic-Shrine <support@galactic-shrine.com> and Contributors
+ *
+ * For the full copyright and license information, please view the LICENSE
+ * file that was distributed with this source code.
+ *
+ */
 namespace GalacticShrine\Ender\Config\Storage;
 
 use DOMDocument;
@@ -9,14 +15,21 @@ use DOMElement;
 use GalacticShrine\Ender\Config\Exception\ConfigException;
 use JsonException;
 
-/** Internal serialization for data-only configurations. */
-final class ConfigFileCodec
-{
-    public static function decode(string $path, string $content): array
-    {
+/** 
+ * Internal serialization for data-only configurations.
+ * 
+ * Sérialisation interne pour les configurations de données uniquement.
+ */
+final class ConfigFileCodec {
+
+    public static function decode(string $path, string $content): array {
+
         $extension = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+
         try {
+
             $values = match ($extension) {
+
                 'json' => json_decode($content, true, 512, JSON_THROW_ON_ERROR),
                 'php' => self::readPhp($path),
                 'yaml', 'yml' => self::readYaml($content),
@@ -24,19 +37,26 @@ final class ConfigFileCodec
                 default => throw new ConfigException(sprintf('Unsupported configuration format: %s', $extension)),
             };
         } catch (JsonException $exception) {
+
             throw new ConfigException(sprintf('Invalid JSON configuration: %s', $path), 0, $exception);
         }
+
         if (!is_array($values)) {
+
             throw new ConfigException('Configuration root must be an associative array.');
         }
+
         return $values;
     }
 
-    public static function encode(string $path, array $values): string
-    {
+    public static function encode(string $path, array $values): string {
+
         $extension = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+
         try {
+
             return match ($extension) {
+
                 'json' => json_encode($values, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n",
                 'php' => "<?php\n\ndeclare(strict_types=1);\n\nreturn " . var_export($values, true) . ";\n",
                 'yaml', 'yml' => self::writeYaml($values),
@@ -44,85 +64,117 @@ final class ConfigFileCodec
                 default => throw new ConfigException(sprintf('Unsupported configuration format: %s', $extension)),
             };
         } catch (JsonException $exception) {
+
             throw new ConfigException('Unable to serialize configuration as JSON.', 0, $exception);
         }
     }
 
-    private static function readPhp(string $path): mixed
-    {
+    private static function readPhp(string $path): mixed {
+
         // PHP configuration is executable: only load files controlled by the operator.
+        // La configuration PHP est exécutable : ne chargez que les fichiers contrôlés par l'opérateur.
         return (static fn (): mixed => require $path)();
     }
 
-    private static function readYaml(string $content): mixed
-    {
+    private static function readYaml(string $content): mixed {
+
         if (!function_exists('yaml_parse')) {
+
             throw new ConfigException('YAML requires the optional ext-yaml PHP extension.');
         }
+
         $data = yaml_parse($content);
+
         if ($data === false) {
+
             throw new ConfigException('Invalid YAML configuration.');
         }
+
         return $data;
     }
 
-    private static function writeYaml(array $values): string
-    {
+    private static function writeYaml(array $values): string {
+
         if (!function_exists('yaml_emit')) {
+
             throw new ConfigException('YAML requires the optional ext-yaml PHP extension.');
         }
+
         $yaml = yaml_emit($values, YAML_UTF8_ENCODING);
+
         if (!is_string($yaml)) {
+
             throw new ConfigException('Failed to serialize YAML configuration.');
         }
+
         return $yaml;
     }
 
-    private static function readXml(string $content, string $path): array
-    {
+    private static function readXml(string $content, string $path): array {
+
         $document = self::readDocument($content, $path);
         $root = $document->documentElement;
+
         if ($root === null || $root->tagName !== 'configuration') {
+
             throw new ConfigException(sprintf('Expected <configuration> XML root in %s', $path));
         }
+
         return self::readEntries($root);
     }
 
-    private static function readDocument(string $content, string $path): DOMDocument
-    {
+    private static function readDocument(string $content, string $path): DOMDocument {
+
         if (!class_exists(DOMDocument::class)) {
+
             throw new ConfigException('XML configuration requires the optional ext-dom PHP extension.');
         }
+
         $previous = libxml_use_internal_errors(true);
+
         try {
+
             $document = new DOMDocument('1.0', 'UTF-8');
+
             if (!$document->loadXML($content, LIBXML_NONET | LIBXML_NOBLANKS) || $document->doctype !== null) {
+
                 throw new ConfigException(sprintf('Malformed or unsafe XML configuration: %s', $path));
             }
+
             return $document;
         } finally {
+
             libxml_clear_errors();
             libxml_use_internal_errors($previous);
         }
     }
 
-    private static function readEntries(DOMElement $parent): array
-    {
+    private static function readEntries(DOMElement $parent): array {
+
         $values = [];
         foreach ($parent->childNodes as $child) {
+
             if (!$child instanceof DOMElement) {
+
                 continue;
             }
+
             if ($child->tagName !== 'entry' || !$child->hasAttribute('key') || !$child->hasAttribute('type')) {
+
                 throw new ConfigException('XML configuration entries require key and type attributes.');
             }
+
             $key = $child->getAttribute('key');
+
             if (array_key_exists($key, $values)) {
+
                 throw new ConfigException(sprintf('Duplicate XML configuration key: %s', $key));
             }
+
             $type = $child->getAttribute('type');
             $string = $child->textContent;
             $values[$key] = match ($type) {
+
                 'array' => self::readEntries($child),
                 'string' => $string,
                 'integer' => filter_var($string, FILTER_VALIDATE_INT, FILTER_NULL_ON_FAILURE) ?? throw new ConfigException('Invalid XML integer value.'),
@@ -135,28 +187,34 @@ final class ConfigFileCodec
                 default => throw new ConfigException(sprintf('Unsupported XML configuration value type: %s', $type)),
             };
         }
+
         return $values;
     }
 
-    private static function writeXml(array $values): string
-    {
+    private static function writeXml(array $values): string {
+
         if (!class_exists(DOMDocument::class)) {
+
             throw new ConfigException('XML configuration requires the optional ext-dom PHP extension.');
         }
+
         $document = new DOMDocument('1.0', 'UTF-8');
         $document->formatOutput = true;
         $root = $document->createElement('configuration');
         $document->appendChild($root);
         self::appendEntries($document, $root, $values);
+
         return $document->saveXML() ?: throw new ConfigException('Unable to serialize XML configuration.');
     }
 
-    private static function appendEntries(DOMDocument $document, DOMElement $parent, array $values): void
-    {
+    private static function appendEntries(DOMDocument $document, DOMElement $parent, array $values): void {
+
         foreach ($values as $key => $value) {
+
             $element = $document->createElement('entry');
             $element->setAttribute('key', (string) $key);
             $type = match (true) {
+
                 is_array($value) => 'array',
                 is_string($value) => 'string',
                 is_int($value) => 'integer',
@@ -165,12 +223,17 @@ final class ConfigFileCodec
                 $value === null => 'null',
                 default => throw new ConfigException('Unsupported configuration value.'),
             };
+
             $element->setAttribute('type', $type);
+
             if (is_array($value)) {
+
                 self::appendEntries($document, $element, $value);
             } elseif ($value !== null) {
+
                 $element->appendChild($document->createTextNode(is_bool($value) ? ($value ? 'true' : 'false') : (string) $value));
             }
+            
             $parent->appendChild($element);
         }
     }

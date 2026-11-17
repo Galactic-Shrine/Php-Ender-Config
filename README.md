@@ -35,3 +35,7 @@ writes; consider a transactional backend for that use case.
 
 Doctrine/DB support will be provided by a separate future package and is **not
 included** here.
+
+### Alpha.11 optional versioned storage
+
+The independent `ender/storage-config` bridge now adapts `ender/storage` (SQLite, JSON, MySQL, YAML) to this configuration contract, with stale-write rejection. Existing file/memory stores remain supported. This does not add an ORM or a required storage dependency to `ender/config`.
