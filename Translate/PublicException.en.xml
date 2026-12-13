@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">A configuration file path is required.</text>
+  <text key="ender.config.file_unreadable">The configuration file cannot be read.</text>
+  <text key="ender.config.read_failed">The configuration could not be read.</text>
+  <text key="ender.config.directory_unwritable">The configuration directory is not writable.</text>
+  <text key="ender.config.temporary_create_failed">The temporary configuration file could not be created.</text>
+  <text key="ender.config.temporary_write_failed">The temporary configuration file could not be written.</text>
+  <text key="ender.config.replace_failed">The configuration file could not be replaced.</text>
+  <text key="ender.config.format_unsupported">This configuration format is unsupported.</text>
+  <text key="ender.config.json_invalid">The JSON configuration is invalid.</text>
+  <text key="ender.config.root_invalid">The configuration must contain a mapping at its root.</text>
+  <text key="ender.config.json_encode_failed">The configuration could not be encoded as JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration requires the PHP YAML extension.</text>
+  <text key="ender.config.yaml_invalid">The YAML configuration is invalid.</text>
+  <text key="ender.config.yaml_encode_failed">The configuration could not be encoded as YAML.</text>
+  <text key="ender.config.xml_root_invalid">The XML configuration has an invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration requires the PHP DOM extension.</text>
+  <text key="ender.config.xml_invalid">The XML configuration is invalid or unsafe.</text>
+  <text key="ender.config.xml_attributes_missing">An XML configuration entry is missing required attributes.</text>
+  <text key="ender.config.xml_duplicate">The XML configuration contains a duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">An XML configuration integer is invalid.</text>
+  <text key="ender.config.xml_float_invalid">An XML configuration decimal is invalid.</text>
+  <text key="ender.config.xml_boolean_invalid">An XML configuration boolean is invalid.</text>
+  <text key="ender.config.xml_type_unsupported">An XML configuration type is unsupported.</text>
+  <text key="ender.config.xml_encode_failed">The configuration could not be encoded as XML.</text>
+  <text key="ender.config.value_unsupported">A configuration value is unsupported.</text>
+  <text key="ender.config.path_invalid">The configuration path is invalid.</text>
+  <text key="ender.config.values_invalid">The configuration contains an unsupported value type.</text>
+</translations>

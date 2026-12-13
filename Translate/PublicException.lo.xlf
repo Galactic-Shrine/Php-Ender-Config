@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>ການຄຸ້ມຄອງການຄຸ້ມຄອງການຄຸ້ມຄອງ.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>ລະຫັດການ Configuration ແມ່ນບໍ່ໄດ້ຖືກນໍາໃຊ້.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດໄດ້ຮັບການອ່ານ.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>ລະຫັດການ configuration ແມ່ນບໍ່ໄດ້ຖືກນໍາໃຊ້.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>ລະຫັດການອອກແບບ temporary ແມ່ນບໍ່ສາມາດອອກແບບ.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>ລະຫັດການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນ.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>ລະຫັດການ configuration ແມ່ນບໍ່ສາມາດເລືອກເອົາ.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>ການອອກແບບການອອກແບບນີ້ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>ລະຫັດການ JSON ແມ່ນ invalid.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>ການຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າ</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ JSON.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>ການຄຸ້ມຄອງ YAML ມີຄວາມຕ້ອງການການພັດທະນາ PHP YAML.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>ການຄຸ້ມຄອງ YAML ແມ່ນ invalid.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ YAML.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>ການຄຸ້ມຄອງ XML ແມ່ນມີອຸປະກອນ root invalid.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>ການອອກແບບ XML ມີຄວາມຕ້ອງການການອອກແບບ PHP DOM.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>ການຄຸ້ມຄອງ XML ແມ່ນບໍ່ມີຄຸນນະພາບແລະບໍ່ມີຄຸນນະພາບ</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>ລະຫັດ QR XML ແມ່ນບໍ່ມີອຸປະກອນທີ່ຕ້ອງການ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>ລະຫັດ QR XML ແມ່ນຖືກນໍາໃຊ້ໂດຍບໍ່ມີ duplicate key.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>ປະເພດການ cấu hình XML ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>ລະຫັດ QR ແມ່ນບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ XML.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ລະຫັດການ configuration ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>ການຝຶກອົບຮົມການຝຶກອົບຮົມແມ່ນ invalid.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>ລະຫັດ QR ມີປະເພດທີ່ບໍ່ມີປະເພດທີ່ບໍ່ມີປະເພດ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

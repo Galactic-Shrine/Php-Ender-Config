@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Potrebna je pot nastavitvene datoteke.</text>
+  <text key="ender.config.file_unreadable">Nastavitvene datoteke ni moč prebrati.</text>
+  <text key="ender.config.read_failed">Nastavitve ni bilo moč prebrati.</text>
+  <text key="ender.config.directory_unwritable">Imenik nastavitev ni zapisljiv.</text>
+  <text key="ender.config.temporary_create_failed">Začasna nastavitvena datoteka ni bila ustvarjena.</text>
+  <text key="ender.config.temporary_write_failed">Začasna nastavitvena datoteka ni mogla biti zapisana.</text>
+  <text key="ender.config.replace_failed">Nastavitvene datoteke ni bilo moč zamenjati.</text>
+  <text key="ender.config.format_unsupported">Ta nastavitvena oblika ni podprta.</text>
+  <text key="ender.config.json_invalid">Nastavitve JSON so neveljavne.</text>
+  <text key="ender.config.root_invalid">Konfiguracija mora vsebovati kartiranje na korenu.</text>
+  <text key="ender.config.json_encode_failed">Nastavitve ni bilo mogoče kodirati kot JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiguracija zahteva PJZ YAML razširitev.</text>
+  <text key="ender.config.yaml_invalid">Nastavitve YAML so neveljavne.</text>
+  <text key="ender.config.yaml_encode_failed">Nastavitve ni bilo mogoče kodirati kot YAML.</text>
+  <text key="ender.config.xml_root_invalid">Nastavitev XML ima neveljaven korenski element.</text>
+  <text key="ender.config.xml_extension_missing">Nastavitev XML zahteva pripono PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Nastavitev XML je neveljavna ali nevarna.</text>
+  <text key="ender.config.xml_attributes_missing">Vnos XML ni potreben.</text>
+  <text key="ender.config.xml_duplicate">Nastavitev XML vsebuje podvojen ključ.</text>
+  <text key="ender.config.xml_integer_invalid">Nastavitev XML je neveljavna.</text>
+  <text key="ender.config.xml_float_invalid">Decimalna nastavitev XML je neveljavna.</text>
+  <text key="ender.config.xml_boolean_invalid">Nastavitev XML je neveljavna.</text>
+  <text key="ender.config.xml_type_unsupported">Vrsta nastavitve XML ni podprta.</text>
+  <text key="ender.config.xml_encode_failed">Nastavitve ni bilo moč kodirati kot XML.</text>
+  <text key="ender.config.value_unsupported">Nastavitvena vrednost ni podprta.</text>
+  <text key="ender.config.path_invalid">Nastavitvena pot je neveljavna.</text>
+  <text key="ender.config.values_invalid">Nastavitve vsebujejo nepodprto vrsto vrednosti.</text>
+</translations>

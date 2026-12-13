@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Potrzebna jest ścieżka pliku konfiguracyjnego.</text>
+  <text key="ender.config.file_unreadable">Plik konfiguracyjny nie może być odczytany.</text>
+  <text key="ender.config.read_failed">Konfiguracja nie mogła być odczytana.</text>
+  <text key="ender.config.directory_unwritable">Katalog konfiguracyjny nie jest zapisywalny.</text>
+  <text key="ender.config.temporary_create_failed">Tymczasowy plik konfiguracyjny nie mógł zostać utworzony.</text>
+  <text key="ender.config.temporary_write_failed">Tymczasowy plik konfiguracyjny nie mógł być napisany.</text>
+  <text key="ender.config.replace_failed">Plik konfiguracyjny nie mógł zostać zastąpiony.</text>
+  <text key="ender.config.format_unsupported">Ten format konfiguracyjny nie jest obsługiwany.</text>
+  <text key="ender.config.json_invalid">Konfiguracja JSON jest niepoprawna.</text>
+  <text key="ender.config.root_invalid">Konfiguracja musi zawierać mapowanie u źródła.</text>
+  <text key="ender.config.json_encode_failed">Konfiguracja nie mogła być zakodowana jako JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Konfiguracja YAML wymaga rozszerzenia PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Konfiguracja YAML jest nieprawidłowa.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguracja nie mogła być kodowana jako YAML.</text>
+  <text key="ender.config.xml_root_invalid">Konfiguracja XML ma nieprawidłowy element root.</text>
+  <text key="ender.config.xml_extension_missing">Konfiguracja XML wymaga rozszerzenia PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Konfiguracja XML jest nieprawidłowa lub niebezpieczna.</text>
+  <text key="ender.config.xml_attributes_missing">Brak wymaganych atrybutów w konfiguracji XML.</text>
+  <text key="ender.config.xml_duplicate">Konfiguracja XML zawiera duplikat klucza.</text>
+  <text key="ender.config.xml_integer_invalid">Liczba całkowita konfiguracji XML jest nieprawidłowa.</text>
+  <text key="ender.config.xml_float_invalid">Uszkodzenie dziesiętne konfiguracji XML jest nieprawidłowe.</text>
+  <text key="ender.config.xml_boolean_invalid">Boolean konfiguracji XML jest nieprawidłowy.</text>
+  <text key="ender.config.xml_type_unsupported">Typ konfiguracji XML nie jest obsługiwany.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguracja nie mogła być zakodowana jako XML.</text>
+  <text key="ender.config.value_unsupported">Wartość konfiguracyjna nie jest obsługiwana.</text>
+  <text key="ender.config.path_invalid">Ścieżka konfiguracyjna jest nieprawidłowa.</text>
+  <text key="ender.config.values_invalid">Konfiguracja zawiera nieobsługiwany typ wartości.</text>
+</translations>

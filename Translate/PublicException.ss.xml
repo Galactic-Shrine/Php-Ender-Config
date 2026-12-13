@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Kuhlolwe kulungile nge-File Path.</text>
+  <text key="ender.config.file_unreadable">Ngena ngemvume nge-configuration file.</text>
+  <text key="ender.config.read_failed">Ngena ngemvume nge-configuration.</text>
+  <text key="ender.config.directory_unwritable">Kuhlolwe kulungile nge-configuration directory.</text>
+  <text key="ender.config.temporary_create_failed">Kuhlolwe kulungile nge-FSU.</text>
+  <text key="ender.config.temporary_write_failed">Ngena ngemvume nge-file ngempumelelo.</text>
+  <text key="ender.config.replace_failed">Ngena ngemvume nge-configuration file.</text>
+  <text key="ender.config.format_unsupported">Ngena ngemvume nge-configuration format.</text>
+  <text key="ender.config.json_invalid">Ngena ngemvume nge-JSON.</text>
+  <text key="ender.config.root_invalid">Ngena ngemvume kuqala kuqala kuqala</text>
+  <text key="ender.config.json_encode_failed">Ngena ngemvume ku-JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Ngena ngemvume ku-YAML ku-PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Ngena ngemvume nge-YAML.</text>
+  <text key="ender.config.yaml_encode_failed">Ngena ngemvume ku-YAML.</text>
+  <text key="ender.config.xml_root_invalid">I-XML lokukhipha i-invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">Ngena ngemvume ku-XML ku-PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Ngena ngemvume nge-XML isikhumba noma isikhumba.</text>
+  <text key="ender.config.xml_attributes_missing">Ngena ngemvume ye-XML ngena ngemvume ye-XML ngena ngemvume ye-XML.</text>
+  <text key="ender.config.xml_duplicate">Ngena ngemvume ku-XML ayikwazi ku-Duplicate Key.</text>
+  <text key="ender.config.xml_integer_invalid">Ngena ngemvume nge-XML isikhumba.</text>
+  <text key="ender.config.xml_float_invalid">Ngena ngemvume nge-XML ye-Decimal ye-XML ye-Decimal ye-Decimal ye-XML ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-Decimal ye-</text>
+  <text key="ender.config.xml_boolean_invalid">Ngena ngemvume nge-XML configuration boolean.</text>
+  <text key="ender.config.xml_type_unsupported">Ngena ngemvume nge-XML ngenyanga.</text>
+  <text key="ender.config.xml_encode_failed">Kuhlolwe kulungile nge XML.</text>
+  <text key="ender.config.value_unsupported">Ngena ngemvume nge-configuration value.</text>
+  <text key="ender.config.path_invalid">Uhlobo lokukhipha lokukhipha.</text>
+  <text key="ender.config.values_invalid">Ngena ngemvume kuqala kuqala kuqala kuqala kuqala</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">ஒரு configuration file path தேவைப்படுகிறது.</text>
+  <text key="ender.config.file_unreadable">Configuration file என்பதன் விரிவாக்கம் கிடையாது.</text>
+  <text key="ender.config.read_failed">Configuration எழுத முடியாது.</text>
+  <text key="ender.config.directory_unwritable">Configuration directory எழுத முடியாது.</text>
+  <text key="ender.config.temporary_create_failed">The temporary configuration file could not be created என்பார்கள்.</text>
+  <text key="ender.config.temporary_write_failed">The temporary configuration file could not be written என்பார்கள்.</text>
+  <text key="ender.config.replace_failed">Configuration file மாற்ற முடியாது.</text>
+  <text key="ender.config.format_unsupported">இந்த அமைப்பு வடிவமைப்பு ஆதரவு இல்லை.</text>
+  <text key="ender.config.json_invalid">JSON கட்டமைப்பு தவறானது.</text>
+  <text key="ender.config.root_invalid">The configuration must contain a maping at its root என்பார்கள்.</text>
+  <text key="ender.config.json_encode_failed">அமைப்பு JSON என குறியீடு செய்ய முடியாது.</text>
+  <text key="ender.config.yaml_extension_missing">YAML கட்டமைப்பு PHP YAML நீட்டிப்பு தேவைப்படுகிறது.</text>
+  <text key="ender.config.yaml_invalid">YAML கட்டமைப்பு தவறானது.</text>
+  <text key="ender.config.yaml_encode_failed">கட்டமைப்பு YAML என குறியீடு செய்ய முடியாது.</text>
+  <text key="ender.config.xml_root_invalid">XML கட்டமைப்பு ஒரு தவறான ரோட் அம்சம் உள்ளது.</text>
+  <text key="ender.config.xml_extension_missing">XML கட்டமைப்பு PHP DOM நீட்டிப்பு தேவை.</text>
+  <text key="ender.config.xml_invalid">XML அமைப்பு தவறான அல்லது பாதுகாப்பானது.</text>
+  <text key="ender.config.xml_attributes_missing">ஒரு XML கட்டமைப்பு நுழைவு தேவையான அம்சங்கள் இழக்கப்படுகிறது.</text>
+  <text key="ender.config.xml_duplicate">XML கட்டமைப்பு ஒரு duplicate key உள்ளது.</text>
+  <text key="ender.config.xml_integer_invalid">ஒரு XML கட்டமைப்பு முழுவதும் தவறானது.</text>
+  <text key="ender.config.xml_float_invalid">XML Configuration Decimal என்பதன் விரிவாக்கம் தவறானது.</text>
+  <text key="ender.config.xml_boolean_invalid">ஒரு XML configuration boolean தவறானது.</text>
+  <text key="ender.config.xml_type_unsupported">ஒரு XML கட்டமைப்பு வகை ஆதரவு இல்லை.</text>
+  <text key="ender.config.xml_encode_failed">கட்டமைப்பு XML என குறியீடு செய்ய முடியாது.</text>
+  <text key="ender.config.value_unsupported">ஒரு configuration value is not supported என்பார்கள்.</text>
+  <text key="ender.config.path_invalid">கட்டமைப்பு வழி தவறானது.</text>
+  <text key="ender.config.values_invalid">The configuration contains an unsupported value type என்பதன் சுருக்கமாகும்.</text>
+</translations>

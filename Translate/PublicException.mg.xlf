@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Mila ny fametrahana ny rakitra lalana.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Ny rakitra fananganana dia tsy azo jerena.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Tsy afaka mamaky ny fametrahana ny fametrahana.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Ny fametrahana ny fametrahana dia tsy azo jerena.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Tsy afaka mamorona ny rakitra fananganana tahirin-kevitra.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Ny rakitra fananganana tahirin-kevitra dia tsy azo jerena.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Ny rakitra fametrahana dia tsy azo jerena.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>Ity endriky ny fametrahana ity dia tsy voatery.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>Ny fametrahana ny JSON dia tsy azo atao.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Ny fametrahana dia tsy maintsy misy ny mapping ao amin&#x27;ny ranomasina.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Ny fametrahana dia tsy afaka ny fametrahana toy ny JSON.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>Ny fametrahana YAML dia mila ny fametrahana PHP YAML.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>Ny fametrahana ny YAML dia tsy mety.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>Ny fametrahana dia tsy afaka ny fametrahana toy ny YAML.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>Ny fametrahana XML dia manana ny rakitra voafetra.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>Ny fametrahana XML dia mila ny fametrahana PHP DOM.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>Ny fametrahana XML dia tsy azo antoka na tsy azo antoka.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>Ny famantarana XML dia tsy misy ny antony ilaina.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>Ny fametrahana XML dia ahitana ny fanalahidy faharoa.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>Ny fametrahana ny XML dia tsy azo atao.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>Ny fametrahana XML dia tsy azo atao.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>Ny XML configuration boolean dia tsy azo atao.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>Ny endriky ny fametrahana XML dia tsy voatery.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>Ny fametrahana dia tsy afaka ny fametrahana amin&#x27;ny XML.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Ny valin&#x27;ny fametrahana dia tsy voatery.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>Ny lalana fananganana dia tsy misy.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>Ny fametrahana dia ahitana karazana vola tsy voatery.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

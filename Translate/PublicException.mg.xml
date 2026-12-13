@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Mila ny fametrahana ny rakitra lalana.</text>
+  <text key="ender.config.file_unreadable">Ny rakitra fananganana dia tsy azo jerena.</text>
+  <text key="ender.config.read_failed">Tsy afaka mamaky ny fametrahana ny fametrahana.</text>
+  <text key="ender.config.directory_unwritable">Ny fametrahana ny fametrahana dia tsy azo jerena.</text>
+  <text key="ender.config.temporary_create_failed">Tsy afaka mamorona ny rakitra fananganana tahirin-kevitra.</text>
+  <text key="ender.config.temporary_write_failed">Ny rakitra fananganana tahirin-kevitra dia tsy azo jerena.</text>
+  <text key="ender.config.replace_failed">Ny rakitra fametrahana dia tsy azo jerena.</text>
+  <text key="ender.config.format_unsupported">Ity endriky ny fametrahana ity dia tsy voatery.</text>
+  <text key="ender.config.json_invalid">Ny fametrahana ny JSON dia tsy azo atao.</text>
+  <text key="ender.config.root_invalid">Ny fametrahana dia tsy maintsy misy ny mapping ao amin&#x27;ny ranomasina.</text>
+  <text key="ender.config.json_encode_failed">Ny fametrahana dia tsy afaka ny fametrahana toy ny JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Ny fametrahana YAML dia mila ny fametrahana PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Ny fametrahana ny YAML dia tsy mety.</text>
+  <text key="ender.config.yaml_encode_failed">Ny fametrahana dia tsy afaka ny fametrahana toy ny YAML.</text>
+  <text key="ender.config.xml_root_invalid">Ny fametrahana XML dia manana ny rakitra voafetra.</text>
+  <text key="ender.config.xml_extension_missing">Ny fametrahana XML dia mila ny fametrahana PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Ny fametrahana XML dia tsy azo antoka na tsy azo antoka.</text>
+  <text key="ender.config.xml_attributes_missing">Ny famantarana XML dia tsy misy ny antony ilaina.</text>
+  <text key="ender.config.xml_duplicate">Ny fametrahana XML dia ahitana ny fanalahidy faharoa.</text>
+  <text key="ender.config.xml_integer_invalid">Ny fametrahana ny XML dia tsy azo atao.</text>
+  <text key="ender.config.xml_float_invalid">Ny fametrahana XML dia tsy azo atao.</text>
+  <text key="ender.config.xml_boolean_invalid">Ny XML configuration boolean dia tsy azo atao.</text>
+  <text key="ender.config.xml_type_unsupported">Ny endriky ny fametrahana XML dia tsy voatery.</text>
+  <text key="ender.config.xml_encode_failed">Ny fametrahana dia tsy afaka ny fametrahana amin&#x27;ny XML.</text>
+  <text key="ender.config.value_unsupported">Ny valin&#x27;ny fametrahana dia tsy voatery.</text>
+  <text key="ender.config.path_invalid">Ny lalana fananganana dia tsy misy.</text>
+  <text key="ender.config.values_invalid">Ny fametrahana dia ahitana karazana vola tsy voatery.</text>
+</translations>

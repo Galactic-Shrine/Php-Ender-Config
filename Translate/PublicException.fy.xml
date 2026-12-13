@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">It is in konfiguraasje file path.</text>
+  <text key="ender.config.file_unreadable">De konfiguraasje fan it fail is noch ûnbekend te lêzen.</text>
+  <text key="ender.config.read_failed">De konfiguraasje waard noch net lêst.</text>
+  <text key="ender.config.directory_unwritable">De konfiguraasje directory is noch skriuwbaar.</text>
+  <text key="ender.config.temporary_create_failed">De tijdelike konfiguraasje fan it fail waard noch makke.</text>
+  <text key="ender.config.temporary_write_failed">De tijdelike konfiguraasje fild waard noch skriuwe.</text>
+  <text key="ender.config.replace_failed">De konfiguraasje fan &#x27;e bestand waard noch noch bystjoerd.</text>
+  <text key="ender.config.format_unsupported">Dit konfiguraasje formaat is noch oanbied.</text>
+  <text key="ender.config.json_invalid">De JSON-funksje is ynleefd.</text>
+  <text key="ender.config.root_invalid">De konfiguraasje moatte in mapping op it wort behâldt.</text>
+  <text key="ender.config.json_encode_failed">De konfiguraasje waard noch as JSON ynkodearre.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiguraasje krekt de PHP YAML extensie.</text>
+  <text key="ender.config.yaml_invalid">De YAML-funksje is ynleefd.</text>
+  <text key="ender.config.yaml_encode_failed">De konfiguraasje waard no ynkodearre as YAML.</text>
+  <text key="ender.config.xml_root_invalid">De XML-funksje hat in invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">De XML-konfigurasje krekt de PHP DOM-extensje.</text>
+  <text key="ender.config.xml_invalid">De XML-konfiguratie is feroar of feroar.</text>
+  <text key="ender.config.xml_attributes_missing">Yn &#x27;e XML-konfigurasje ynstjoering is gebrûk fan &#x27;e vereiste attributen.</text>
+  <text key="ender.config.xml_duplicate">De XML-konfiguratie hat in duplikate sleutel.</text>
+  <text key="ender.config.xml_integer_invalid">In XML-konfigurasjon yntegrearre is in nije.</text>
+  <text key="ender.config.xml_float_invalid">In XML konfiguraasje decimal is in nije.</text>
+  <text key="ender.config.xml_boolean_invalid">De XML-configuration boolean is in nije.</text>
+  <text key="ender.config.xml_type_unsupported">De XML-configuration type is no ynstjoerd.</text>
+  <text key="ender.config.xml_encode_failed">De konfiguraasje waard noch as XML ynkodearre.</text>
+  <text key="ender.config.value_unsupported">De konfiguraasje waard ynstjoerd.</text>
+  <text key="ender.config.path_invalid">De konfiguraasje route is invalid.</text>
+  <text key="ender.config.values_invalid">De konfiguraasje hat in no-supported value type.</text>
+</translations>

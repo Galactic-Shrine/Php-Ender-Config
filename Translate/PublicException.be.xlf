@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="be" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Для гэтага трэба напісаць файл-парад.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Файл не можа быць чытаны.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Конфігурацыя не можа быць чытана.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Кнігадрукаванне адкрыла шырокі шлях для</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Файл не можа быць створаны.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Фільм не можа быць напісаны.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Файл не можа быць заменены.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>Гэтая канфігурацыя формату не падтрымліваецца.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>Узнагароджанне JSON з&#x27;яўляецца невялікай.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Кніга, якую называюць беларускім “высокім” фэнтэзі, расказвае пра хлопцаў.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Конфігурацыя не можа быць зашифрована як JSON.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML канфігурацыя патрабуе PHP YAML пашырэнне.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>Кніга YAML з&#x27;яўляецца невызначанай.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>Гэтая канструкцыя не можа быць зацверджана як YAML.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>У XML-конфігурацыі ёсць невялікі коренны элемент.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML-конфігурацыя патрабуе PHP DOM пашырэнне.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML-конфігурацыя небяспечная або небяспечная.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>XML-конфігурацыя ўваход не мае патрэбных атрибутаў.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>У XML-конфігурацыі з&#x27;яўляецца дублічны ключ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>XML-конфігурацыя ў цяперашні час не працуе.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>Узнагароджанне XML-конфігурацыі дзесятнага з&#x27;яўляецца невялікай.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>XML Configuration Boolean з&#x27;яўляецца небяспечным.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>Кніга XML не падтрымліваецца.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>Стварэнне не можа быць зашифрована як XML.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Узнагароджанне не падпарадкоўваецца.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>Узнагароджанне маршруту невядома.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>Кніга мае непаўнавартасны тып значэння.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

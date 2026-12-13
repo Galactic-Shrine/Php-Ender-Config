@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">La configuración de la ficha ye necesaria.</text>
+  <text key="ender.config.file_unreadable">El ficheru de configuración nun se puede leer.</text>
+  <text key="ender.config.read_failed">La configuración nun se podía leer.</text>
+  <text key="ender.config.directory_unwritable">El directoru de configuración nun ye escritivu.</text>
+  <text key="ender.config.temporary_create_failed">El ficheru de configuración temporal nun pudo crease.</text>
+  <text key="ender.config.temporary_write_failed">El ficheru de configuración temporal nun podía ser escritu.</text>
+  <text key="ender.config.replace_failed">El ficheru de configuración nun pudo ser sustituyíu.</text>
+  <text key="ender.config.format_unsupported">Esta configuración nun ye soportada.</text>
+  <text key="ender.config.json_invalid">La configuración de JSON ye invalida.</text>
+  <text key="ender.config.root_invalid">La configuración tien de contener un mapping na so raíz.</text>
+  <text key="ender.config.json_encode_failed">La configuración nun podía ser codificada como JSON.</text>
+  <text key="ender.config.yaml_extension_missing">La configuración YAML requieren la extensión PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">La configuración de YAML ye invalida.</text>
+  <text key="ender.config.yaml_encode_failed">La configuración nun podía ser codificada como YAML.</text>
+  <text key="ender.config.xml_root_invalid">La configuración XML tien un elementu de raíz invalida.</text>
+  <text key="ender.config.xml_extension_missing">La configuración XML requieren la extensión PHP DOM.</text>
+  <text key="ender.config.xml_invalid">La configuración XML ye inadecuada o insegura.</text>
+  <text key="ender.config.xml_attributes_missing">Una entrada de configuración XML falte los atributos necesarios.</text>
+  <text key="ender.config.xml_duplicate">La configuración XML contién una clave duplicada.</text>
+  <text key="ender.config.xml_integer_invalid">Una configuración XML entegrada ye invalida.</text>
+  <text key="ender.config.xml_float_invalid">Un decimal de configuración XML ye invalida.</text>
+  <text key="ender.config.xml_boolean_invalid">Un boolean de configuración XML ye invalida.</text>
+  <text key="ender.config.xml_type_unsupported">Un tipu de configuración XML nun ye soportáu.</text>
+  <text key="ender.config.xml_encode_failed">La configuración nun podía ser codificada como XML.</text>
+  <text key="ender.config.value_unsupported">Un valor de configuración nun ye soportáu.</text>
+  <text key="ender.config.path_invalid">La ruta de configuración ye invalida.</text>
+  <text key="ender.config.values_invalid">La configuración contién un tipu de valor non soportáu.</text>
+</translations>

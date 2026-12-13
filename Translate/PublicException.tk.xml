@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.config.file_unreadable">Sazlama faýlyny okap bolmaýar.</text>
+  <text key="ender.config.read_failed">Sazlamany okap bolmady.</text>
+  <text key="ender.config.format_unsupported">Bu sazlama formaty goldanylmaýar.</text>
+  <text key="ender.config.json_invalid">JSON sazlamasy nädogry.</text>
+  <text key="ender.config.yaml_invalid">YAML sazlamasy nädogry.</text>
+</translations>

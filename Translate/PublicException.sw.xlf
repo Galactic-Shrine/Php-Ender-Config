@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sw" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Njia ya faili ya usanidi inahitajika.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Faili ya usanidi haiwezi kusomwa.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Uunganisho haukuweza kusomwa.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Mwongozo wa ufungaji hauwezi kuandikwa.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Faili ya usanidi wa muda haikuweza kuundwa.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Faili ya usanidi wa muda haikuweza kuandikwa.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Faili ya usanidi haiwezi kubadilishwa.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>Muundo huu wa muundo haujaungwa mkono.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>Uunganisho wa JSON sio sahihi.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Mpangilio lazima uwe na ramani kwenye mizizi yake.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Mfumo huu hauwezi kutumika kama mfumo wa JSON.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>Mipangilio ya YAML inahitaji ugani wa PHP YAML.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>Uunganisho wa YAML ni batili.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>Mfumo wa uendeshaji hauwezi kutambulishwa kama YAML.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>Mpangilio wa XML una kipengele cha mizizi isiyo sahihi.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>Mipangilio ya XML inahitaji ugani wa PHP DOM.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>Mpangilio wa XML ni batili au sio salama.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>Kuingia kwa usanidi wa XML ni kukosa sifa zinazohitajika.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>Mpangilio wa XML una ufunguo wa duplicate.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>Uunganisho wa XML ni batili.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>Configuration ya XML ni batili.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>Mpangilio wa XML boolean sio sahihi.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>Aina ya usanidi wa XML haijasaidiwa.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>Mipangilio haiwezi kutambulishwa kama XML.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Thamani ya usanidi haikubaliwa.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>Njia ya kuingia ni batili.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>Mpangilio wa muundo una aina ya thamani isiyosaidiwa.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

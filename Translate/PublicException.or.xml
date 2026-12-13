@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.file_unreadable">Configuration file କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.config.read_failed">କେଉଁ ଲୋକମାନେ ଅଦା ଖାଇବା କଥା ନୁହେଁ ।</text>
+  <text key="ender.config.directory_unwritable">Straight to the Point କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.config.temporary_create_failed">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.temporary_write_failed">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.replace_failed">Configuration file  ଆପଣଙ୍କ ନଖିତ ନଖିତ ନଖିତ ନଖିତ ନଖିତ ନଖିତ ନଖିତ ନଖିତ.</text>
+  <text key="ender.config.format_unsupported">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.json_invalid">JSON ଋଣ ଅଟେ ।</text>
+  <text key="ender.config.root_invalid">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.json_encode_failed">ଏହି ଫାଡେଲରେ JSON ରବିବାର କେବେ ଦେଖିଛନ୍ତି ।</text>
+  <text key="ender.config.yaml_extension_missing">YAML Configuration ରେ PHP YAML Extension ରେ କେବେ ଦେଖିଛନ୍ତି।</text>
+  <text key="ender.config.yaml_invalid">YAML ର ମୂଳ କାମ ଦେଉନି.</text>
+  <text key="ender.config.yaml_encode_failed">କେଉଁ ଲୋକମାନେ ଅଦା ଖାଇବା କଥା ନୁହେଁ  Don’t Use Ginger If You Want It?</text>
+  <text key="ender.config.xml_root_invalid">XML ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ।</text>
+  <text key="ender.config.xml_extension_missing">XML ରବିବାର କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେ</text>
+  <text key="ender.config.xml_invalid">XML ରବିବାର କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେ</text>
+  <text key="ender.config.xml_attributes_missing">XML Configuration Input ର ମୂଳ କାମ ଦେଉନି ।</text>
+  <text key="ender.config.xml_duplicate">XML ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର ରବିବାର</text>
+  <text key="ender.config.xml_integer_invalid">XML Configuration Integrator ର ମୂଳ କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.config.xml_float_invalid">XML Configuration Decimal ରବିବାର କେବେ ଦେଖିଛନ୍ତି।</text>
+  <text key="ender.config.xml_boolean_invalid">XML Configuration Boolean ର ମୂଳ କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.config.xml_type_unsupported">XML Configuration Type କୁ ମୋତେ ମୋତେ ମୋତେ ମୋତେ ମୋତେ ମୋତେ ମୋତେ ମୋତେ.</text>
+  <text key="ender.config.xml_encode_failed">ଏହି ଫାଡେଲରେ XML ରବିବାର କେବେ ଦେଖିଛନ୍ତି ।</text>
+  <text key="ender.config.value_unsupported">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.config.path_invalid">Straight to the Point କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.config.values_invalid">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+</translations>

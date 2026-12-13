@@ -10,7 +10,8 @@
     }
   ],
   "require": {
-    "php": "^8.4"
+    "php": "^8.4",
+    "galactic-shrine/translation-contracts": "^0.1"
   },
   "suggest": {
     "ext-dom": "XML read and write support",

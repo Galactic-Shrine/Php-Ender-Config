@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>یک مسیر فایل پیکربندی مورد نیاز است.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>فایل پیکربندی را نمی توان خواند.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>پیکربندی را نمی توان خواند.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>دایرکتوری پیکربندی قابل توجه نیست.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>فایل پیکربندی موقت نمی تواند ایجاد شود.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>فایل پیکربندی موقت را نمی توان نوشت.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>فایل پیکربندی را نمی توان جایگزین کرد.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>این فرمت پیکربندی پشتیبانی نمی شود.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>پیکربندی JSON بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>پیکربندی باید شامل یک نقشه برداری در ریشه آن باشد.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>این پیکربندی را نمی توان به عنوان JSON رمزگذاری کرد.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>پیکربندی YAML نیاز به افزونه PHP YAML دارد.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>پیکربندی YAML بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>پیکربندی را نمی توان به عنوان YAML رمزگذاری کرد.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>پیکربندی XML دارای یک عنصر ریشه بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>پیکربندی XML نیازمند افزونه DOM PHP است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>پیکربندی XML بی اعتبار یا ناامن است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>ورود پیکربندی XML فاقد ویژگی های مورد نیاز است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>پیکربندی XML شامل یک کلید تکراری است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>یک integer پیکربندی XML بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>پیکربندی XML decimal بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>یک پیکربندی XML boolean بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>نوع پیکربندی XML پشتیبانی نمی شود.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>پیکربندی را نمی توان به عنوان XML رمزگذاری کرد.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ارزش پیکربندی پشتیبانی نمی شود.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>مسیر پیکربندی بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>این پیکربندی شامل یک نوع ارزش پشتیبانی نشده است.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

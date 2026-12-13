@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Ein Konfigurationsdateipfad ist erforderlich.</text>
+  <text key="ender.config.file_unreadable">Die Konfigurationsdatei kann nicht gelesen werden.</text>
+  <text key="ender.config.read_failed">Die Konfiguration konnte nicht gelesen werden.</text>
+  <text key="ender.config.directory_unwritable">Das Konfigurationsverzeichnis ist nicht beschreibbar.</text>
+  <text key="ender.config.temporary_create_failed">Die temporäre Konfigurationsdatei konnte nicht erstellt werden.</text>
+  <text key="ender.config.temporary_write_failed">Die temporäre Konfigurationsdatei konnte nicht geschrieben werden.</text>
+  <text key="ender.config.replace_failed">Die Konfigurationsdatei konnte nicht ersetzt werden.</text>
+  <text key="ender.config.format_unsupported">Dieses Konfigurationsformat wird nicht unterstützt.</text>
+  <text key="ender.config.json_invalid">Die JSON-Konfiguration ist ungültig.</text>
+  <text key="ender.config.root_invalid">Die Konfiguration muss ein Mapping an der Wurzel enthalten.</text>
+  <text key="ender.config.json_encode_failed">Die Konfiguration konnte nicht als JSON codiert werden.</text>
+  <text key="ender.config.yaml_extension_missing">Die YAML-Konfiguration erfordert die Erweiterung PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Die YAML-Konfiguration ist ungültig.</text>
+  <text key="ender.config.yaml_encode_failed">Die Konfiguration konnte nicht als YAML codiert werden.</text>
+  <text key="ender.config.xml_root_invalid">Die XML-Konfiguration hat ein ungültiges Root-Element.</text>
+  <text key="ender.config.xml_extension_missing">Die XML-Konfiguration erfordert die Erweiterung PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Die XML-Konfiguration ist ungültig oder unsicher.</text>
+  <text key="ender.config.xml_attributes_missing">Einem XML-Konfigurationseintrag fehlen die erforderlichen Attribute.</text>
+  <text key="ender.config.xml_duplicate">Die XML-Konfiguration enthält einen doppelten Schlüssel.</text>
+  <text key="ender.config.xml_integer_invalid">Eine XML-Konfigurations-Integer ist ungültig.</text>
+  <text key="ender.config.xml_float_invalid">Eine XML-Konfigurationsdezimalzahl ist ungültig.</text>
+  <text key="ender.config.xml_boolean_invalid">Eine XML-Konfiguration boolean ist ungültig.</text>
+  <text key="ender.config.xml_type_unsupported">Ein XML-Konfigurationstyp wird nicht unterstützt.</text>
+  <text key="ender.config.xml_encode_failed">Die Konfiguration konnte nicht als XML codiert werden.</text>
+  <text key="ender.config.value_unsupported">Ein Konfigurationswert wird nicht unterstützt.</text>
+  <text key="ender.config.path_invalid">Der Konfigurationspfad ist ungültig.</text>
+  <text key="ender.config.values_invalid">Die Konfiguration enthält einen nicht unterstützten Werttyp.</text>
+</translations>

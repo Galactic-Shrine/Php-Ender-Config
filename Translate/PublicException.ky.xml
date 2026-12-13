@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Конфигурациялык файл жолу талап кылынат.</text>
+  <text key="ender.config.file_unreadable">Конфигурациялык файлды окууга болбойт.</text>
+  <text key="ender.config.read_failed">Конфигурацияны окууга мүмкүн эмес болчу.</text>
+  <text key="ender.config.directory_unwritable">Конфигурациялык каталогду жазуу мүмкүн эмес.</text>
+  <text key="ender.config.temporary_create_failed">Убактылуу конфигурация файлын түзүү мүмкүн эмес болчу.</text>
+  <text key="ender.config.temporary_write_failed">Убактылуу конфигурация файлын жазуу мүмкүн эмес болчу.</text>
+  <text key="ender.config.replace_failed">Конфигурациялык файлды алмаштыруу мүмкүн эмес болчу.</text>
+  <text key="ender.config.format_unsupported">Бул конфигурация форматы колдоого алынбайт.</text>
+  <text key="ender.config.json_invalid">JSON конфигурациясы жараксыз.</text>
+  <text key="ender.config.root_invalid">Конфигурациянын тамыры картага түшүрүлүшү керек.</text>
+  <text key="ender.config.json_encode_failed">Конфигурацияны JSON деп коддоо мүмкүн эмес болчу.</text>
+  <text key="ender.config.yaml_extension_missing">YAML конфигурациясы PHP YAML кеңейтүүсүн талап кылат.</text>
+  <text key="ender.config.yaml_invalid">YAML конфигурациясы жараксыз.</text>
+  <text key="ender.config.yaml_encode_failed">Конфигурацияны YAML деп коддоо мүмкүн эмес.</text>
+  <text key="ender.config.xml_root_invalid">XML конфигурациясында жараксыз тамыр элементи бар.</text>
+  <text key="ender.config.xml_extension_missing">XML конфигурациясы PHP DOM кеңейтүүсүн талап кылат.</text>
+  <text key="ender.config.xml_invalid">XML конфигурациясы жараксыз же коопсуз эмес.</text>
+  <text key="ender.config.xml_attributes_missing">XML конфигурациясынын жазуусу талап кылынган атрибуттар жок.</text>
+  <text key="ender.config.xml_duplicate">XML конфигурациясы эки ачкычты камтыйт.</text>
+  <text key="ender.config.xml_integer_invalid">XML конфигурациясынын бүтүн сандары жараксыз.</text>
+  <text key="ender.config.xml_float_invalid">XML конфигурациясынын ондук мөөнөтү жараксыз.</text>
+  <text key="ender.config.xml_boolean_invalid">XML конфигурациялык буль жараксыз.</text>
+  <text key="ender.config.xml_type_unsupported">XML конфигурациясынын түрү колдоого алынбайт.</text>
+  <text key="ender.config.xml_encode_failed">Конфигурацияны XML деп коддоо мүмкүн эмес.</text>
+  <text key="ender.config.value_unsupported">Конфигурациялык маани колдоого алынбайт.</text>
+  <text key="ender.config.path_invalid">Конфигурациялык жол жараксыз.</text>
+  <text key="ender.config.values_invalid">Конфигурация колдоого алынбаган баалуулук түрүн камтыйт.</text>
+</translations>

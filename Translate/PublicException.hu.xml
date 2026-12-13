@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Konfigurációs fájlpálya szükséges.</text>
+  <text key="ender.config.file_unreadable">A konfigurációs fájl nem olvasható.</text>
+  <text key="ender.config.read_failed">A konfigurációt nem sikerült leolvasni.</text>
+  <text key="ender.config.directory_unwritable">A konfigurációs könyvtár nem írható.</text>
+  <text key="ender.config.temporary_create_failed">Az ideiglenes konfigurációs fájlt nem sikerült létrehozni.</text>
+  <text key="ender.config.temporary_write_failed">Az ideiglenes konfigurációs fájlt nem sikerült megírni.</text>
+  <text key="ender.config.replace_failed">A konfigurációs fájl nem helyettesíthető.</text>
+  <text key="ender.config.format_unsupported">Ez a konfigurációs formátum nem támogatott.</text>
+  <text key="ender.config.json_invalid">A JSON konfiguráció érvénytelen.</text>
+  <text key="ender.config.root_invalid">A konfigurációnak tartalmaznia kell egy feltérképezést a gyökerénél.</text>
+  <text key="ender.config.json_encode_failed">A konfiguráció nem lehet kódolni, mint JSON.</text>
+  <text key="ender.config.yaml_extension_missing">A YAML konfigurációhoz a PHP YAML kiterjesztés szükséges.</text>
+  <text key="ender.config.yaml_invalid">A YAML konfiguráció érvénytelen.</text>
+  <text key="ender.config.yaml_encode_failed">A konfiguráció nem lehet kódolni, mint YAML.</text>
+  <text key="ender.config.xml_root_invalid">Az XML konfigurációnak érvénytelen root eleme van.</text>
+  <text key="ender.config.xml_extension_missing">Az XML konfigurációhoz a PHP DOM kiterjesztés szükséges.</text>
+  <text key="ender.config.xml_invalid">Az XML konfiguráció érvénytelen vagy nem biztonságos.</text>
+  <text key="ender.config.xml_attributes_missing">Egy XML konfigurációs bejegyzés hiányzik az előírt attribútumokból.</text>
+  <text key="ender.config.xml_duplicate">Az XML konfiguráció egy duplikált kulcsot tartalmaz.</text>
+  <text key="ender.config.xml_integer_invalid">Az XML konfigurációs egész szám érvénytelen.</text>
+  <text key="ender.config.xml_float_invalid">Az XML- es konfigurációs tizedesjegy érvénytelen.</text>
+  <text key="ender.config.xml_boolean_invalid">Az XML- beállítási logikai érvénytelen.</text>
+  <text key="ender.config.xml_type_unsupported">Az XML konfigurációs típus nem támogatott.</text>
+  <text key="ender.config.xml_encode_failed">A konfiguráció nem lehet XML-ként kódolni.</text>
+  <text key="ender.config.value_unsupported">A konfigurációs érték nem támogatott.</text>
+  <text key="ender.config.path_invalid">A beállítási útvonal érvénytelen.</text>
+  <text key="ender.config.values_invalid">A konfiguráció nem támogatott értéktípust tartalmaz.</text>
+</translations>

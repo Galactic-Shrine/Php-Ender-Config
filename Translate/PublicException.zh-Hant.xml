@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">需要設定檔案路徑。</text>
+  <text key="ender.config.file_unreadable">設定檔無法被讀取。</text>
+  <text key="ender.config.read_failed">配置無法被讀取。</text>
+  <text key="ender.config.directory_unwritable">設定目錄無法寫入。</text>
+  <text key="ender.config.temporary_create_failed">無法建立相關設定檔。</text>
+  <text key="ender.config.temporary_write_failed">無法寫入相關設定檔。</text>
+  <text key="ender.config.replace_failed">設定檔無法被取代。</text>
+  <text key="ender.config.format_unsupported">此設定格式不支援。</text>
+  <text key="ender.config.json_invalid">JSON 設定不合法。</text>
+  <text key="ender.config.root_invalid">相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相相相相相相相相相相相相相相相相相相相相相相相相</text>
+  <text key="ender.config.json_encode_failed">该設定無法被編碼为 JSON。</text>
+  <text key="ender.config.yaml_extension_missing">YAML 設定需要 PHP YAML 延伸。</text>
+  <text key="ender.config.yaml_invalid">YAML 設定不合法。</text>
+  <text key="ender.config.yaml_encode_failed">設定無法被編碼为 YAML。</text>
+  <text key="ender.config.xml_root_invalid">XML 設定有無效的根元件。</text>
+  <text key="ender.config.xml_extension_missing">XML 設定需要 PHP DOM 延伸。</text>
+  <text key="ender.config.xml_invalid">XML 設定不合法或不安全。</text>
+  <text key="ender.config.xml_attributes_missing">XML 設定項目已缺少需要的屬性。</text>
+  <text key="ender.config.xml_duplicate">XML 設定中包含有相複的金鑰。</text>
+  <text key="ender.config.xml_integer_invalid">XML 配置整數不合法。</text>
+  <text key="ender.config.xml_float_invalid">XML 設定小數點不合法。</text>
+  <text key="ender.config.xml_boolean_invalid">XML 配置布林不合法。</text>
+  <text key="ender.config.xml_type_unsupported">XML 設定型態不支援。</text>
+  <text key="ender.config.xml_encode_failed">設定無法被編碼为 XML。</text>
+  <text key="ender.config.value_unsupported">設定值不支援。</text>
+  <text key="ender.config.path_invalid">設定路徑不合法。</text>
+  <text key="ender.config.values_invalid">该設定包含不支援的數值類型。</text>
+</translations>

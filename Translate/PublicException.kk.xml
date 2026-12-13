@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Қандай келді бір-ақ конфигурациялық файл-пауза.</text>
+  <text key="ender.config.file_unreadable">Конфигурацияның дағдысы не қарастырылған.</text>
+  <text key="ender.config.read_failed">Конфигурациясы қарастырылған жоқ.</text>
+  <text key="ender.config.directory_unwritable">Конфигурациялық директивасы не айтылады.</text>
+  <text key="ender.config.temporary_create_failed">Қазіргі уақытта қанақтарлық дағдарыста не айтылады.</text>
+  <text key="ender.config.temporary_write_failed">Олардың дағдарысталық дағдарысталық дағдарысталық дағдарысталық дағдарысталық дағдарысталық дағдарысталық.</text>
+  <text key="ender.config.replace_failed">Конфигурацияның дағдысы бар.</text>
+  <text key="ender.config.format_unsupported">Бұл конфигурациялық форматта не қосқан.</text>
+  <text key="ender.config.json_invalid">JSON конфигурациясы негiлiлi.</text>
+  <text key="ender.config.root_invalid">Қазіргі таңда бүкіл әлемде бүкіл әлемде бүкіл әлемде бүкіл әлемде бүкіл әлемде бүкіл әлемде бүкіл әлемде.</text>
+  <text key="ender.config.json_encode_failed">Қазіргі таңда бүкіл әлемде JSON-ға айналды.</text>
+  <text key="ender.config.yaml_extension_missing">YAML конфигурациясы PHP YAML ұзақтығысы бар.</text>
+  <text key="ender.config.yaml_invalid">YAML конфигурациясы негiлiлi.</text>
+  <text key="ender.config.yaml_encode_failed">Қазіргі таңда бүкіл әлемде YAML бағдарламасы бар.</text>
+  <text key="ender.config.xml_root_invalid">XML конфигурациясы недействительдық корен элементтері бар.</text>
+  <text key="ender.config.xml_extension_missing">XML конфигурациясы PHP DOM ұзақтығысы бар.</text>
+  <text key="ender.config.xml_invalid">XML конфигурациясы негiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлiлi</text>
+  <text key="ender.config.xml_attributes_missing">XML конфигурациядан қосылды, бұл атрибуттарды таныстырылған.</text>
+  <text key="ender.config.xml_duplicate">XML конфигурациясы дөрвөлжин түсті бар.</text>
+  <text key="ender.config.xml_integer_invalid">XML конфигурациялық қосылды.</text>
+  <text key="ender.config.xml_float_invalid">XML конфигурацияның децималь бар.</text>
+  <text key="ender.config.xml_boolean_invalid">XML конфигурациялық боолеан бар.</text>
+  <text key="ender.config.xml_type_unsupported">XML конфигурациялық тип бар.</text>
+  <text key="ender.config.xml_encode_failed">Қазіргі таңда XML-де кодиру керек емес.</text>
+  <text key="ender.config.value_unsupported">Конфигурациялық мөлшері бар.</text>
+  <text key="ender.config.path_invalid">Конфигурациялық маршрут етіледі.</text>
+  <text key="ender.config.values_invalid">Қазіргі таңда бүкіл әлемдегі ең айқын көргенде.</text>
+</translations>

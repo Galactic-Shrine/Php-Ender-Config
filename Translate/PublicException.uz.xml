@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Konfiguration file patayni koʻyadi.</text>
+  <text key="ender.config.file_unreadable">Konfigurasyon dosyadi lugaymaz.</text>
+  <text key="ender.config.read_failed">Konfigurasyon o‘yadi ko‘yadi.</text>
+  <text key="ender.config.directory_unwritable">Konfigurasyon direktori ko‘yadi.</text>
+  <text key="ender.config.temporary_create_failed">U&#x27;qotlar bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.config.temporary_write_failed">Konfiguracion bilan bilan bilan bilan bilan yazılmaydı.</text>
+  <text key="ender.config.replace_failed">Konfigurasyon fildi qaytarmaygan.</text>
+  <text key="ender.config.format_unsupported">Bu configuration formati ko‘shadi.</text>
+  <text key="ender.config.json_invalid">JSON konfiguransiyiz o‘zingizib.</text>
+  <text key="ender.config.root_invalid">Konfigurasyonda bir mapping o&#x27;qimlikliklikliklikliktir.</text>
+  <text key="ender.config.json_encode_failed">Konfigurasyon JSON olarak kodanmaydı.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration PHP YAML extension va&#x27;qadi.</text>
+  <text key="ender.config.yaml_invalid">YAML configuration bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguration yaml olarak kodanmaydı.</text>
+  <text key="ender.config.xml_root_invalid">XML-i configuration o‘z valli kök elementni var.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration, PHP DOM extensionni qaytadi.</text>
+  <text key="ender.config.xml_invalid">XML-i configuration bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.config.xml_attributes_missing">Bir XML configuration entry qadi va&#x27;qadi.</text>
+  <text key="ender.config.xml_duplicate">XML configuration bir duplikat klavir içerir.</text>
+  <text key="ender.config.xml_integer_invalid">Bir XML configuration integer isni.</text>
+  <text key="ender.config.xml_float_invalid">Bir XML configuration decimal is invalid.</text>
+  <text key="ender.config.xml_boolean_invalid">Bir XML configuration boolean bilan bilan bilan boolean bilan boolean.</text>
+  <text key="ender.config.xml_type_unsupported">Bir XML configuration tiyiz isnadi.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurasyon XML olarak kodanmaydı.</text>
+  <text key="ender.config.value_unsupported">Konfiguracion bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.config.path_invalid">Konfigurasyon yollar bo‘yadi.</text>
+  <text key="ender.config.values_invalid">Konfiguracion o‘yadi o‘yadi o‘yadi o‘yadi o‘yadi.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">ಒಂದು Configuration File Path ಆಗಿದೆ.</text>
+  <text key="ender.config.file_unreadable">Configuration file ಗಳನ್ನು ಓದಿದರೆ ನೀವು ಓದಬಹುದು.</text>
+  <text key="ender.config.read_failed">Configuration ಎಂಬುದು ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ.</text>
+  <text key="ender.config.directory_unwritable">Configuration directory ನ್ನು ತ್ಯಾಜ್ಯಗೊಳಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.config.temporary_create_failed">Subscribe to the temporary configuration file ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.</text>
+  <text key="ender.config.temporary_write_failed">Subscribe to the temporary configuration file ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್ ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್</text>
+  <text key="ender.config.replace_failed">Configuration file ನ್ನು ಬಳಸಿಕೊಂಡು ಬಳಸಿಕೊಳ್ಳಬಹುದು.</text>
+  <text key="ender.config.format_unsupported">This configuration format is not supported. - ಈ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ.</text>
+  <text key="ender.config.json_invalid">JSON Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</text>
+  <text key="ender.config.root_invalid">Subscribe to Filmibeat Kannada ಈ ಚಿತ್ರದಲ್ಲಿ ನಟಿಯರು ನಟಿಸುತ್ತಿದ್ದಾರೆ.</text>
+  <text key="ender.config.json_encode_failed">ಇದು JSON ನ್ನು ಬಳಸುವ ಮೂಲಕ ಸೃಷ್ಟಿಸಲ್ಪಡುತ್ತದೆ.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration, PHP YAML extension ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</text>
+  <text key="ender.config.yaml_invalid">YAML Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</text>
+  <text key="ender.config.yaml_encode_failed">ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ YAML</text>
+  <text key="ender.config.xml_root_invalid">XML Configuration ನ್ನು ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration, PHP DOM extension ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</text>
+  <text key="ender.config.xml_invalid">XML ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</text>
+  <text key="ender.config.xml_attributes_missing">XML Configuration Input ನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುತ್ತದೆ.</text>
+  <text key="ender.config.xml_duplicate">XML Configuration ಮತ್ತು Duplicate Key ಗಳನ್ನು ಹೊಂದಿದೆ.</text>
+  <text key="ender.config.xml_integer_invalid">XML Configuration Integrator ಇತ್ಯಾದಿ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್</text>
+  <text key="ender.config.xml_float_invalid">XML Configuration Decimal ನ್ನು ಇಟ್ಟುಕೊಳ್ಳಲು ಸಾಧ್ಯವಿಲ್ಲ.</text>
+  <text key="ender.config.xml_boolean_invalid">XML Configuration Boolean ಇರುತ್ತದೆ.</text>
+  <text key="ender.config.xml_type_unsupported">XML Configuration Type ನ್ನು ಬಳಸಿಕೊಂಡು ಬಳಸಿಕೊಳ್ಳಬಹುದು.</text>
+  <text key="ender.config.xml_encode_failed">ಇದು XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ.</text>
+  <text key="ender.config.value_unsupported">Configuration Value ಗಳನ್ನು ಪ್ರಸ್ತಾಪಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.config.path_invalid">ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</text>
+  <text key="ender.config.values_invalid">ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ.</text>
+</translations>

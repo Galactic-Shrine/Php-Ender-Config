@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Nepieciešams konfigurācijas faila ceļš.</text>
+  <text key="ender.config.file_unreadable">Konfigurācijas failu nevar nolasīt.</text>
+  <text key="ender.config.read_failed">Konfigurāciju neizdevās nolasīt.</text>
+  <text key="ender.config.directory_unwritable">Konfigurācijas mape nav rakstāma.</text>
+  <text key="ender.config.temporary_create_failed">Neizdevās izveidot pagaidu konfigurācijas failu.</text>
+  <text key="ender.config.temporary_write_failed">Neizdevās ierakstīt pagaidu konfigurācijas failu.</text>
+  <text key="ender.config.replace_failed">Konfigurācijas failu neizdevās nomainīt.</text>
+  <text key="ender.config.format_unsupported">Konfigurācijas formāts nav atbalstīts.</text>
+  <text key="ender.config.json_invalid">JSON konfigurācija nav derīga.</text>
+  <text key="ender.config.root_invalid">Konfigurācijai jāsatur kartēšana tās saknē.</text>
+  <text key="ender.config.json_encode_failed">Konfigurāciju neizdevās kodēt kā JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigurācija prasa PHP YAML paplašinājumu.</text>
+  <text key="ender.config.yaml_invalid">YAML konfigurācija nav derīga.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurāciju neizdevās kodēt kā YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML konfigurācijai nav derīga saknes elementa.</text>
+  <text key="ender.config.xml_extension_missing">XML konfigurācijai nepieciešams PHP DOM paplašinājums.</text>
+  <text key="ender.config.xml_invalid">XML konfigurācija nav derīga vai ir nedroša.</text>
+  <text key="ender.config.xml_attributes_missing">XML konfigurācijas ierakstam trūkst nepieciešamo atribūtu.</text>
+  <text key="ender.config.xml_duplicate">XML konfigurācija satur dublējošu atslēgu.</text>
+  <text key="ender.config.xml_integer_invalid">XML konfigurācijas vesels skaitlis nav derīgs.</text>
+  <text key="ender.config.xml_float_invalid">XML konfigurācija decimāldaļa nav derīga.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfigurācijas booleāns nav derīgs.</text>
+  <text key="ender.config.xml_type_unsupported">XML konfigurācijas tips nav atbalstīts.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurāciju neizdevās kodēt kā XML.</text>
+  <text key="ender.config.value_unsupported">Konfigurācijas vērtība nav atbalstīta.</text>
+  <text key="ender.config.path_invalid">Konfigurācijas ceļš nav derīgs.</text>
+  <text key="ender.config.values_invalid">Konfigurācija satur neatbalstītu vērtību tipu.</text>
+</translations>

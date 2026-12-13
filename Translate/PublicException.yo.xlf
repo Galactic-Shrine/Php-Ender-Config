@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Iṣakoso ti a konfigura file path.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Iṣakoso fẹli ti ko le ni ko le.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Awọn konfigura ti ko le ko le.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Iṣakoso iṣakoso ni ibamu si ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Iṣakoso ti awọn iṣakoso file ti a ko ti a ko ti a ko ti a ko.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Iṣakoso ti awọn iṣakoso file ti a ko ti a ko ti a ko ti a ko ti a ko.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Awọn fidio ti konfiguro ti ko le ṣeto.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>O ti configuration formati ti wa ni ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON awọn iṣakoso ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Iṣakoso ti o ti wa ni o wa ni a maping ni awọn iroyin.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Iṣakoso ti a ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML iṣakoso ti o ti wa ni awọn PHP YAML iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>YAML iṣakoso ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>Ni ibamu ti ko ti ko ni ko ni ko ni ko ni ko ni ko si YAML.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>XML configuration ti o ni awọn aṣayan ti o ni awọn aṣayan ti aṣayan ti aṣayan ti aṣayan ti aṣayan ti aṣayan.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML configuration ti o ti wa ni awọn PHP DOM agbegbe.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML configuration ti wa ni ilọsiwaju tabi agbaye.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>A XML Configuration entry ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>Iṣakoso XML ti o ni a duplicate key.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>A XML configuration integer ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>A XML configuration decimal ti wa ni iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>A XML configuration boolean ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>A XML configuration ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>Iṣakoso ti o ba ti ko ni ko ni ko ni ko ni ko ni ko ni XML.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Ni a konfigura iṣakoso ti a ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>Iṣakoso iṣakoso ni iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>Iṣakoso ni a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

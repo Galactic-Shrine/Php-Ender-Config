@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">یک مسیر فایل پیکربندی مورد نیاز است.</text>
+  <text key="ender.config.file_unreadable">فایل پیکربندی را نمی توان خواند.</text>
+  <text key="ender.config.read_failed">پیکربندی را نمی توان خواند.</text>
+  <text key="ender.config.directory_unwritable">دایرکتوری پیکربندی قابل توجه نیست.</text>
+  <text key="ender.config.temporary_create_failed">فایل پیکربندی موقت نمی تواند ایجاد شود.</text>
+  <text key="ender.config.temporary_write_failed">فایل پیکربندی موقت را نمی توان نوشت.</text>
+  <text key="ender.config.replace_failed">فایل پیکربندی را نمی توان جایگزین کرد.</text>
+  <text key="ender.config.format_unsupported">این فرمت پیکربندی پشتیبانی نمی شود.</text>
+  <text key="ender.config.json_invalid">پیکربندی JSON بی اعتبار است.</text>
+  <text key="ender.config.root_invalid">پیکربندی باید شامل یک نقشه برداری در ریشه آن باشد.</text>
+  <text key="ender.config.json_encode_failed">این پیکربندی را نمی توان به عنوان JSON رمزگذاری کرد.</text>
+  <text key="ender.config.yaml_extension_missing">پیکربندی YAML نیاز به افزونه PHP YAML دارد.</text>
+  <text key="ender.config.yaml_invalid">پیکربندی YAML بی اعتبار است.</text>
+  <text key="ender.config.yaml_encode_failed">پیکربندی را نمی توان به عنوان YAML رمزگذاری کرد.</text>
+  <text key="ender.config.xml_root_invalid">پیکربندی XML دارای یک عنصر ریشه بی اعتبار است.</text>
+  <text key="ender.config.xml_extension_missing">پیکربندی XML نیازمند افزونه DOM PHP است.</text>
+  <text key="ender.config.xml_invalid">پیکربندی XML بی اعتبار یا ناامن است.</text>
+  <text key="ender.config.xml_attributes_missing">ورود پیکربندی XML فاقد ویژگی های مورد نیاز است.</text>
+  <text key="ender.config.xml_duplicate">پیکربندی XML شامل یک کلید تکراری است.</text>
+  <text key="ender.config.xml_integer_invalid">یک integer پیکربندی XML بی اعتبار است.</text>
+  <text key="ender.config.xml_float_invalid">پیکربندی XML decimal بی اعتبار است.</text>
+  <text key="ender.config.xml_boolean_invalid">یک پیکربندی XML boolean بی اعتبار است.</text>
+  <text key="ender.config.xml_type_unsupported">نوع پیکربندی XML پشتیبانی نمی شود.</text>
+  <text key="ender.config.xml_encode_failed">پیکربندی را نمی توان به عنوان XML رمزگذاری کرد.</text>
+  <text key="ender.config.value_unsupported">ارزش پیکربندی پشتیبانی نمی شود.</text>
+  <text key="ender.config.path_invalid">مسیر پیکربندی بی اعتبار است.</text>
+  <text key="ender.config.values_invalid">این پیکربندی شامل یک نوع ارزش پشتیبانی نشده است.</text>
+</translations>

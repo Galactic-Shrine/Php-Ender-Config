@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="si" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Configuration file path අවශ් ය වේ.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Configuration file එක කියවන්න බැහැ.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>පරිගණකය කියවන්න බැරි වුණා.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Configuration directory එක ලිව්වේ නැහැ.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>temporary configuration file එක නිර්මාණය කළ නොහැකිය.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>temporary configuration file එක ලියන්නට නොහැකි විය.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Configuration file එක වෙනස් කරන්න බැහැ.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>මෙම Configuration Format එක සහාය නොකර ඇත.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON පරිගණක අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>මෙම පරිගණකයේ මූලාශ් රයේ මෘදුකාංගයක් ඇතුළත් කළ යුතුය.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>මෙම පරිගණකය JSON ලෙස සංකීර්ණ කළ නොහැකිය.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML ක්රියාත්මක කිරීම සඳහා PHP YAML ක්රියාත්මක කිරීම අවශ්ය වේ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>YAML ස්ථාපනය අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>මෙම ස්ථාපනය YAML ලෙස සංකීර්ණ කළ නොහැකිය.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>XML පරිගණකයේ අසාර්ථක root element එකක් ඇත.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML ස්ථාපනය සඳහා PHP DOM ප්රමාණය අවශ්ය වේ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML පරිගණක අසාධාරණ හෝ අසාධාරණ වේ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>XML පරිගණක ඇතුළත අවශ්ය ආකෘති අතුරුදහන් වේ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>XML පරිගණකයේ duplicate key එකක් ඇතුළත් වේ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>XML පරිගණක සම්පූර්ණයක් අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>XML පරිගණක දශකයක් අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>XML Configuration Boolean එක අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>XML Configuration Type එක සහාය නොකරයි.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>මෙම ක්රියාත්මකය XML ලෙස ක්රියාත්මක කළ නොහැකිය.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>පරිගණක ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල නොවේ</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>පරිගණක මාර්ගය අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>මෙම පරිගණකයේ ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Ọ bụrụ na a configuration file path.</text>
+  <text key="ender.config.file_unreadable">The configuration file bụghị ịhụ.</text>
+  <text key="ender.config.read_failed">The configuration nwere ike ịhụ.</text>
+  <text key="ender.config.directory_unwritable">The configuration directory bụghị ihe na-ekwu.</text>
+  <text key="ender.config.temporary_create_failed">The temporary configuration file na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+  <text key="ender.config.temporary_write_failed">The temporary configuration file na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+  <text key="ender.config.replace_failed">The configuration file na-akpali na-akpali.</text>
+  <text key="ender.config.format_unsupported">This configuration format is not supported. - Nke a configuration format bụghị na-akpọ.</text>
+  <text key="ender.config.root_invalid">The configuration must contain a mapping na n&#x27;ihi ya.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration chọrọ PHP YAML ekwentị.</text>
+  <text key="ender.config.xml_root_invalid">The XML configuration nwere a invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration chọrọ PHP DOM n&#x27;ime.</text>
+  <text key="ender.config.xml_invalid">The XML configuration is invalid ma ọ bụ ebonyere.</text>
+  <text key="ender.config.xml_attributes_missing">A XML configuration entry bụ na-egosi na-egosi atributes.</text>
+  <text key="ender.config.xml_duplicate">The XML configuration nwere a duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">N&#x27;ihi na a XML configuration integer bụ nnukwu.</text>
+  <text key="ender.config.xml_float_invalid">A XML configuration decimal bụ nnukwu.</text>
+  <text key="ender.config.xml_boolean_invalid">A XML configuration boolean bụ na-egosi.</text>
+  <text key="ender.config.xml_type_unsupported">A XML configuration ụdị bụghị na-akpọ.</text>
+  <text key="ender.config.value_unsupported">N&#x27;ihi na a configuration value is not supported.</text>
+  <text key="ender.config.path_invalid">The configuration path is invalid. - N&#x27;ihi na usoro nke configuration path, usoro nke configuration path bụ invalid. - N&#x27;ihi na usoro nke configuration path.</text>
+  <text key="ender.config.values_invalid">The configuration nwere a non-akwụ ụgwọ usoro.</text>
+</translations>

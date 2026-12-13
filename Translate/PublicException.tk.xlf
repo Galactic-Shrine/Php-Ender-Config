@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_unreadable">
+        <source>ender.config.file_unreadable</source>
+        <target>Sazlama faýlyny okap bolmaýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.config.read_failed">
+        <source>ender.config.read_failed</source>
+        <target>Sazlamany okap bolmady.</target>
+      </trans-unit>
+      <trans-unit id="ender.config.format_unsupported">
+        <source>ender.config.format_unsupported</source>
+        <target>Bu sazlama formaty goldanylmaýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.config.json_invalid">
+        <source>ender.config.json_invalid</source>
+        <target>JSON sazlamasy nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.config.yaml_invalid">
+        <source>ender.config.yaml_invalid</source>
+        <target>YAML sazlamasy nädogry.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

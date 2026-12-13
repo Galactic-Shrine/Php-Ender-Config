@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.config.file_unreadable">Файли танзимотро хондан муяссар нашуд.</text>
+  <text key="ender.config.read_failed">Хондани танзимот муяссар нашуд.</text>
+  <text key="ender.config.format_unsupported">Ин формати танзимот дастгирӣ намешавад.</text>
+  <text key="ender.config.json_invalid">Танзимоти JSON нодуруст аст.</text>
+  <text key="ender.config.yaml_invalid">Танзимоти YAML нодуруст аст.</text>
+</translations>

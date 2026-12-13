@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">ການຄຸ້ມຄອງການຄຸ້ມຄອງການຄຸ້ມຄອງ.</text>
+  <text key="ender.config.file_unreadable">ລະຫັດການ Configuration ແມ່ນບໍ່ໄດ້ຖືກນໍາໃຊ້.</text>
+  <text key="ender.config.read_failed">ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດໄດ້ຮັບການອ່ານ.</text>
+  <text key="ender.config.directory_unwritable">ລະຫັດການ configuration ແມ່ນບໍ່ໄດ້ຖືກນໍາໃຊ້.</text>
+  <text key="ender.config.temporary_create_failed">ລະຫັດການອອກແບບ temporary ແມ່ນບໍ່ສາມາດອອກແບບ.</text>
+  <text key="ender.config.temporary_write_failed">ລະຫັດການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນການປະກັນ.</text>
+  <text key="ender.config.replace_failed">ລະຫັດການ configuration ແມ່ນບໍ່ສາມາດເລືອກເອົາ.</text>
+  <text key="ender.config.format_unsupported">ການອອກແບບການອອກແບບນີ້ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</text>
+  <text key="ender.config.json_invalid">ລະຫັດການ JSON ແມ່ນ invalid.</text>
+  <text key="ender.config.root_invalid">ການຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າ</text>
+  <text key="ender.config.json_encode_failed">ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ JSON.</text>
+  <text key="ender.config.yaml_extension_missing">ການຄຸ້ມຄອງ YAML ມີຄວາມຕ້ອງການການພັດທະນາ PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">ການຄຸ້ມຄອງ YAML ແມ່ນ invalid.</text>
+  <text key="ender.config.yaml_encode_failed">ການຄຸ້ມຄອງທີ່ບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ YAML.</text>
+  <text key="ender.config.xml_root_invalid">ການຄຸ້ມຄອງ XML ແມ່ນມີອຸປະກອນ root invalid.</text>
+  <text key="ender.config.xml_extension_missing">ການອອກແບບ XML ມີຄວາມຕ້ອງການການອອກແບບ PHP DOM.</text>
+  <text key="ender.config.xml_invalid">ການຄຸ້ມຄອງ XML ແມ່ນບໍ່ມີຄຸນນະພາບແລະບໍ່ມີຄຸນນະພາບ</text>
+  <text key="ender.config.xml_attributes_missing">ລະຫັດ QR XML ແມ່ນບໍ່ມີອຸປະກອນທີ່ຕ້ອງການ.</text>
+  <text key="ender.config.xml_duplicate">ລະຫັດ QR XML ແມ່ນຖືກນໍາໃຊ້ໂດຍບໍ່ມີ duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.config.xml_float_invalid">ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.config.xml_boolean_invalid">ລະຫັດ QR XML ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.config.xml_type_unsupported">ປະເພດການ cấu hình XML ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</text>
+  <text key="ender.config.xml_encode_failed">ລະຫັດ QR ແມ່ນບໍ່ສາມາດຖືກເຂົ້າລະຫັດເປັນ XML.</text>
+  <text key="ender.config.value_unsupported">ລະຫັດການ configuration ແມ່ນບໍ່ໄດ້ຮັບການສະຫນອງ.</text>
+  <text key="ender.config.path_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມແມ່ນ invalid.</text>
+  <text key="ender.config.values_invalid">ລະຫັດ QR ມີປະເພດທີ່ບໍ່ມີປະເພດທີ່ບໍ່ມີປະເພດ.</text>
+</translations>

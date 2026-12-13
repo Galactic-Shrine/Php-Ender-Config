@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Sida loo isticmaalaa ee configuration file path.</text>
+  <text key="ender.config.file_unreadable">Ma soo xiriir ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan.</text>
+  <text key="ender.config.read_failed">Shiinaha ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</text>
+  <text key="ender.config.directory_unwritable">Shiinaha ah ee ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.config.temporary_create_failed">Haku soo xiriir oo ay ka mid ka mid ka mid ah.</text>
+  <text key="ender.config.temporary_write_failed">Haku soo xiriir oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.config.replace_failed">Shiinaha ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</text>
+  <text key="ender.config.format_unsupported">Saarka soo xiriir oo ku saabsan this configuration format is not supported.</text>
+  <text key="ender.config.json_invalid">JSON waxaa la soo xiriir oo la soo xiriir oo la soo xiriir.</text>
+  <text key="ender.config.root_invalid">Waxaa la soo xiriir ka mid ka mid ka mid ka mid ka mid ka mid ah.</text>
+  <text key="ender.config.json_encode_failed">Ma soo xiriir oo ay ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration waxay ku saabsan PHP YAML ah.</text>
+  <text key="ender.config.yaml_invalid">Qalabka YAML waa inaal.</text>
+  <text key="ender.config.yaml_encode_failed">Ma soo xiriir oo ay ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.config.xml_root_invalid">Xxml waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.config.xml_extension_missing">xml configuration waxay ku saabsan PHP DOM ee dhismaha.</text>
+  <text key="ender.config.xml_invalid">Xxml ayaa la soo xiriir oo ku saabsan inaal oo ku saabsan inaal oo ku saabsan.</text>
+  <text key="ender.config.xml_attributes_missing">Xaarinta xml configuration waxaa la soo xiriir ka mid ka mid ka mid ah.</text>
+  <text key="ender.config.xml_duplicate">Xxml waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.config.xml_integer_invalid">Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka</text>
+  <text key="ender.config.xml_float_invalid">Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka</text>
+  <text key="ender.config.xml_boolean_invalid">Xxml configuration boolean waa mid ka mid ah.</text>
+  <text key="ender.config.xml_type_unsupported">Xalabka xml waa mid ka mid ka mid ah.</text>
+  <text key="ender.config.xml_encode_failed">Xalabka waxaa ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.config.value_unsupported">Waxaa la soo xiriir oo ay ka mid ka mid ah oo ka mid ah.</text>
+  <text key="ender.config.path_invalid">Haku soo xiriir waa inaal.</text>
+  <text key="ender.config.values_invalid">Maqaalka waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+</translations>

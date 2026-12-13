@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>ការគំរុញនេះមិនអាចត្រូវបានអាន។</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>ការបញ្ជាទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់ទម្រង់.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>ប្រព័ន្ធ JSON គឺមិនមែនទេ។</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>កម្រិតនេះគួរតែមានការកំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់កំណត់។</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ JSON ។</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML កម្រិតនេះត្រូវការបន្ថែម PHP YAML ។</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>ប្រព័ន្ធ YAML គឺមិនមានប្រសិទ្ធិភាព។</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>ការគាំទ្រនេះមិនអាចត្រូវបានគាំទ្រដោយ YAML ។</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>ប្រព័ន្ធ XML មានប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>ការបណ្តុះបណ្តាល XML មានការបណ្តុះបណ្តាល PHP DOM ។</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>ការបណ្តាញ XML គឺមិនសុវត្ថិភាពឬមិនសុវត្ថិភាព។</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>ការទាញយកកំណត់ XML មិនមានតម្រូវ atribute ។</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>ការបណ្តាញ XML មានបណ្តាញបណ្តាញបណ្តាញ duplicate ។</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>ការបណ្តុះបណ្តាល XML គឺជាការបណ្តុះបណ្តាលអតិថិជន។</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>ការបណ្តុះបណ្តាល XML decimal គឺមិនមានប្រសិទ្ធិភាព។</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>ការបណ្តុះបណ្តាល XML Boolean គឺមិនមានប្រសិទ្ធិភាព។</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>ប្រភេទគម្រោង XML មិនត្រូវបានគាំទ្រ។</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ XML ។</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រការគាំទ្រ</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>ប្រហែលជាដំណោះស្រាយនៃការបញ្ជាក់គឺមិនមានគុណភាព។</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

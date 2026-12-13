@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Moka ya moka ya moka ya moka.</text>
+  <text key="ender.config.file_unreadable">Moka le moka le moka le moka le moka.</text>
+  <text key="ender.config.read_failed">Moka le Moka le Moka.</text>
+  <text key="ender.config.directory_unwritable">Moka ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.config.temporary_create_failed">Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.config.temporary_write_failed">Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.config.replace_failed">Moka le moka le moka le moka.</text>
+  <text key="ender.config.format_unsupported">Phatlalatšo ya setšatšo ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.json_invalid">Moka ya Moka ya Moka ya Moka ya Moka.</text>
+  <text key="ender.config.root_invalid">Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.json_encode_failed">Moka le mola le mola le mola le mola le mola le mola le mola.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiguransi ya ka php ya YAML.</text>
+  <text key="ender.config.yaml_invalid">Moka ya YAML ya Moka ya Moka ya Moka.</text>
+  <text key="ender.config.yaml_encode_failed">Moka le moka le moka le moka le moka le moka le moka le moka le moka.</text>
+  <text key="ender.config.xml_root_invalid">Moka ya XML ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_extension_missing">Moka ya XML ya moka ya php DOM.</text>
+  <text key="ender.config.xml_invalid">Moka ya XML ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_attributes_missing">Pitsi ya setšho ya XML ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_duplicate">Moka ya XML ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_integer_invalid">Pitsi ya setšho ya XML ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_float_invalid">Pitsi ya setšhomo ya XML ya dikamelo ya go go go go go go go go.</text>
+  <text key="ender.config.xml_boolean_invalid">Pitsi ya boolean ya XML ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_type_unsupported">Moka ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye ye</text>
+  <text key="ender.config.xml_encode_failed">Moka le mola le mola le mola le mola le mola le mola le mola le mola.</text>
+  <text key="ender.config.value_unsupported">Pitsi ya setšatši ya setšatši ya setšatši ya setšatši ya setšatši.</text>
+  <text key="ender.config.path_invalid">Moka ya moka ya moka ya moka ya moka ya moka.</text>
+  <text key="ender.config.values_invalid">Pitsi ya setšho ya setšho ya setšho ya setšho ya setšho.</text>
+</translations>

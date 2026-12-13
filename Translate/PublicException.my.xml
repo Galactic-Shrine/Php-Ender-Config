@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">အဆိုပါ Configuration File Path ကိုအလိုအပ်ပါသည်။</text>
+  <text key="ender.config.file_unreadable">အဆိုပါ Configuration File ကို သို့မဟုတ်မဟုတ်မဟုတ်ပါလိမ့်မယ်.</text>
+  <text key="ender.config.read_failed">အဆိုပါ Configuration ကိုအကြံပြုချက်မရှိပါတယ်.</text>
+  <text key="ender.config.directory_unwritable">အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory အဆိုပါ Configuration Directory</text>
+  <text key="ender.config.temporary_create_failed">အဆိုပါ temporary configuration file ကိုသတ်မှတ်နိုင်ပါတယ်.</text>
+  <text key="ender.config.temporary_write_failed">အဆိုပါ temporary configuration file ကိုသတ်မှတ်နိုင်ပါမဟုတ်။</text>
+  <text key="ender.config.replace_failed">အဆိုပါ configuration file ကိုပြောင်းလဲနိုင်ပါတယ်.</text>
+  <text key="ender.config.format_unsupported">အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အဆိုပါ configuration format ကို အ</text>
+  <text key="ender.config.json_invalid">JSON အဆိုပါ configuration ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.config.root_invalid">အဆိုပါ configuration အဆိုပါ roots အပေါ် အဆိုပါ mapping အပေါ် အဆိုပါ configuration အပေါ် အဆိုပါ mapping အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အပေါ် အ</text>
+  <text key="ender.config.json_encode_failed">အဆိုပါ configuration ကို JSON အဖြစ် encoded ကိုနိုင်ပါမဟုတ်။</text>
+  <text key="ender.config.yaml_extension_missing">YAML ကို configuration ကို PHP YAML ကို extension ကိုကိုလိုအပ်ပါတယ်.</text>
+  <text key="ender.config.yaml_invalid">အဆိုပါ YAML configuration ကို invalid ဖြစ်ပါတယ်.</text>
+  <text key="ender.config.yaml_encode_failed">အဆိုပါ configuration ကို YAML အဖြစ် encoded ကိုနိုင်မဟုတ်။</text>
+  <text key="ender.config.xml_root_invalid">အဆိုပါ XML configuration တစ်ဦး invalid root element ကိုရှိပါတယ်.</text>
+  <text key="ender.config.xml_extension_missing">XML ကို configuration ကို PHP DOM ကို extension ကိုလိုအပ်ပါသည်။</text>
+  <text key="ender.config.xml_invalid">အဆိုပါ XML ကို configuration ကို invalid သို့မဟုတ် unsafe ဖြစ်ပါသည်.</text>
+  <text key="ender.config.xml_attributes_missing">အဆိုပါ XML ကို configuration ကိုအင်္ဂါရပ်များကိုအချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်</text>
+  <text key="ender.config.xml_duplicate">အဆိုပါ XML ကို configuration တစ်ဦး duplicate key ကိုရှိပါတယ်.</text>
+  <text key="ender.config.xml_integer_invalid">အဆိုပါ XML ကို configuration ကို integrator ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.config.xml_float_invalid">အဆိုပါ XML configuration decimal ကိုအခြေခံဖြစ်ပါတယ်။</text>
+  <text key="ender.config.xml_boolean_invalid">အဆိုပါ XML configuration boolean ကိုအဘယ်သူမျှမဖြစ်ပါတယ်.</text>
+  <text key="ender.config.xml_type_unsupported">အဆိုပါ XML ကို configuration ကိုအမျိုးအစားအသုံးပြုမဟုတ်။</text>
+  <text key="ender.config.xml_encode_failed">အဆိုပါ configuration ကို XML ကိုအဖြစ် encoded ကိုနိုင်မဟုတ်။</text>
+  <text key="ender.config.value_unsupported">အဆိုပါ configuration value ကိုအဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို အဆိုပါ configuration value ကို</text>
+  <text key="ender.config.path_invalid">အဆိုပါ configuration လမ်းအမှတ်တံဆိပ် invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.config.values_invalid">အဆိုပါ configuration ကိုအဆိုပါ non-supported value type ကိုရှိပါတယ်။</text>
+</translations>

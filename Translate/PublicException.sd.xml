@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">هڪ فائل پٽ ضرورت آهي.</text>
+  <text key="ender.config.file_unreadable">ان فائل کي لاٿو نه آهي.</text>
+  <text key="ender.config.read_failed">ان جي تعريف پڙهي نه ٿي.</text>
+  <text key="ender.config.directory_unwritable">ان کانئس هڪ ڪتاب نه لکيل آهي.</text>
+  <text key="ender.config.temporary_create_failed">موقت ترتیب فائل پيدا ڪرڻ جي قابل نه آهي.</text>
+  <text key="ender.config.temporary_write_failed">موقت ترتیب فائل کي لکيل نه ڪيو وڃي.</text>
+  <text key="ender.config.replace_failed">فائل کي تعويض نه ڪيو وڃي.</text>
+  <text key="ender.config.format_unsupported">ان تعريف فارميٹ جي مدد نه آهي.</text>
+  <text key="ender.config.json_invalid">JSON کنفائشن ناممکن آهي.</text>
+  <text key="ender.config.root_invalid">ان جي قيدت ۾ هڪ مپنگ شامل ہونا چاہئے.</text>
+  <text key="ender.config.json_encode_failed">ان کي JSON جي طور تي لاٿو نه آهي.</text>
+  <text key="ender.config.yaml_extension_missing">YAML کنيفوشن کي PHP YAML انڊشن جي ضرورت آهي.</text>
+  <text key="ender.config.yaml_invalid">YAML کنفائشن ناممکن آهي.</text>
+  <text key="ender.config.yaml_encode_failed">ان کي YAML جي طور تي لاٿو آهي.</text>
+  <text key="ender.config.xml_root_invalid">XML تعريف ۾ ڪو معذور جذري عنصر آهي.</text>
+  <text key="ender.config.xml_extension_missing">XML تعريف لاء PHP DOM تمديد ضروري آهي.</text>
+  <text key="ender.config.xml_invalid">XML کنيفوشن نامناسب يا محفوظ آهي.</text>
+  <text key="ender.config.xml_attributes_missing">XML تعريف انٽرويو ضرورت آهي.</text>
+  <text key="ender.config.xml_duplicate">XML تعريف ۾ هڪ duplicate key آهي.</text>
+  <text key="ender.config.xml_integer_invalid">هڪ XML تعريف ڪامل ڪامل آهي.</text>
+  <text key="ender.config.xml_float_invalid">هڪ XML کنفائشن ڪيمال ڪو نه آهي.</text>
+  <text key="ender.config.xml_boolean_invalid">XML تعريف بوليان ڪوڙو آهي.</text>
+  <text key="ender.config.xml_type_unsupported">XML جي ترتیب جي نموني جي مدد نه آهي.</text>
+  <text key="ender.config.xml_encode_failed">ان کي XML جي طور تي لاٿو آهي.</text>
+  <text key="ender.config.value_unsupported">هڪ انحصار جي معیار جي مدد نه ڪئي آهي.</text>
+  <text key="ender.config.path_invalid">ان جي تعريف سٽ معذور آهي.</text>
+  <text key="ender.config.values_invalid">ان ۾ هڪ غير مدعوم قسم آهي.</text>
+</translations>

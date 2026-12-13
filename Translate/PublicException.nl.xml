@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Een configuratiebestandspad is vereist.</text>
+  <text key="ender.config.file_unreadable">Het configuratiebestand kan niet worden gelezen.</text>
+  <text key="ender.config.read_failed">De configuratie kon niet gelezen worden.</text>
+  <text key="ender.config.directory_unwritable">De configuratiemap is niet beschrijfbaar.</text>
+  <text key="ender.config.temporary_create_failed">Het tijdelijke configuratiebestand kon niet worden aangemaakt.</text>
+  <text key="ender.config.temporary_write_failed">Het tijdelijke configuratiebestand kon niet worden geschreven.</text>
+  <text key="ender.config.replace_failed">Het configuratiebestand kon niet worden vervangen.</text>
+  <text key="ender.config.format_unsupported">Dit configuratieformaat wordt niet ondersteund.</text>
+  <text key="ender.config.json_invalid">De JSON configuratie is ongeldig.</text>
+  <text key="ender.config.root_invalid">De configuratie moet een mapping bevatten bij de root.</text>
+  <text key="ender.config.json_encode_failed">De configuratie kon niet gecodeerd worden als JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuratie vereist de PHP YAML extensie.</text>
+  <text key="ender.config.yaml_invalid">De YAML configuratie is ongeldig.</text>
+  <text key="ender.config.yaml_encode_failed">De configuratie kon niet gecodeerd worden als YAML.</text>
+  <text key="ender.config.xml_root_invalid">De XML configuratie heeft een ongeldig root element.</text>
+  <text key="ender.config.xml_extension_missing">XML configuratie vereist de PHP DOM extensie.</text>
+  <text key="ender.config.xml_invalid">De XML configuratie is ongeldig of onveilig.</text>
+  <text key="ender.config.xml_attributes_missing">Een XML configuratie-item ontbreekt de vereiste attributen.</text>
+  <text key="ender.config.xml_duplicate">De XML configuratie bevat een dubbele sleutel.</text>
+  <text key="ender.config.xml_integer_invalid">Een XML configuratie integer is ongeldig.</text>
+  <text key="ender.config.xml_float_invalid">Een XML configuratie decimale is ongeldig.</text>
+  <text key="ender.config.xml_boolean_invalid">Een XML-configuratieboolean is ongeldig.</text>
+  <text key="ender.config.xml_type_unsupported">Een XML configuratietype wordt niet ondersteund.</text>
+  <text key="ender.config.xml_encode_failed">De configuratie kon niet gecodeerd worden als XML.</text>
+  <text key="ender.config.value_unsupported">Een configuratiewaarde wordt niet ondersteund.</text>
+  <text key="ender.config.path_invalid">Het configuratiepad is ongeldig.</text>
+  <text key="ender.config.values_invalid">De configuratie bevat een niet ondersteund waardetype.</text>
+</translations>

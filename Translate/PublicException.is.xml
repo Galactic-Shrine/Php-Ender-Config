@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Það er nauðsynlegt að setja upp skreytingu.</text>
+  <text key="ender.config.file_unreadable">Konfigurationsfilið er ekki hægt að lesa.</text>
+  <text key="ender.config.read_failed">Konfiguration var ekki hægt að lesa.</text>
+  <text key="ender.config.directory_unwritable">Konfiguration leikhúsinn er ekki skrifað.</text>
+  <text key="ender.config.temporary_create_failed">Tímabundið skrá var ekki hægt að búa til.</text>
+  <text key="ender.config.temporary_write_failed">Tímabundið skilaboðin gæti ekki verið skrifað.</text>
+  <text key="ender.config.replace_failed">Konfiguration failið gæti ekki verið skipt í stað.</text>
+  <text key="ender.config.format_unsupported">Þessar uppsetningar eru ekki stuðlaðir.</text>
+  <text key="ender.config.json_invalid">JSON uppsetningu er óþægilegt.</text>
+  <text key="ender.config.root_invalid">Þannig að uppsetningu verður að innihalda mapping á rótinu.</text>
+  <text key="ender.config.json_encode_failed">Það er ekki hægt að leyfa upp á JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML kerfi þarf PHP YAML útbreiðslu.</text>
+  <text key="ender.config.yaml_invalid">YAML uppsetningu er óþekkt.</text>
+  <text key="ender.config.yaml_encode_failed">Það er ekki hægt að leyfa upp á YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML-setningu hefur óþekkt rjótaelement.</text>
+  <text key="ender.config.xml_extension_missing">XML skilgreining þarf PHP DOM breytingu.</text>
+  <text key="ender.config.xml_invalid">XML-setningu er óhyggð eða óhyggð.</text>
+  <text key="ender.config.xml_attributes_missing">XML uppsetningu innfang er að missa nauðsynlegir aðgerðir.</text>
+  <text key="ender.config.xml_duplicate">XML-setningu inniheldur duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">XML-setningu í heildinu er óþekkt.</text>
+  <text key="ender.config.xml_float_invalid">XML þúsundsetningu er óþægilegt.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfiguration boolean er óþekkt.</text>
+  <text key="ender.config.xml_type_unsupported">XML skilaboð er ekki stuðlaður.</text>
+  <text key="ender.config.xml_encode_failed">Það er ekki hægt að leyfa uppsetningu sem XML.</text>
+  <text key="ender.config.value_unsupported">Þess vegna styðist ekki uppsetningu.</text>
+  <text key="ender.config.path_invalid">Hugbúnaður leiðin er óþekkt.</text>
+  <text key="ender.config.values_invalid">Hugbúnaður inniheldur ekki stuðlað gildi.</text>
+</translations>

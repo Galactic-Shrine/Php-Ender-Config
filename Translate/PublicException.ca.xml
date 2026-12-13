@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Es requereix un camí al fitxer de configuració.</text>
+  <text key="ender.config.file_unreadable">El fitxer de configuració no es pot llegir.</text>
+  <text key="ender.config.read_failed">No s&#x27; ha pogut llegir la configuració.</text>
+  <text key="ender.config.directory_unwritable">El directori de configuració no es pot escriure.</text>
+  <text key="ender.config.temporary_create_failed">No s&#x27; ha pogut crear el fitxer de configuració temporal.</text>
+  <text key="ender.config.temporary_write_failed">No s&#x27; ha pogut escriure el fitxer de configuració temporal.</text>
+  <text key="ender.config.replace_failed">No s&#x27; ha pogut reemplaçar el fitxer de configuració.</text>
+  <text key="ender.config.format_unsupported">Aquest format de configuració no està implementat.</text>
+  <text key="ender.config.json_invalid">La configuració JSON no és vàlida.</text>
+  <text key="ender.config.root_invalid">La configuració ha de contenir un mapa a la seva arrel.</text>
+  <text key="ender.config.json_encode_failed">La configuració no es pot codificar com a JSON.</text>
+  <text key="ender.config.yaml_extension_missing">La configuració YAML requereix l&#x27; extensió PHP YALML.</text>
+  <text key="ender.config.yaml_invalid">La configuració YAML no és vàlida.</text>
+  <text key="ender.config.yaml_encode_failed">La configuració no es pot codificar com a YALM.</text>
+  <text key="ender.config.xml_root_invalid">La configuració XML té un element arrel no vàlid.</text>
+  <text key="ender.config.xml_extension_missing">La configuració XML requereix l&#x27; extensió PHP DOM.</text>
+  <text key="ender.config.xml_invalid">La configuració de l&#x27; XML no és vàlida o segura.</text>
+  <text key="ender.config.xml_attributes_missing">Falta una entrada de configuració XML per als atributs requerits.</text>
+  <text key="ender.config.xml_duplicate">La configuració XML conté una clau duplicada.</text>
+  <text key="ender.config.xml_integer_invalid">Un enter de configuració XML no és vàlid.</text>
+  <text key="ender.config.xml_float_invalid">Un decimal de configuració XML no és vàlid.</text>
+  <text key="ender.config.xml_boolean_invalid">Un booleà de configuració XML no és vàlid.</text>
+  <text key="ender.config.xml_type_unsupported">Un tipus de configuració XML no està implementat.</text>
+  <text key="ender.config.xml_encode_failed">La configuració no s&#x27; ha pogut codificar com a XML.</text>
+  <text key="ender.config.value_unsupported">Un valor de configuració no està implementat.</text>
+  <text key="ender.config.path_invalid">El camí de configuració no és vàlid.</text>
+  <text key="ender.config.values_invalid">La configuració conté un tipus de valor no acceptat.</text>
+</translations>

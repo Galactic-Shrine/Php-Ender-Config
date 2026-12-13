@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Agbiruk iti configuration file path.</text>
+  <text key="ender.config.file_unreadable">Ti Konfigurasion ti file ket saan a makakita.</text>
+  <text key="ender.config.read_failed">Ti konfiguración ket saan a makakita.</text>
+  <text key="ender.config.directory_unwritable">Ti configuration directory ket isu ti libro.</text>
+  <text key="ender.config.temporary_create_failed">Ti temporary configuration file ket saan a makakita iti dayta.</text>
+  <text key="ender.config.temporary_write_failed">Ti temporary configuration file ket saan a makitana.</text>
+  <text key="ender.config.replace_failed">Ti konfiguración a file ket ti panagturo.</text>
+  <text key="ender.config.format_unsupported">Ti configuration format ket ti panagturo ti panagturo.</text>
+  <text key="ender.config.json_invalid">Ti JSON ti konfiguración ket inaramid.</text>
+  <text key="ender.config.root_invalid">Ti konfiguración ket kinunana a maping iti annak a root.</text>
+  <text key="ender.config.json_encode_failed">Ti konfiguración ket saan a nakodda iti JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Ti YAML ti konfiguración ket ti PHP YAML ti panagturo.</text>
+  <text key="ender.config.yaml_invalid">Ti YAML ti konfiguración ket inaramid.</text>
+  <text key="ender.config.yaml_encode_failed">Ti konfiguración ket saan a nakodda iti YAML.</text>
+  <text key="ender.config.xml_root_invalid">Ti XML configuration ket maysa a invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">Ti konfigurasion iti XML ket ti PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Ti XML configuration ket inaramid iti inaramidda wenno inaramidda.</text>
+  <text key="ender.config.xml_attributes_missing">Ti XML configuration entry ket mangabak dagiti atributo a mangay-ay.</text>
+  <text key="ender.config.xml_duplicate">Ti XML configuration ket maysa a duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">Ti maysa a XML configuration integer ket inal.</text>
+  <text key="ender.config.xml_float_invalid">Ti XML configuration ti decimal ket inal.</text>
+  <text key="ender.config.xml_boolean_invalid">Ti XML configuration boolean ket agturay.</text>
+  <text key="ender.config.xml_type_unsupported">Ti XML configuration ti ti ti ti ti ti ti ti ti ti ti ti.</text>
+  <text key="ender.config.xml_encode_failed">Ti konfiguración ket saan a nag-akod iti XML.</text>
+  <text key="ender.config.value_unsupported">Agbiruk iti configuration value.</text>
+  <text key="ender.config.path_invalid">Agbiruk iti configuration path.</text>
+  <text key="ender.config.values_invalid">Ti konfiguración ket maysa a no-supported value type.</text>
+</translations>

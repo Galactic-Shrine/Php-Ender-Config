@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Yon konfigirasyon dosye pwotè se bezwen.</text>
+  <text key="ender.config.file_unreadable">konfigirasyon dosye pa ka rele.</text>
+  <text key="ender.config.read_failed">konfigirasyon yo pa ka rele.</text>
+  <text key="ender.config.directory_unwritable">Konfigurasyon direktori se pa ekri.</text>
+  <text key="ender.config.temporary_create_failed">Yon dosye konfigirasyon temporèl pa ka kreye.</text>
+  <text key="ender.config.temporary_write_failed">Yon dosye konfigirasyon temporèl pa ka ekri.</text>
+  <text key="ender.config.replace_failed">konfigirasyon dosye pa ka konplike.</text>
+  <text key="ender.config.format_unsupported">Konfigurasyon sa a se pa sipò.</text>
+  <text key="ender.config.json_invalid">konfigirasyon JSON se invalid.</text>
+  <text key="ender.config.root_invalid">konfigirasyon an dwe gen yon mape nan rad li.</text>
+  <text key="ender.config.json_encode_failed">konfigirasyon yo pa ka kode kòm JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigirasyon bezwen pwogram nan PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">konfigirasyon YAML se invalid.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurasyon sa a pa ka kode kòm YAML.</text>
+  <text key="ender.config.xml_root_invalid">Konfigurasyon XML gen yon eleman root invalid.</text>
+  <text key="ender.config.xml_extension_missing">konfigirasyon XML bezwen pwogram nan PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Konfigurasyon an XML se inalye oswa non.</text>
+  <text key="ender.config.xml_attributes_missing">Yon entèn konfigirasyon XML pa gen atributs bezwen.</text>
+  <text key="ender.config.xml_duplicate">XML konfigirasyon gen yon doub klè.</text>
+  <text key="ender.config.xml_integer_invalid">Yon XML konfigirasyon integer se inilè.</text>
+  <text key="ender.config.xml_float_invalid">Yon decimal konfigirasyon XML se invalid.</text>
+  <text key="ender.config.xml_boolean_invalid">Yon XML konfigirasyon boolean se inalye.</text>
+  <text key="ender.config.xml_type_unsupported">Yon ti yo konfigirasyon XML se pa bay sou.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurasyon sa yo pa ka kode kòm XML.</text>
+  <text key="ender.config.value_unsupported">Yon valè konfigirasyon se pa bay.</text>
+  <text key="ender.config.path_invalid">Konfigurasyon pwotè se invalide.</text>
+  <text key="ender.config.values_invalid">Konfigurasyon an gen yon kalite valè non-supported.</text>
+</translations>

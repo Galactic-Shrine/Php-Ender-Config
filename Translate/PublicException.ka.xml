@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.config.file_unreadable">Configuration file არ შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.config.read_failed">Konfiguration არ შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.config.directory_unwritable">რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის არ არის.</text>
+  <text key="ender.config.temporary_create_failed">The temporary configuration file could not be created (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+  <text key="ender.config.temporary_write_failed">The temporary configuration file could not be written. (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა) (კანადა)</text>
+  <text key="ender.config.replace_failed">ფაილი არ შეგიძლიათ გააკეთოთ ფაილი.</text>
+  <text key="ender.config.format_unsupported">ეს ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური.</text>
+  <text key="ender.config.json_invalid">JSON ტექნოლოგიური სისტემა არასოდეს გაკეთებული.</text>
+  <text key="ender.config.root_invalid">The configuration must contain a maping at its root (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+  <text key="ender.config.json_encode_failed">არასოდეს შეგიძლიათ ჩამოტვირთოთ JSON-ზე.</text>
+  <text key="ender.config.yaml_extension_missing">YAML-ის გამოყენებით PHP YAML-ის გამოყენებით.</text>
+  <text key="ender.config.yaml_invalid">YAML რეგისტრაციის გარეშე არასოდეს შეუძლია.</text>
+  <text key="ender.config.yaml_encode_failed">არასოდეს შეგიძლიათ ჩამოტვირთოთ YAML-ზე.</text>
+  <text key="ender.config.xml_root_invalid">XML-ის ფუნქციონირება არ არის invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">XML-ის ფუნქციონირება საჭიროა PHP DOM-ის ფუნქციონირება.</text>
+  <text key="ender.config.xml_invalid">XML-ის ფუნქციონირება არ არის უსაფრთხო ან უსაფრთხო.</text>
+  <text key="ender.config.xml_attributes_missing">XML-ის ფუნქციონირება არ გვაქვს საჭირო ფუნქციონირება.</text>
+  <text key="ender.config.xml_duplicate">XML-ის ფუნქციონირება მოიცავს duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">XML-ის ფუნქციონირების ფუნქციონირების ფუნქციონირება არ არის.</text>
+  <text key="ender.config.xml_float_invalid">XML-ის ფუნქციონირების ფუნქციონირების ფუნქციონირება არ არის.</text>
+  <text key="ender.config.xml_boolean_invalid">XML-ის ფუნქციონირების ფუნქციონირების ფუნქციონირება არ არის საჭირო.</text>
+  <text key="ender.config.xml_type_unsupported">XML-ის ფუნქციონირების ფუნქციონირების ფუნქციონირება არ არის განხორციელებული.</text>
+  <text key="ender.config.xml_encode_failed">არასოდეს შეგიძლიათ ჩამოტვირთოთ XML-ზე.</text>
+  <text key="ender.config.value_unsupported">A configuration value არ არის განხორციელებული.</text>
+  <text key="ender.config.path_invalid">ტრანსპორტის გამოცდილება არასამთავრობოა.</text>
+  <text key="ender.config.values_invalid">The configuration contains an unsupported value type (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+</translations>

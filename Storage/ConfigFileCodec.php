@@ -33,16 +33,16 @@ final class ConfigFileCodec {
                 'php' => self::readPhp($path),
                 'yaml', 'yml' => self::readYaml($content),
                 'xml' => self::readXml($content, $path),
-                default => throw new ConfigException(sprintf('Unsupported configuration format: %s', $extension)),
+                default => throw ConfigException::ForPublicMessage('ender.config.format_unsupported', 'This configuration format is unsupported.', sprintf('Unsupported configuration format: %s', $extension)),
             };
         } catch (JsonException $exception) {
 
-            throw new ConfigException(sprintf('Invalid JSON configuration: %s', $path), 0, $exception);
+            throw ConfigException::ForPublicMessage('ender.config.json_invalid', 'The JSON configuration is invalid.', sprintf('Invalid JSON configuration: %s', $path), 0, $exception);
         }
 
         if (!is_array($values)) {
 
-            throw new ConfigException('Configuration root must be an associative array.');
+            throw ConfigException::ForPublicMessage('ender.config.root_invalid', 'The configuration must contain a mapping at its root.', 'Configuration root must be an associative array.');
         }
 
         return $values;
@@ -60,11 +60,11 @@ final class ConfigFileCodec {
                 'php' => "<?php\n\ndeclare(strict_types=1);\n\nreturn " . var_export($values, true) . ";\n",
                 'yaml', 'yml' => self::writeYaml($values),
                 'xml' => self::writeXml($values),
-                default => throw new ConfigException(sprintf('Unsupported configuration format: %s', $extension)),
+                default => throw ConfigException::ForPublicMessage('ender.config.format_unsupported', 'This configuration format is unsupported.', sprintf('Unsupported configuration format: %s', $extension)),
             };
         } catch (JsonException $exception) {
 
-            throw new ConfigException('Unable to serialize configuration as JSON.', 0, $exception);
+            throw ConfigException::ForPublicMessage('ender.config.json_encode_failed', 'The configuration could not be encoded as JSON.', 'Unable to serialize configuration as JSON.', 0, $exception);
         }
     }
 
@@ -79,14 +79,14 @@ final class ConfigFileCodec {
 
         if (!function_exists('yaml_parse')) {
 
-            throw new ConfigException('YAML requires the optional ext-yaml PHP extension.');
+            throw ConfigException::ForPublicMessage('ender.config.yaml_extension_missing', 'YAML configuration requires the PHP YAML extension.', 'YAML requires the optional ext-yaml PHP extension.');
         }
 
         $data = yaml_parse($content);
 
         if ($data === false) {
 
-            throw new ConfigException('Invalid YAML configuration.');
+            throw ConfigException::ForPublicMessage('ender.config.yaml_invalid', 'The YAML configuration is invalid.', 'Invalid YAML configuration.');
         }
 
         return $data;
@@ -96,14 +96,14 @@ final class ConfigFileCodec {
 
         if (!function_exists('yaml_emit')) {
 
-            throw new ConfigException('YAML requires the optional ext-yaml PHP extension.');
+            throw ConfigException::ForPublicMessage('ender.config.yaml_extension_missing', 'YAML configuration requires the PHP YAML extension.', 'YAML requires the optional ext-yaml PHP extension.');
         }
 
         $yaml = yaml_emit($values, YAML_UTF8_ENCODING);
 
         if (!is_string($yaml)) {
 
-            throw new ConfigException('Failed to serialize YAML configuration.');
+            throw ConfigException::ForPublicMessage('ender.config.yaml_encode_failed', 'The configuration could not be encoded as YAML.', 'Failed to serialize YAML configuration.');
         }
 
         return $yaml;
@@ -116,7 +116,7 @@ final class ConfigFileCodec {
 
         if ($root === null || $root->tagName !== 'configuration') {
 
-            throw new ConfigException(sprintf('Expected <configuration> XML root in %s', $path));
+            throw ConfigException::ForPublicMessage('ender.config.xml_root_invalid', 'The XML configuration has an invalid root element.', sprintf('Expected <configuration> XML root in %s', $path));
         }
 
         return self::readEntries($root);
@@ -126,7 +126,7 @@ final class ConfigFileCodec {
 
         if (!class_exists(DOMDocument::class)) {
 
-            throw new ConfigException('XML configuration requires the optional ext-dom PHP extension.');
+            throw ConfigException::ForPublicMessage('ender.config.xml_extension_missing', 'XML configuration requires the PHP DOM extension.', 'XML configuration requires the optional ext-dom PHP extension.');
         }
 
         $previous = libxml_use_internal_errors(true);
@@ -137,7 +137,7 @@ final class ConfigFileCodec {
 
             if (!$document->loadXML($content, LIBXML_NONET | LIBXML_NOBLANKS) || $document->doctype !== null) {
 
-                throw new ConfigException(sprintf('Malformed or unsafe XML configuration: %s', $path));
+                throw ConfigException::ForPublicMessage('ender.config.xml_invalid', 'The XML configuration is invalid or unsafe.', sprintf('Malformed or unsafe XML configuration: %s', $path));
             }
 
             return $document;
@@ -160,14 +160,14 @@ final class ConfigFileCodec {
 
             if ($child->tagName !== 'entry' || !$child->hasAttribute('key') || !$child->hasAttribute('type')) {
 
-                throw new ConfigException('XML configuration entries require key and type attributes.');
+                throw ConfigException::ForPublicMessage('ender.config.xml_attributes_missing', 'An XML configuration entry is missing required attributes.', 'XML configuration entries require key and type attributes.');
             }
 
             $key = $child->getAttribute('key');
 
             if (array_key_exists($key, $values)) {
 
-                throw new ConfigException(sprintf('Duplicate XML configuration key: %s', $key));
+                throw ConfigException::ForPublicMessage('ender.config.xml_duplicate', 'The XML configuration contains a duplicate key.', sprintf('Duplicate XML configuration key: %s', $key));
             }
 
             $type = $child->getAttribute('type');
@@ -176,14 +176,14 @@ final class ConfigFileCodec {
 
                 'array' => self::readEntries($child),
                 'string' => $string,
-                'integer' => filter_var($string, FILTER_VALIDATE_INT, FILTER_NULL_ON_FAILURE) ?? throw new ConfigException('Invalid XML integer value.'),
-                'float' => is_numeric($string) ? (float) $string : throw new ConfigException('Invalid XML float value.'),
+                'integer' => filter_var($string, FILTER_VALIDATE_INT, FILTER_NULL_ON_FAILURE) ?? throw ConfigException::ForPublicMessage('ender.config.xml_integer_invalid', 'An XML configuration integer is invalid.', 'Invalid XML integer value.'),
+                'float' => is_numeric($string) ? (float) $string : throw ConfigException::ForPublicMessage('ender.config.xml_float_invalid', 'An XML configuration decimal is invalid.', 'Invalid XML float value.'),
                 'boolean' => match ($string) {
                     'true' => true, 'false' => false,
-                    default => throw new ConfigException('Invalid XML boolean value.'),
+                    default => throw ConfigException::ForPublicMessage('ender.config.xml_boolean_invalid', 'An XML configuration boolean is invalid.', 'Invalid XML boolean value.'),
                 },
                 'null' => null,
-                default => throw new ConfigException(sprintf('Unsupported XML configuration value type: %s', $type)),
+                default => throw ConfigException::ForPublicMessage('ender.config.xml_type_unsupported', 'An XML configuration type is unsupported.', sprintf('Unsupported XML configuration value type: %s', $type)),
             };
         }
 
@@ -194,7 +194,7 @@ final class ConfigFileCodec {
 
         if (!class_exists(DOMDocument::class)) {
 
-            throw new ConfigException('XML configuration requires the optional ext-dom PHP extension.');
+            throw ConfigException::ForPublicMessage('ender.config.xml_extension_missing', 'XML configuration requires the PHP DOM extension.', 'XML configuration requires the optional ext-dom PHP extension.');
         }
 
         $document = new DOMDocument('1.0', 'UTF-8');
@@ -203,7 +203,7 @@ final class ConfigFileCodec {
         $document->appendChild($root);
         self::appendEntries($document, $root, $values);
 
-        return $document->saveXML() ?: throw new ConfigException('Unable to serialize XML configuration.');
+        return $document->saveXML() ?: throw ConfigException::ForPublicMessage('ender.config.xml_encode_failed', 'The configuration could not be encoded as XML.', 'Unable to serialize XML configuration.');
     }
 
     private static function appendEntries(DOMDocument $document, DOMElement $parent, array $values): void {
@@ -220,7 +220,7 @@ final class ConfigFileCodec {
                 is_float($value) => 'float',
                 is_bool($value) => 'boolean',
                 $value === null => 'null',
-                default => throw new ConfigException('Unsupported configuration value.'),
+                default => throw ConfigException::ForPublicMessage('ender.config.value_unsupported', 'A configuration value is unsupported.', 'Unsupported configuration value.'),
             };
 
             $element->setAttribute('type', $type);

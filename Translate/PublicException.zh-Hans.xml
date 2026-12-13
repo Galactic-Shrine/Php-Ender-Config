@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">需要一个配置文件路径。</text>
+  <text key="ender.config.file_unreadable">无法读取配置文件。</text>
+  <text key="ender.config.read_failed">配置无法读取。</text>
+  <text key="ender.config.directory_unwritable">配置目录不可写入。</text>
+  <text key="ender.config.temporary_create_failed">无法创建临时配置文件。</text>
+  <text key="ender.config.temporary_write_failed">无法写入临时配置文件。</text>
+  <text key="ender.config.replace_failed">无法替换配置文件。</text>
+  <text key="ender.config.format_unsupported">此配置格式不支持。</text>
+  <text key="ender.config.json_invalid">JSON配置无效.</text>
+  <text key="ender.config.root_invalid">配置必须包含其根部的映射.</text>
+  <text key="ender.config.json_encode_failed">配置无法被编码为 JSON。</text>
+  <text key="ender.config.yaml_extension_missing">YAML配置需要PHP YAML扩展.</text>
+  <text key="ender.config.yaml_invalid">YAML 配置无效。</text>
+  <text key="ender.config.yaml_encode_failed">配置无法被编码为 YAML。</text>
+  <text key="ender.config.xml_root_invalid">XML 配置有一个无效的根元素.</text>
+  <text key="ender.config.xml_extension_missing">XML配置需要PHP DOM扩展.</text>
+  <text key="ender.config.xml_invalid">XML 配置无效或不安全。</text>
+  <text key="ender.config.xml_attributes_missing">XML 配置项缺失所需的属性。</text>
+  <text key="ender.config.xml_duplicate">XML配置包含一个重复的密钥.</text>
+  <text key="ender.config.xml_integer_invalid">XML 配置整数无效。</text>
+  <text key="ender.config.xml_float_invalid">XML 配置小数无效。</text>
+  <text key="ender.config.xml_boolean_invalid">XML 配置布尔无效。</text>
+  <text key="ender.config.xml_type_unsupported">XML 配置类型不支持。</text>
+  <text key="ender.config.xml_encode_failed">配置无法被编码为 XML。</text>
+  <text key="ender.config.value_unsupported">配置值不支持。</text>
+  <text key="ender.config.path_invalid">配置路径无效。</text>
+  <text key="ender.config.values_invalid">配置包含一个不支持的值类型.</text>
+</translations>

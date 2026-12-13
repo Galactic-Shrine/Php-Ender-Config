@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">O nama o nama.</text>
+  <text key="ender.config.file_unreadable">Fail ya konfigure se ka a ka a ka a ka a.</text>
+  <text key="ender.config.read_failed">Le konfigure se ne mo le.</text>
+  <text key="ender.config.directory_unwritable">Diabolo ya konfiguranse se ne diabolo.</text>
+  <text key="ender.config.temporary_create_failed">O nama le faili ya konfigura ya go go go go go go.</text>
+  <text key="ender.config.temporary_write_failed">O nama o nama o nama.</text>
+  <text key="ender.config.replace_failed">Fail ya konfigure se ka a ka a ka a ka a.</text>
+  <text key="ender.config.format_unsupported">O nama ya konfiguranse o nama.</text>
+  <text key="ender.config.json_invalid">JSON le konfigure ya go.</text>
+  <text key="ender.config.root_invalid">O nama morena morena morena morena morena.</text>
+  <text key="ender.config.json_encode_failed">O nama se ne mo le mo le JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiguranse o wa php YAML.</text>
+  <text key="ender.config.yaml_invalid">YAML le konfigure ya go.</text>
+  <text key="ender.config.yaml_encode_failed">O nama se mo le mo le mo ya go ya go ya go ya.</text>
+  <text key="ender.config.xml_root_invalid">O nama ya XML ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_extension_missing">O nama ya XML, o nama ya PHP DOM.</text>
+  <text key="ender.config.xml_invalid">O nama ya XML ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_attributes_missing">A XML konfigure entries ya go ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_duplicate">O nama ya XML ya go ya go ya go ya go.</text>
+  <text key="ender.config.xml_integer_invalid">O nama xml konfigure integer.</text>
+  <text key="ender.config.xml_float_invalid">O nama xml konfigure decimal.</text>
+  <text key="ender.config.xml_boolean_invalid">A XML konfigure boolean se neela.</text>
+  <text key="ender.config.xml_type_unsupported">O nama xml konfigure o nama xml.</text>
+  <text key="ender.config.xml_encode_failed">Le konfiguranse mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo.</text>
+  <text key="ender.config.value_unsupported">O nama o nama o nama o nama</text>
+  <text key="ender.config.path_invalid">O nama ya go ya go ya go.</text>
+  <text key="ender.config.values_invalid">O nama ya go ya go ya go ya go ya go.</text>
+</translations>

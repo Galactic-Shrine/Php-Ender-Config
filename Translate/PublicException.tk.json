@@ -1,0 +1,7 @@
+{
+  "ender.config.file_unreadable": "Sazlama faýlyny okap bolmaýar.",
+  "ender.config.read_failed": "Sazlamany okap bolmady.",
+  "ender.config.format_unsupported": "Bu sazlama formaty goldanylmaýar.",
+  "ender.config.json_invalid": "JSON sazlamasy nädogry.",
+  "ender.config.yaml_invalid": "YAML sazlamasy nädogry."
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Iṣakoso ti a konfigura file path.</text>
+  <text key="ender.config.file_unreadable">Iṣakoso fẹli ti ko le ni ko le.</text>
+  <text key="ender.config.read_failed">Awọn konfigura ti ko le ko le.</text>
+  <text key="ender.config.directory_unwritable">Iṣakoso iṣakoso ni ibamu si ibamu.</text>
+  <text key="ender.config.temporary_create_failed">Iṣakoso ti awọn iṣakoso file ti a ko ti a ko ti a ko ti a ko.</text>
+  <text key="ender.config.temporary_write_failed">Iṣakoso ti awọn iṣakoso file ti a ko ti a ko ti a ko ti a ko ti a ko.</text>
+  <text key="ender.config.replace_failed">Awọn fidio ti konfiguro ti ko le ṣeto.</text>
+  <text key="ender.config.format_unsupported">O ti configuration formati ti wa ni ti wa ni ibamu.</text>
+  <text key="ender.config.json_invalid">JSON awọn iṣakoso ti wa ni ibamu.</text>
+  <text key="ender.config.root_invalid">Iṣakoso ti o ti wa ni o wa ni a maping ni awọn iroyin.</text>
+  <text key="ender.config.json_encode_failed">Iṣakoso ti a ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko ni ko.</text>
+  <text key="ender.config.yaml_extension_missing">YAML iṣakoso ti o ti wa ni awọn PHP YAML iṣakoso.</text>
+  <text key="ender.config.yaml_invalid">YAML iṣakoso ti wa ni ibamu.</text>
+  <text key="ender.config.yaml_encode_failed">Ni ibamu ti ko ti ko ni ko ni ko ni ko ni ko ni ko si YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML configuration ti o ni awọn aṣayan ti o ni awọn aṣayan ti aṣayan ti aṣayan ti aṣayan ti aṣayan ti aṣayan.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration ti o ti wa ni awọn PHP DOM agbegbe.</text>
+  <text key="ender.config.xml_invalid">XML configuration ti wa ni ilọsiwaju tabi agbaye.</text>
+  <text key="ender.config.xml_attributes_missing">A XML Configuration entry ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa.</text>
+  <text key="ender.config.xml_duplicate">Iṣakoso XML ti o ni a duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">A XML configuration integer ti wa ni ibamu.</text>
+  <text key="ender.config.xml_float_invalid">A XML configuration decimal ti wa ni iṣakoso.</text>
+  <text key="ender.config.xml_boolean_invalid">A XML configuration boolean ti wa ni ibamu.</text>
+  <text key="ender.config.xml_type_unsupported">A XML configuration ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.config.xml_encode_failed">Iṣakoso ti o ba ti ko ni ko ni ko ni ko ni ko ni ko ni XML.</text>
+  <text key="ender.config.value_unsupported">Ni a konfigura iṣakoso ti a ti wa ni ibamu.</text>
+  <text key="ender.config.path_invalid">Iṣakoso iṣakoso ni iṣakoso.</text>
+  <text key="ender.config.values_invalid">Iṣakoso ni a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+</translations>

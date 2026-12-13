@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Configuration file path අවශ් ය වේ.</text>
+  <text key="ender.config.file_unreadable">Configuration file එක කියවන්න බැහැ.</text>
+  <text key="ender.config.read_failed">පරිගණකය කියවන්න බැරි වුණා.</text>
+  <text key="ender.config.directory_unwritable">Configuration directory එක ලිව්වේ නැහැ.</text>
+  <text key="ender.config.temporary_create_failed">temporary configuration file එක නිර්මාණය කළ නොහැකිය.</text>
+  <text key="ender.config.temporary_write_failed">temporary configuration file එක ලියන්නට නොහැකි විය.</text>
+  <text key="ender.config.replace_failed">Configuration file එක වෙනස් කරන්න බැහැ.</text>
+  <text key="ender.config.format_unsupported">මෙම Configuration Format එක සහාය නොකර ඇත.</text>
+  <text key="ender.config.json_invalid">JSON පරිගණක අසාර්ථකයි.</text>
+  <text key="ender.config.root_invalid">මෙම පරිගණකයේ මූලාශ් රයේ මෘදුකාංගයක් ඇතුළත් කළ යුතුය.</text>
+  <text key="ender.config.json_encode_failed">මෙම පරිගණකය JSON ලෙස සංකීර්ණ කළ නොහැකිය.</text>
+  <text key="ender.config.yaml_extension_missing">YAML ක්රියාත්මක කිරීම සඳහා PHP YAML ක්රියාත්මක කිරීම අවශ්ය වේ.</text>
+  <text key="ender.config.yaml_invalid">YAML ස්ථාපනය අසාර්ථකයි.</text>
+  <text key="ender.config.yaml_encode_failed">මෙම ස්ථාපනය YAML ලෙස සංකීර්ණ කළ නොහැකිය.</text>
+  <text key="ender.config.xml_root_invalid">XML පරිගණකයේ අසාර්ථක root element එකක් ඇත.</text>
+  <text key="ender.config.xml_extension_missing">XML ස්ථාපනය සඳහා PHP DOM ප්රමාණය අවශ්ය වේ.</text>
+  <text key="ender.config.xml_invalid">XML පරිගණක අසාධාරණ හෝ අසාධාරණ වේ.</text>
+  <text key="ender.config.xml_attributes_missing">XML පරිගණක ඇතුළත අවශ්ය ආකෘති අතුරුදහන් වේ.</text>
+  <text key="ender.config.xml_duplicate">XML පරිගණකයේ duplicate key එකක් ඇතුළත් වේ.</text>
+  <text key="ender.config.xml_integer_invalid">XML පරිගණක සම්පූර්ණයක් අසාර්ථකයි.</text>
+  <text key="ender.config.xml_float_invalid">XML පරිගණක දශකයක් අසාර්ථකයි.</text>
+  <text key="ender.config.xml_boolean_invalid">XML Configuration Boolean එක අසාර්ථකයි.</text>
+  <text key="ender.config.xml_type_unsupported">XML Configuration Type එක සහාය නොකරයි.</text>
+  <text key="ender.config.xml_encode_failed">මෙම ක්රියාත්මකය XML ලෙස ක්රියාත්මක කළ නොහැකිය.</text>
+  <text key="ender.config.value_unsupported">පරිගණක ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල නොවේ</text>
+  <text key="ender.config.path_invalid">පරිගණක මාර්ගය අසාර්ථකයි.</text>
+  <text key="ender.config.values_invalid">මෙම පරිගණකයේ ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය.</text>
+</translations>

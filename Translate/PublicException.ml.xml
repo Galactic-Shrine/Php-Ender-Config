@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Configuration File Path ആവശ്യമാണ്.</text>
+  <text key="ender.config.file_unreadable">Configuration file വായിക്കാനാവില്ല.</text>
+  <text key="ender.config.read_failed">Configuration വായിക്കാനാവില്ല.</text>
+  <text key="ender.config.directory_unwritable">Configuration Directory എന്നത് എഴുതാൻ കഴിയില്ല.</text>
+  <text key="ender.config.temporary_create_failed">പ്രവേശന ഫയൽ സൃഷ്ടിക്കാനാവില്ല.</text>
+  <text key="ender.config.temporary_write_failed">പ്രവേശന ഫയൽ എഴുതി ചെയ്യാൻ കഴിയില്ല.</text>
+  <text key="ender.config.replace_failed">Configuration file മാറ്റാൻ കഴിയില്ല.</text>
+  <text key="ender.config.format_unsupported">ഈ കോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർ</text>
+  <text key="ender.config.json_invalid">JSON Configuration എന്ന നിലവിൽ നിരോധനം ലഭ്യമാണ്.</text>
+  <text key="ender.config.root_invalid">ഇതിന്റെ അടിസ്ഥാനത്തിൽ ഒരു കലാപം ഉണ്ടാകണം.</text>
+  <text key="ender.config.json_encode_failed">JSON എന്ന നിലയിൽ കോഡ് ചെയ്യാൻ കഴിയുന്നില്ല.</text>
+  <text key="ender.config.yaml_extension_missing">YAML configuration PHP YAML extension ആവശ്യമാണ്.</text>
+  <text key="ender.config.yaml_invalid">YAML Configuration ഇല്ലാത്തതാണ്.</text>
+  <text key="ender.config.yaml_encode_failed">കോഡ് YAML എന്ന നിലയിൽ കോഡ് ചെയ്യാൻ കഴിയില്ല.</text>
+  <text key="ender.config.xml_root_invalid">XML കോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർ</text>
+  <text key="ender.config.xml_extension_missing">XML configuration PHP DOM extension ആവശ്യമാണ്.</text>
+  <text key="ender.config.xml_invalid">XML Configuration അവിശ്വസനീയവും സുരക്ഷിതവുമാണ്.</text>
+  <text key="ender.config.xml_attributes_missing">XML Configuration Entrance ആവശ്യമായ അർത്ഥങ്ങൾ നഷ്ടപ്പെടുന്നു.</text>
+  <text key="ender.config.xml_duplicate">XML കോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർഫോർ</text>
+  <text key="ender.config.xml_integer_invalid">XML Configuration Integrator അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.config.xml_float_invalid">XML Configuration Decimal എന്ന നിലവിൽ ഒരു ഡിസൈൽ അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.config.xml_boolean_invalid">XML Configuration Boolean അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.config.xml_type_unsupported">XML Configuration Type എന്നത് സഹായമില്ല.</text>
+  <text key="ender.config.xml_encode_failed">XML എന്ന നിലയിൽ കോഡ് ചെയ്യാൻ കഴിയില്ല.</text>
+  <text key="ender.config.value_unsupported">Configuration value എന്നത് സഹായമില്ല.</text>
+  <text key="ender.config.path_invalid">Configuration Path എന്നത് അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.config.values_invalid">ഒരു ഉയർന്ന അർത്ഥം ഒരു ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന</text>
+</translations>

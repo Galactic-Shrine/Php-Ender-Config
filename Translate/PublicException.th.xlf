@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="th" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>ต้องการพาธของแฟ้มปรับแต่ง</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>ไม่สามารถอ่านแฟ้มปรับแต่งได้</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>ไม่สามารถอ่านค่าปรับแต่งได้</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>ไดเรกทอรีปรับแต่งไม่สามารถเขียนได้</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>ไม่สามารถสร้างแฟ้มค่าปรับแต่งชั่วคราวได้</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>ไม่สามารถเขียนแฟ้มปรับแต่งชั่วคราวได้</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>ไม่สามารถแทนที่แฟ้มปรับแต่งได้</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>การปรับแต่งนี้ไม่รองรับ</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>การปรับแต่ง Json ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>การปรับแต่งจะต้องมีการจับคู่ที่รากของมัน</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>การปรับแต่งไม่สามารถเข้ารหัสเป็น Json ได้</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>การปรับแต่ง YAML ต้องการส่วนขยาย PHP YAML</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>การปรับแต่ง YAML ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>การปรับแต่งไม่สามารถเข้ารหัสเป็น YAML ได้</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>การปรับแต่ง XML มีองค์ประกอบรากที่ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>การปรับแต่ง XML ต้องการส่วนขยาย PHDM</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>การปรับแต่ง XML ไม่ถูกต้องหรือไม่ปลอดภัย</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>รายการการปรับแต่ง XML ขาดคุณสมบัติที่ต้องการ</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>การปรับแต่ง XML มีคีย์ซ้ําอยู่</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>ค่าจํานวนเต็มแฟ้ม XML ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>ค่าทศนิยม XML ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>Holean การปรับแต่ง XML ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>ชนิดของการปรับแต่ง XML ยังไม่รองรับ</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>การปรับแต่งไม่สามารถเข้ารหัสเป็น XML ได้</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ไม่รองรับค่าปรับแต่ง</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>พาธของการปรับแต่งไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>การปรับแต่งมีชนิดของค่าที่ไม่รองรับ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

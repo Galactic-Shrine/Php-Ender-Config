@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Vyžaduje se cesta konfiguračního souboru.</text>
+  <text key="ender.config.file_unreadable">Konfigurační soubor nelze přečíst.</text>
+  <text key="ender.config.read_failed">Konfiguraci nelze přečíst.</text>
+  <text key="ender.config.directory_unwritable">Konfigurační adresář není zapisovatelný.</text>
+  <text key="ender.config.temporary_create_failed">Dočasný konfigurační soubor nelze vytvořit.</text>
+  <text key="ender.config.temporary_write_failed">Dočasný konfigurační soubor nemohl být zapsán.</text>
+  <text key="ender.config.replace_failed">Konfigurační soubor nelze nahradit.</text>
+  <text key="ender.config.format_unsupported">Tento konfigurační formát není podporován.</text>
+  <text key="ender.config.json_invalid">Nastavení JSON je neplatné.</text>
+  <text key="ender.config.root_invalid">Konfigurace musí obsahovat mapování na svém kořene.</text>
+  <text key="ender.config.json_encode_failed">Konfiguraci nelze kódovat jako JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Nastavení YAML vyžaduje rozšíření PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Konfigurace YAML je neplatná.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurace nemohla být kódována jako YAML.</text>
+  <text key="ender.config.xml_root_invalid">Konfigurace XML má neplatný kořenový prvek.</text>
+  <text key="ender.config.xml_extension_missing">XML konfigurace vyžaduje rozšíření PHP.</text>
+  <text key="ender.config.xml_invalid">Konfigurace XML je neplatná nebo nebezpečná.</text>
+  <text key="ender.config.xml_attributes_missing">XML položka konfigurace chybí požadované atributy.</text>
+  <text key="ender.config.xml_duplicate">Konfigurace XML obsahuje duplikát klíče.</text>
+  <text key="ender.config.xml_integer_invalid">XML konfigurační celé číslo je neplatné.</text>
+  <text key="ender.config.xml_float_invalid">XML konfigurační desetinná čárka je neplatná.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfigurační boolean je neplatný.</text>
+  <text key="ender.config.xml_type_unsupported">Typ konfigurace XML není podporován.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguraci nelze kódovat jako XML.</text>
+  <text key="ender.config.value_unsupported">Konfigurační hodnota není podporována.</text>
+  <text key="ender.config.path_invalid">Konfigurační cesta je neplatná.</text>
+  <text key="ender.config.values_invalid">Konfigurace obsahuje nepodporovaný typ hodnoty.</text>
+</translations>

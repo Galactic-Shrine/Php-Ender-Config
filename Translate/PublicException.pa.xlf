@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>ਇੱਕ Configuration File Path ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Konfiguration ਫਾਇਲ ਨੂੰ ਪੜ੍ਹਨ ਕਰ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਕਰ ਸਕਦੇ ਹੋ</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>ਫਾਇਲ ਨੂੰ temporary configuration ਨੂੰ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>ਫਾਇਲ ਤਬਦੀਲ ਕਰਨ ਦੀ ਤਬਦੀਲ ਕਰਨ ਦੀ ਤਬਦੀਲ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>ਫੇਸਬੁੱਕ ਫੇਸਬੁੱਕ ਨੂੰ ਜਵਾਬ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>ਇਹ Konfiguration ਫਾਰਮ ਨੂੰ ਸਹਿਯੋਗ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON ਕੰਬਾਈਨ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Konfiguration ਨੂੰ JSON ਦੇ ਤੌਰ ਤੇ ਕੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML ਕੰਬਾਈਨ ਨੂੰ PHP YAML extension ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>YAML ਕੰਬਾਈਨ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>ਕਾਪੀਰਾਈਟ ਨੂੰ YAML ਦੇ ਤੌਰ ਤੇ ਕੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>XML ਕੰਬਾਈਨ ਵਿੱਚ ਇੱਕ ਨਹੀ ਰੌਸ਼ਨੀ Element ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML ਪ੍ਰਬੰਧਨ PHP DOM ਪ੍ਰਬੰਧਨ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML ਕਾਪੀਰਾਈਟ ਨਹੀ ਹੈ ਜ ਸੁਰੱਖਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>XML Configuration Input ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>XML ਕਾਪੀਰਾਈਟ ਵਿੱਚ ਇੱਕ ਡਬਲਿਟ ਕਲਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>ਇੱਕ XML ਕੰਬਾਈਨ ਕੰਬਾਈਨ ਕੰਬਾਈਨ ਕੰਬਾਈਨ ਕੰਬਾਈਨ ਕੰਬਾਈਨ ਕੰਬਾਈਨ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>XML ਡਿਜ਼ਾਇਨ decimal ਨੂੰ ਨੁਕਸਾਨ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>XML Configuration Boolean ਨੂੰ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>ਇੱਕ XML ਕੰਬਾਈਸ਼ਨ ਕਿਸਮ ਨੂੰ ਸਹਿਯੋਗ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>ਕਾਪੀਰਾਈਟ XML ਦੇ ਤੌਰ ਤੇ ਕਾਪੀਰਾਈਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ਇੱਕ Configuration Value ਨੂੰ ਸਹਿਯੋਗ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>ਕਾਪੀਰਾਈਟ ਟੈਟੂ ਕਾਪੀਰਾਈਟ ਨਹੀ ਹੈ</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;ਤੇ ਕਾਪੀਰਾਈਟ &#x27;</target></trans-unit>
+    </body>
+  </file>
+</xliff>

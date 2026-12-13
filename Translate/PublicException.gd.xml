@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Tha an configure file paths.</text>
+  <text key="ender.config.file_unreadable">The configure file can&#x27;t be read.</text>
+  <text key="ender.config.read_failed">Tha configuraidhean a tha iad fìor.</text>
+  <text key="ender.config.directory_unwritable">Configuration directory a tha thu fìor.</text>
+  <text key="ender.config.replace_failed">The configure file can&#x27;t be replaced.</text>
+  <text key="ender.config.format_unsupported">Tha e Configuration Format a tha thu fìor.</text>
+  <text key="ender.config.json_invalid">Tha i a h-configuration a tha mu dheireadh.</text>
+  <text key="ender.config.root_invalid">Dhùdhaich a tha iad fìor mu dàimh a tha mu fìor mu fìor mu dàimh.</text>
+  <text key="ender.config.json_encode_failed">Tha e a dèanamh a &#x27;coding as a JSON.</text>
+  <text key="ender.config.yaml_invalid">Tha an YAML Configuration an invalid.</text>
+  <text key="ender.config.yaml_encode_failed">Tha mi a dèanamh a tha seo as a YAML.</text>
+  <text key="ender.config.xml_attributes_missing">An XML Configuration Entrance is a dèanamh an attributes.</text>
+  <text key="ender.config.xml_integer_invalid">An XML Configuration Integrator tha iad fìor.</text>
+  <text key="ender.config.xml_float_invalid">An XML Configuration Decimal tha iad fìor.</text>
+  <text key="ender.config.xml_boolean_invalid">An XML Configuration Boolean tha iad fìor.</text>
+  <text key="ender.config.xml_type_unsupported">An XML Configuration Type is non supported.</text>
+  <text key="ender.config.xml_encode_failed">Tha e a dèanamh an XML.</text>
+  <text key="ender.config.value_unsupported">Tha mi a dèanamh configure.</text>
+  <text key="ender.config.path_invalid">Tha an configurail a tha an invalid.</text>
+  <text key="ender.config.values_invalid">The configuration contains an non-supported value type.</text>
+</translations>

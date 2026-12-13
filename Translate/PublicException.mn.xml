@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Конфигурацийн файлын маршрут хэрэгтэй.</text>
+  <text key="ender.config.file_unreadable">Конфигурацийн файл нь ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч.</text>
+  <text key="ender.config.read_failed">Конфигурац нь ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч ч.</text>
+  <text key="ender.config.directory_unwritable">Конфигурацийн каталог нь написан биш юм.</text>
+  <text key="ender.config.temporary_create_failed">Дараа нь конфигурацийн файлыг бий болгож болно.</text>
+  <text key="ender.config.temporary_write_failed">Дараа нь конфигурацийн файлыг бий болгож болно.</text>
+  <text key="ender.config.replace_failed">Конфигурацийн файл нь өөрчилж болно.</text>
+  <text key="ender.config.format_unsupported">Энэ конфигурацийн формат дэмждэггүй.</text>
+  <text key="ender.config.json_invalid">JSON конфигурацийн нь хязгааргүй байна.</text>
+  <text key="ender.config.root_invalid">Конфигурацийн нь их урт дээр харьцуулалт байх ёстой.</text>
+  <text key="ender.config.json_encode_failed">Конфигурацийн JSON гэж шифруулсан байж болохгүй.</text>
+  <text key="ender.config.yaml_extension_missing">YAML конфигурацийн нь PHP YAML ширээж хэрэгтэй.</text>
+  <text key="ender.config.yaml_invalid">YAML конфигурацийн ямар ч байдаг.</text>
+  <text key="ender.config.yaml_encode_failed">Конфигурацийн YAML гэж шифруулсан болно.</text>
+  <text key="ender.config.xml_root_invalid">XML-ийн конфигурац нь хязгааргүй урт элемент байна.</text>
+  <text key="ender.config.xml_extension_missing">XML конфигурацийн PHP DOM ширээж хэрэгтэй.</text>
+  <text key="ender.config.xml_invalid">XML конфигурацийн ямар ч, эсвэл аюулгүй юм.</text>
+  <text key="ender.config.xml_attributes_missing">XML конфигурацийн утас нь шаардлагагүй атрибутын хаана.</text>
+  <text key="ender.config.xml_duplicate">XML конфигурацийн нь дублийн ключтэй байдаг.</text>
+  <text key="ender.config.xml_integer_invalid">XML конфигурацийн цэг нь хязгааргүй юм.</text>
+  <text key="ender.config.xml_float_invalid">XML конфигурацийн хязгааргүй байна.</text>
+  <text key="ender.config.xml_boolean_invalid">XML конфигурацийн боолеан нь хязгааргүй юм.</text>
+  <text key="ender.config.xml_type_unsupported">XML конфигурацийн төрөл нь дэмждэггүй.</text>
+  <text key="ender.config.xml_encode_failed">Конфигурацийн XML гэж шифруулсан байж болохгүй.</text>
+  <text key="ender.config.value_unsupported">Конфигурацийн үнэ нь дэмждэггүй.</text>
+  <text key="ender.config.path_invalid">Конфигурацийн туслах нь ямар ч юм.</text>
+  <text key="ender.config.values_invalid">Конфигурацийн нь дэмжлэггүй үнэ типтэй байдаг.</text>
+</translations>

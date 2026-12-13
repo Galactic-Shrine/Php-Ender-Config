@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="so" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>Sida loo isticmaalaa ee configuration file path.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Ma soo xiriir ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Shiinaha ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Shiinaha ah ee ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Haku soo xiriir oo ay ka mid ka mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Haku soo xiriir oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Shiinaha ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>Saarka soo xiriir oo ku saabsan this configuration format is not supported.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON waxaa la soo xiriir oo la soo xiriir oo la soo xiriir.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Waxaa la soo xiriir ka mid ka mid ka mid ka mid ka mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>Ma soo xiriir oo ay ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML configuration waxay ku saabsan PHP YAML ah.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>Qalabka YAML waa inaal.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>Ma soo xiriir oo ay ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>Xxml waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>xml configuration waxay ku saabsan PHP DOM ee dhismaha.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>Xxml ayaa la soo xiriir oo ku saabsan inaal oo ku saabsan inaal oo ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>Xaarinta xml configuration waxaa la soo xiriir ka mid ka mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>Xxml waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>Xxml configuration boolean waa mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>Xalabka xml waa mid ka mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>Xalabka waxaa ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Waxaa la soo xiriir oo ay ka mid ka mid ah oo ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>Haku soo xiriir waa inaal.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>Maqaalka waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

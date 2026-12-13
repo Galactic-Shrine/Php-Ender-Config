@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Posa ya faili ya konfigure.</text>
+  <text key="ender.config.file_unreadable">Faili ya konfigura na na na na na na na na.</text>
+  <text key="ender.config.read_failed">Konfiguration na na na na na na na na na na na</text>
+  <text key="ender.config.directory_unwritable">Konfiguration directory ya makolinhot.</text>
+  <text key="ender.config.temporary_create_failed">Penza ya faili ya konfigura.</text>
+  <text key="ender.config.temporary_write_failed">Feti ya konfigura ya awali na awali na awali.</text>
+  <text key="ender.config.replace_failed">Faili ya konfiguranza ba na ba na ba na ba.</text>
+  <text key="ender.config.format_unsupported">Formati ya konfigura ya na na na na na.</text>
+  <text key="ender.config.json_invalid">Konfigurasyon ya JSON ya makolinhot.</text>
+  <text key="ender.config.root_invalid">Konfigurasyon musi ya makolinhot na makolinhot.</text>
+  <text key="ender.config.json_encode_failed">Konfigurasyon na na na na na na na na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigura na YAML ya PHP ya YAML.</text>
+  <text key="ender.config.yaml_invalid">YAML Konfiguration ya YAML ya YAML ya YAML.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurasyon na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na.</text>
+  <text key="ender.config.xml_root_invalid">XML konfigura ya na na na na na na na na na na na na na na na</text>
+  <text key="ender.config.xml_extension_missing">XML konfigura na PHP DOM.</text>
+  <text key="ender.config.xml_invalid">XML Konfiguration ya makolinhot ya makolinhot ya makolinhot ya makolinhot ya makolinhot.</text>
+  <text key="ender.config.xml_attributes_missing">XML Konfiguration entries ya melo ya atribut ya melo.</text>
+  <text key="ender.config.xml_duplicate">XML konfigura ya ngoko ya ngoko ya ngoko.</text>
+  <text key="ender.config.xml_integer_invalid">XML Konfiguration integer ya makolinhot.</text>
+  <text key="ender.config.xml_float_invalid">XML Konfiguration Decimal ya makolinhot.</text>
+  <text key="ender.config.xml_boolean_invalid">XML configuration boolean ya makolinhot.</text>
+  <text key="ender.config.xml_type_unsupported">Tango ya konfigura ya XML ya ba.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurasyon na na na na na na na na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.config.value_unsupported">Moko ya moko ya moko ya moko.</text>
+  <text key="ender.config.path_invalid">Posa ya konfigura ilala.</text>
+  <text key="ender.config.values_invalid">Konfigurasyon ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko.</text>
+</translations>

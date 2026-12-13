@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Tarvitaan asetustiedoston polku.</text>
+  <text key="ender.config.file_unreadable">Asetustiedostoa ei voi lukea.</text>
+  <text key="ender.config.read_failed">Asetusta ei voitu lukea.</text>
+  <text key="ender.config.directory_unwritable">Asetushakemistoa ei ole kirjoitettava.</text>
+  <text key="ender.config.temporary_create_failed">Väliaikaista asetustiedostoa ei voitu luoda.</text>
+  <text key="ender.config.temporary_write_failed">Väliaikainen asetustiedostoa ei voitu kirjoittaa.</text>
+  <text key="ender.config.replace_failed">Asetustiedostoa ei voitu korvata.</text>
+  <text key="ender.config.format_unsupported">Tätä asetusmuotoa ei tueta.</text>
+  <text key="ender.config.json_invalid">JSONin asetus on virheellinen.</text>
+  <text key="ender.config.root_invalid">Konfiguraatiossa on oltava kartoitus sen juuresta.</text>
+  <text key="ender.config.json_encode_failed">Konfiguraatiota ei voitu koodata JSONiksi.</text>
+  <text key="ender.config.yaml_extension_missing">YAML kokoonpano edellyttää PHP YAML laajennus.</text>
+  <text key="ender.config.yaml_invalid">YAML- asetus on virheellinen.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguraatiota ei voitu koodata YAML:ksi.</text>
+  <text key="ender.config.xml_root_invalid">XML-konfiguraatiossa on virheellinen juurielementti.</text>
+  <text key="ender.config.xml_extension_missing">XML-asetus vaatii PHP DOM laajennus.</text>
+  <text key="ender.config.xml_invalid">XML-asetus on virheellinen tai vaarallinen.</text>
+  <text key="ender.config.xml_attributes_missing">XML-asetusmerkintä puuttuu vaadituista ominaisuuksista.</text>
+  <text key="ender.config.xml_duplicate">XML-konfiguraatio sisältää kaksoisavaimen.</text>
+  <text key="ender.config.xml_integer_invalid">XML-kokoonpanon kokonaisluku on virheellinen.</text>
+  <text key="ender.config.xml_float_invalid">XML-konfiguraation desimaali on virheellinen.</text>
+  <text key="ender.config.xml_boolean_invalid">XML-asetusboolean on virheellinen.</text>
+  <text key="ender.config.xml_type_unsupported">XML-asetustyyppiä ei tueta.</text>
+  <text key="ender.config.xml_encode_failed">Asetusta ei voitu koodata XML:ksi.</text>
+  <text key="ender.config.value_unsupported">Konfigurointiarvoa ei tueta.</text>
+  <text key="ender.config.path_invalid">Asennuspolku on virheellinen.</text>
+  <text key="ender.config.values_invalid">Konfiguraatiossa on tukematon arvotyyppi.</text>
+</translations>

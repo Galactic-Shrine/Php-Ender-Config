@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">فائل کا روٹ لازمی ہے.</text>
+  <text key="ender.config.file_unreadable">وضع کردہ فائل پڑھی نہیں جا سکتی۔</text>
+  <text key="ender.config.read_failed">وضع قطع نہیں پڑھا جا سکا۔</text>
+  <text key="ender.config.directory_unwritable">فراہم کُنندہ قابلِ استعمال نہیں ہے.</text>
+  <text key="ender.config.temporary_create_failed">عارضی اتصال کی فائل نہیں بنائی جاسکتی.</text>
+  <text key="ender.config.temporary_write_failed">عارضی وضع کردہ فائل نہ لکھی جا سکی۔</text>
+  <text key="ender.config.replace_failed">وضع کردہ فائل کو تبدیل نہیں کیا جاسکتا تھا.</text>
+  <text key="ender.config.format_unsupported">یہ وضع قطع شدہ فارم ہے.</text>
+  <text key="ender.config.json_invalid">جی‌نہیں ۔</text>
+  <text key="ender.config.root_invalid">اِس کی جڑیں مضبوط کرنے کے لیے اِن پر نقش‌ونگار ڈالنا ضروری ہے ۔</text>
+  <text key="ender.config.json_encode_failed">اِس کی بناوٹ کو جون‌جی کے طور پر استعمال نہیں کِیا جا سکتا ۔</text>
+  <text key="ender.config.yaml_extension_missing">یامیل کی دیکھ بھال PHP YAML توسیع کی ضرورت ہوتی ہے۔</text>
+  <text key="ender.config.yaml_invalid">یہ نامناسب نہیں ہے ۔</text>
+  <text key="ender.config.yaml_encode_failed">ای‌میل کے طور پر اس کی پرورش نہیں کی جا سکتی تھی ۔</text>
+  <text key="ender.config.xml_root_invalid">ایکس ایم ایل کی ترکیب میں ایک ناجائز جڑ کا عنصر پایا جاتا ہے۔</text>
+  <text key="ender.config.xml_extension_missing">ایکس ایم ایل کی ضرورت ہے PHPDM توسیع.</text>
+  <text key="ender.config.xml_invalid">ایکس‌میل کی دیکھ‌بھال ناجائز یا غیرقانونی ہے ۔</text>
+  <text key="ender.config.xml_attributes_missing">ایکس ایم ایل وضعی داخلے کے لیے درکار خصوصیات نہیں ہیں۔</text>
+  <text key="ender.config.xml_duplicate">ایکس ایم ایل کی کُنجی ہوتی ہے ۔</text>
+  <text key="ender.config.xml_integer_invalid">ایکس‌میل کی دیکھ‌بھال کرنے والے شخص کو غلط نہیں لگتا ۔</text>
+  <text key="ender.config.xml_float_invalid">ایکس‌میل کی وضع‌قطع ناجائز ہے ۔</text>
+  <text key="ender.config.xml_boolean_invalid">ایک XML کیٹ بوہولان غیر صحیح ہے ۔</text>
+  <text key="ender.config.xml_type_unsupported">ایکس‌میل کی وضع‌قطع غیر واضح ہے ۔</text>
+  <text key="ender.config.xml_encode_failed">اس کی بناوٹ کو XML کے طور پر کوڈ نہیں کیا جا سکتا تھا.</text>
+  <text key="ender.config.value_unsupported">ایک حاملہ قدر غیر پائیدار ہوتی ہے ۔</text>
+  <text key="ender.config.path_invalid">کنیت صحیح ہے ۔</text>
+  <text key="ender.config.values_invalid">حاملہ میں بے شمار قیمتی نوعیت کا ہوتا ہے۔</text>
+</translations>

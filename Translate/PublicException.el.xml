@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Απαιτείται μια διαδρομή αρχείου ρυθμίσεων.</text>
+  <text key="ender.config.file_unreadable">Το αρχείο ρυθμίσεων δεν μπορεί να διαβαστεί.</text>
+  <text key="ender.config.read_failed">Η ρύθμιση δεν ήταν δυνατή η ανάγνωση.</text>
+  <text key="ender.config.directory_unwritable">Ο κατάλογος ρυθμίσεων δεν είναι εγγράψιμος.</text>
+  <text key="ender.config.temporary_create_failed">Το αρχείο προσωρινής ρύθμισης δεν ήταν δυνατό να δημιουργηθεί.</text>
+  <text key="ender.config.temporary_write_failed">Το αρχείο προσωρινής ρύθμισης δεν ήταν δυνατό να γραφτεί.</text>
+  <text key="ender.config.replace_failed">Το αρχείο ρυθμίσεων δεν μπορεί να αντικατασταθεί.</text>
+  <text key="ender.config.format_unsupported">Αυτή η μορφή ρύθμισης δεν υποστηρίζεται.</text>
+  <text key="ender.config.json_invalid">Η ρύθμιση JSON είναι άκυρη.</text>
+  <text key="ender.config.root_invalid">Η διαμόρφωση πρέπει να περιέχει χαρτογράφηση στη ρίζα της.</text>
+  <text key="ender.config.json_encode_failed">Η διαμόρφωση δεν μπορεί να κωδικοποιηθεί ως JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Η διαμόρφωση YAML απαιτεί την επέκταση PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Η ρύθμιση YAML είναι άκυρη.</text>
+  <text key="ender.config.yaml_encode_failed">Η διαμόρφωση δεν μπορεί να κωδικοποιηθεί ως YAML.</text>
+  <text key="ender.config.xml_root_invalid">Οι ρυθμίσεις XML έχουν μη έγκυρο ριζικό στοιχείο.</text>
+  <text key="ender.config.xml_extension_missing">Οι ρυθμίσεις XML απαιτούν την επέκταση PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Οι ρυθμίσεις XML είναι άκυρες ή μη ασφαλείς.</text>
+  <text key="ender.config.xml_attributes_missing">Λείπει μια καταχώρηση ρυθμίσεων XML.</text>
+  <text key="ender.config.xml_duplicate">Οι ρυθμίσεις XML περιέχουν ένα διπλό κλειδί.</text>
+  <text key="ender.config.xml_integer_invalid">Ένας ακέραιος ρύθμισης XML δεν είναι έγκυρος.</text>
+  <text key="ender.config.xml_float_invalid">Ένα δεκαδικό ρύθμισης XML δεν είναι έγκυρο.</text>
+  <text key="ender.config.xml_boolean_invalid">Μια boolean ρύθμιση XML είναι άκυρη.</text>
+  <text key="ender.config.xml_type_unsupported">Ένας τύπος ρύθμισης XML δεν υποστηρίζεται.</text>
+  <text key="ender.config.xml_encode_failed">Η ρύθμιση δεν μπορεί να κωδικοποιηθεί ως XML.</text>
+  <text key="ender.config.value_unsupported">Μια τιμή ρύθμισης δεν υποστηρίζεται.</text>
+  <text key="ender.config.path_invalid">Η διαδρομή ρύθμισης δεν είναι έγκυρη.</text>
+  <text key="ender.config.values_invalid">Η ρύθμιση περιέχει έναν μη υποστηριζόμενο τύπο τιμής.</text>
+</translations>

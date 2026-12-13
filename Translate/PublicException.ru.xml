@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Требуется путь конфигурационного файла.</text>
+  <text key="ender.config.file_unreadable">Конфигурационный файл не читается.</text>
+  <text key="ender.config.read_failed">Конфигурацию прочитать не удалось.</text>
+  <text key="ender.config.directory_unwritable">Каталог конфигурации не является письменным.</text>
+  <text key="ender.config.temporary_create_failed">Временный конфигурационный файл создать не удалось.</text>
+  <text key="ender.config.temporary_write_failed">Временный конфигурационный файл не может быть записан.</text>
+  <text key="ender.config.replace_failed">Конфигурационный файл не может быть заменен.</text>
+  <text key="ender.config.format_unsupported">Данный формат конфигурации не поддерживается.</text>
+  <text key="ender.config.json_invalid">Конфигурация JSON недействительна.</text>
+  <text key="ender.config.root_invalid">Конфигурация должна содержать отображение в ее корне.</text>
+  <text key="ender.config.json_encode_failed">Конфигурация не может быть закодирована как JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Конфигурация YAML требует расширения PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Конфигурация YAML недействительна.</text>
+  <text key="ender.config.yaml_encode_failed">Конфигурация не может быть закодирована как YAML.</text>
+  <text key="ender.config.xml_root_invalid">Конфигурация XML имеет недействительный корневой элемент.</text>
+  <text key="ender.config.xml_extension_missing">Конфигурация XML требует расширения PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Конфигурация XML является недействительной или небезопасной.</text>
+  <text key="ender.config.xml_attributes_missing">В XML-конфигурации отсутствуют необходимые атрибуты.</text>
+  <text key="ender.config.xml_duplicate">Конфигурация XML содержит дублированный ключ.</text>
+  <text key="ender.config.xml_integer_invalid">Целое число конфигураций XML является недействительным.</text>
+  <text key="ender.config.xml_float_invalid">Десятичная конфигурация XML недействительна.</text>
+  <text key="ender.config.xml_boolean_invalid">Конфигурация XML boolean недействительна.</text>
+  <text key="ender.config.xml_type_unsupported">Тип конфигурации XML не поддерживается.</text>
+  <text key="ender.config.xml_encode_failed">Конфигурация не может быть закодирована как XML.</text>
+  <text key="ender.config.value_unsupported">Значение конфигурации не поддерживается.</text>
+  <text key="ender.config.path_invalid">Путь конфигурации недействителен.</text>
+  <text key="ender.config.values_invalid">Конфигурация содержит неподдерживаемый тип значений.</text>
+</translations>

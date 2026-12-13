@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы.</text>
+  <text key="ender.config.file_unreadable">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.read_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.directory_unwritable">Цитата килтереү индексы индексы менән сағыштырғанда (</text>
+  <text key="ender.config.temporary_create_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.temporary_write_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.replace_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.format_unsupported">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.config.json_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда</text>
+  <text key="ender.config.root_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.json_encode_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.yaml_extension_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.yaml_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда</text>
+  <text key="ender.config.yaml_encode_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_root_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_extension_missing">XML конфигурациясы PHP DOM расшифровкаһы бар.</text>
+  <text key="ender.config.xml_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_attributes_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_duplicate">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_integer_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_float_invalid">XML конфигурация децималь ышанмы.</text>
+  <text key="ender.config.xml_boolean_invalid">XML конфигурация булеан менән иман килгәс.</text>
+  <text key="ender.config.xml_type_unsupported">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.xml_encode_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.config.value_unsupported">Цитата килтереү индексы менән сағыштырғанда.</text>
+  <text key="ender.config.path_invalid">Цитата килтереү индексы индексы менән сағыштырғанда (</text>
+  <text key="ender.config.values_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

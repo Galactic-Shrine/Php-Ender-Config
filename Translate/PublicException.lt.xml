@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Fikcijos failas kelias yra būtinas.</text>
+  <text key="ender.config.file_unreadable">Konfigūracijos failas negali būti perskaitytas.</text>
+  <text key="ender.config.read_failed">Konfigūracijos nepavyko perskaityti.</text>
+  <text key="ender.config.directory_unwritable">Konfigūracijos katalogas nėra rašomas.</text>
+  <text key="ender.config.temporary_create_failed">Nepavyko sukurti laikinos konfigūracijos failo.</text>
+  <text key="ender.config.temporary_write_failed">Laikinos konfigūracijos failo įrašyti nepavyko.</text>
+  <text key="ender.config.replace_failed">Konfigūracijos failo pakeisti nepavyko.</text>
+  <text key="ender.config.format_unsupported">@ info: whatsthis</text>
+  <text key="ender.config.json_invalid">JSON konfigūracija yra netinkama.</text>
+  <text key="ender.config.root_invalid">sąrankos šaknyje turi būti kartografavimas.</text>
+  <text key="ender.config.json_encode_failed">Konfigūracijos nepavyko užkoduoti kaip JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigūracija reikalauja PHP YAML pratęsimo.</text>
+  <text key="ender.config.yaml_invalid">YAML konfigūracija yra netinkama.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigūracija negali būti užkoduota kaip YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML konfigūracija turi netinkamą šakninį elementą.</text>
+  <text key="ender.config.xml_extension_missing">XML konfigūracija reikalauja PHP DOM pratęsimo.</text>
+  <text key="ender.config.xml_invalid">XML konfigūracija yra netinkama arba nesaugi.</text>
+  <text key="ender.config.xml_attributes_missing">Trūksta reikalingų XML konfigūracijos įrašo požymių.</text>
+  <text key="ender.config.xml_duplicate">XML konfigūracija turi dvigubą raktą.</text>
+  <text key="ender.config.xml_integer_invalid">XML konfigūracijos sveikasis skaičius neteisingas.</text>
+  <text key="ender.config.xml_float_invalid">XML konfigūracijos dešimtadalis yra netinkamas.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfigūracijos loginis elementas netinkamas.</text>
+  <text key="ender.config.xml_type_unsupported">XML konfigūracijos tipas nepalaikomas.</text>
+  <text key="ender.config.xml_encode_failed">Konfigūracijos nepavyko užkoduoti kaip XML.</text>
+  <text key="ender.config.value_unsupported">Konfigūracijos reikšmė nepalaikoma.</text>
+  <text key="ender.config.path_invalid">Konfigūracijos kelias neteisingas.</text>
+  <text key="ender.config.values_invalid">Konfigūracija turi nepalaikomą reikšmių tipą.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Lokasi berkas konfigurasi diperlukan.</text>
+  <text key="ender.config.file_unreadable">Berkas konfigurasi tidak dapat dibaca.</text>
+  <text key="ender.config.read_failed">Konfigurasi tidak dapat dibaca.</text>
+  <text key="ender.config.directory_unwritable">Direktori konfigurasi tak dapat ditulisi.</text>
+  <text key="ender.config.temporary_create_failed">Berkas konfigurasi sementara tidak dapat dibuat.</text>
+  <text key="ender.config.temporary_write_failed">Berkas konfigurasi sementara tidak dapat ditulis.</text>
+  <text key="ender.config.replace_failed">Berkas konfigurasi tidak dapat diganti.</text>
+  <text key="ender.config.format_unsupported">Format konfigurasi ini tidak didukung.</text>
+  <text key="ender.config.json_invalid">Konfigurasi JSON tidak valid.</text>
+  <text key="ender.config.root_invalid">Konfigurasi harus berisi pemetaan pada akarnya.</text>
+  <text key="ender.config.json_encode_failed">Konfigurasi tidak dapat dikodekan sebagai JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Konfigurasi YAML memerlukan ekstensi PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Konfigurasi YAML tidak valid.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurasi tidak dapat dikodekan sebagai YAML.</text>
+  <text key="ender.config.xml_root_invalid">Konfigurasi XML memiliki elemen root yang tidak valid.</text>
+  <text key="ender.config.xml_extension_missing">Konfigurasi XML memerlukan ekstensi DOM PHP.</text>
+  <text key="ender.config.xml_invalid">Konfigurasi XML tak valid atau tidak aman.</text>
+  <text key="ender.config.xml_attributes_missing">Entri konfigurasi XML kurang atribut yang diperlukan.</text>
+  <text key="ender.config.xml_duplicate">Konfigurasi XML berisi kunci duplikat.</text>
+  <text key="ender.config.xml_integer_invalid">Sebuah integer konfigurasi XML tidak valid.</text>
+  <text key="ender.config.xml_float_invalid">Sebuah desimal konfigurasi XML tidak valid.</text>
+  <text key="ender.config.xml_boolean_invalid">Konfigurasi XML boolean tidak valid.</text>
+  <text key="ender.config.xml_type_unsupported">Jenis konfigurasi XML tak didukung.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurasi tidak dapat dikodekan sebagai XML.</text>
+  <text key="ender.config.value_unsupported">Nilai konfigurasi tidak didukung.</text>
+  <text key="ender.config.path_invalid">Path konfigurasi tak valid.</text>
+  <text key="ender.config.values_invalid">Konfigurasi memuat tipe nilai yang tidak didukung.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Պետք է անհրաժեշտ լինել մի մարտահրավերային մարտահրավեր.</text>
+  <text key="ender.config.file_unreadable">Configuration file- ը չի կարելի կարդալ։</text>
+  <text key="ender.config.read_failed">Կրթությունը չի կարելի կարդալ.</text>
+  <text key="ender.config.directory_unwritable">Հիմնական հոդված՝ Configuration Directory- ը չի կարելի գրել։</text>
+  <text key="ender.config.temporary_create_failed">Ժամանակային սարքավորման ֆիլմը չի կարողացել ստեղծել.</text>
+  <text key="ender.config.temporary_write_failed">Ժամանակային սարքավորման ֆիլմը չի կարողացել գրել։</text>
+  <text key="ender.config.replace_failed">Հիմնական հոդված՝ Configuration File- ը չի կարող փոխվել։</text>
+  <text key="ender.config.format_unsupported">Այս մարտահրավերային մարտահրավերային մարտահրավերային մարտահրավեր չի աջակցում.</text>
+  <text key="ender.config.json_invalid">Հիմնական հոդված՝ JSON-ը սխալ է։</text>
+  <text key="ender.config.root_invalid">Սկիզբ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ</text>
+  <text key="ender.config.json_encode_failed">Հիմնական հոդված՝ Համագործակցությունը չի կարող լինել JSON- ը:</text>
+  <text key="ender.config.yaml_extension_missing">YAML- ի համար անհրաժեշտ է PHP YAML- ի ավելացումը։</text>
+  <text key="ender.config.yaml_invalid">YAML- ի սարքավորումը սխալ է։</text>
+  <text key="ender.config.yaml_encode_failed">Սկիզբը չի կարող լինել YAML- ը:</text>
+  <text key="ender.config.xml_root_invalid">XML- ը կունենա սխալ սխալ սխալ սխալ սխալ.</text>
+  <text key="ender.config.xml_extension_missing">XML- ի համար անհրաժեշտ է PHP DOM-ի ավելացումը։</text>
+  <text key="ender.config.xml_invalid">XML-ը սխալ է կամ վտանգավոր է:</text>
+  <text key="ender.config.xml_attributes_missing">XML configuration entry- ը կորցնում է անհրաժեշտ մանրամասները:</text>
+  <text key="ender.config.xml_duplicate">XML- ը կունենա մի կետը, որը կպատմվի.</text>
+  <text key="ender.config.xml_integer_invalid">XML-ի միավորը սխալ է։</text>
+  <text key="ender.config.xml_float_invalid">XML- ի մարտահրավերային մարտահրավերային մարտահրավերային մարտահրավերային մարտահրավերային մարտահրավերային մարտահրավեր.</text>
+  <text key="ender.config.xml_boolean_invalid">XML configuration boolean- ը սխալ է:</text>
+  <text key="ender.config.xml_type_unsupported">XML- ի սարքավորման սարքավորումը չի աջակցվում։</text>
+  <text key="ender.config.xml_encode_failed">Հիմնական հոդված՝ Համագործակցությունը չի կարող է սխալել XML- ը:</text>
+  <text key="ender.config.value_unsupported">Կրթության արժեքը չպետք է աջակցվի.</text>
+  <text key="ender.config.path_invalid">Ճանապարհորդության քայլը դժվար է.</text>
+  <text key="ender.config.values_invalid">Սկիզբ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ » Հաղթանակներ</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Bir yapılandırma dosyası yolu gereklidir.</text>
+  <text key="ender.config.file_unreadable">yapılandırma dosyası okunamaz.</text>
+  <text key="ender.config.read_failed">konfigürasyon okuyamazdı.</text>
+  <text key="ender.config.directory_unwritable">konfigürasyon rehberi anlaşılabilir değildir.</text>
+  <text key="ender.config.temporary_create_failed">Geçici yapılandırma dosyası oluşturulamadı.</text>
+  <text key="ender.config.temporary_write_failed">Geçici yapılandırma dosyası yazılamaz.</text>
+  <text key="ender.config.replace_failed">yapılandırma dosyası değiştirilemez.</text>
+  <text key="ender.config.format_unsupported">Bu yapılandırma formatı desteklenmez.</text>
+  <text key="ender.config.json_invalid">JSON yapılandırması geçersizdir.</text>
+  <text key="ender.config.root_invalid">Yapı, kökünde bir harita içermelidir.</text>
+  <text key="ender.config.json_encode_failed">Yapı JSON olarak kodlanamazdı.</text>
+  <text key="ender.config.yaml_extension_missing">YAML yapılandırması PHP YAML uzantısını gerektirir.</text>
+  <text key="ender.config.yaml_invalid">YAML yapılandırması geçersizdir.</text>
+  <text key="ender.config.yaml_encode_failed">Yapı, YAML olarak kodlanamazdı.</text>
+  <text key="ender.config.xml_root_invalid">XML yapılandırmasının geçersiz bir kök unsuru vardır.</text>
+  <text key="ender.config.xml_extension_missing">XML yapılandırması PHP DOM uzantısını gerektirir.</text>
+  <text key="ender.config.xml_invalid">XML yapılandırması geçersiz veya güvenli değildir.</text>
+  <text key="ender.config.xml_attributes_missing">XML yapılandırma girişi gerekli niteliklerden yoksundur.</text>
+  <text key="ender.config.xml_duplicate">XML yapılandırması tekrarlanan bir anahtar içerir.</text>
+  <text key="ender.config.xml_integer_invalid">XML yapılandırma tamsayı geçersizdir.</text>
+  <text key="ender.config.xml_float_invalid">Bir XML yapılandırma decimal geçersizdir.</text>
+  <text key="ender.config.xml_boolean_invalid">Bir XML yapılandırması boolean geçersizdir.</text>
+  <text key="ender.config.xml_type_unsupported">XML yapılandırma türü desteklenmez.</text>
+  <text key="ender.config.xml_encode_failed">Yapı XML olarak kodlanamazdı.</text>
+  <text key="ender.config.value_unsupported">Bir yapılandırma değeri desteklenmez.</text>
+  <text key="ender.config.path_invalid">yapılandırma yolu geçersizdir.</text>
+  <text key="ender.config.values_invalid">Yapı, desteklenmeyen bir değer türü içeriyor.</text>
+</translations>

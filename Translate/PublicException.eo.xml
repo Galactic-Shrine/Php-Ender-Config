@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Konfigura dosierpado estas postulata.</text>
+  <text key="ender.config.file_unreadable">La agordo dosiero ne povas esti legita.</text>
+  <text key="ender.config.read_failed">La konfiguracio ne povus esti legita.</text>
+  <text key="ender.config.directory_unwritable">La konfiguracio adresaro ne estas asigno.</text>
+  <text key="ender.config.temporary_create_failed">La provizora konfiguraciodosiero ne povus esti kreita.</text>
+  <text key="ender.config.temporary_write_failed">La provizora konfiguraciodosiero ne povus esti skribita.</text>
+  <text key="ender.config.replace_failed">La agordo dosiero ne povus esti anstataŭigita.</text>
+  <text key="ender.config.format_unsupported">Tiu konfiguracioformato estas nepruvita.</text>
+  <text key="ender.config.json_invalid">La JSON-konfiguracio estas malvalida.</text>
+  <text key="ender.config.root_invalid">La konfiguracio devas enhavi mapadon ĉe sia radiko.</text>
+  <text key="ender.config.json_encode_failed">La konfiguracio ne povus esti ĉifrita kiel JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML-konfiguracio postulas la PHP YAML etendaĵon.</text>
+  <text key="ender.config.yaml_invalid">La YAML-konfiguracio estas malvalida.</text>
+  <text key="ender.config.yaml_encode_failed">La konfiguracio ne povus esti ĉifrita kiel YAML.</text>
+  <text key="ender.config.xml_root_invalid">La XML-konfiguracio havas malvalidan radikelementon.</text>
+  <text key="ender.config.xml_extension_missing">XML-konfiguracio postulas la PHP DOM etendaĵon.</text>
+  <text key="ender.config.xml_invalid">La XML-konfiguracio estas malvalida aŭ nesekura.</text>
+  <text key="ender.config.xml_attributes_missing">XML-konfiguracio mankas postulataj atributoj.</text>
+  <text key="ender.config.xml_duplicate">La XML-konfiguracio enhavas duplikan ŝlosilon.</text>
+  <text key="ender.config.xml_integer_invalid">XML-konfiguracio estas malvalida.</text>
+  <text key="ender.config.xml_float_invalid">XML-konfiguracio decimalo estas malvalida.</text>
+  <text key="ender.config.xml_boolean_invalid">XML-konfiguracio bulea estas malvalida.</text>
+  <text key="ender.config.xml_type_unsupported">XML-konfiguraciospeco estas nepruvita.</text>
+  <text key="ender.config.xml_encode_failed">La konfiguracio ne povus esti ĉifrita kiel XML.</text>
+  <text key="ender.config.value_unsupported">Konfiguracio estas nepruvita.</text>
+  <text key="ender.config.path_invalid">La agordo vojo estas malvalida.</text>
+  <text key="ender.config.values_invalid">La konfiguracio enhavas nepruvitan valorspecon.</text>
+</translations>

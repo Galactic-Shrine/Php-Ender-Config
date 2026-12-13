@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Для гэтага трэба напісаць файл-парад.</text>
+  <text key="ender.config.file_unreadable">Файл не можа быць чытаны.</text>
+  <text key="ender.config.read_failed">Конфігурацыя не можа быць чытана.</text>
+  <text key="ender.config.directory_unwritable">Кнігадрукаванне адкрыла шырокі шлях для</text>
+  <text key="ender.config.temporary_create_failed">Файл не можа быць створаны.</text>
+  <text key="ender.config.temporary_write_failed">Фільм не можа быць напісаны.</text>
+  <text key="ender.config.replace_failed">Файл не можа быць заменены.</text>
+  <text key="ender.config.format_unsupported">Гэтая канфігурацыя формату не падтрымліваецца.</text>
+  <text key="ender.config.json_invalid">Узнагароджанне JSON з&#x27;яўляецца невялікай.</text>
+  <text key="ender.config.root_invalid">Кніга, якую называюць беларускім “высокім” фэнтэзі, расказвае пра хлопцаў.</text>
+  <text key="ender.config.json_encode_failed">Конфігурацыя не можа быць зашифрована як JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML канфігурацыя патрабуе PHP YAML пашырэнне.</text>
+  <text key="ender.config.yaml_invalid">Кніга YAML з&#x27;яўляецца невызначанай.</text>
+  <text key="ender.config.yaml_encode_failed">Гэтая канструкцыя не можа быць зацверджана як YAML.</text>
+  <text key="ender.config.xml_root_invalid">У XML-конфігурацыі ёсць невялікі коренны элемент.</text>
+  <text key="ender.config.xml_extension_missing">XML-конфігурацыя патрабуе PHP DOM пашырэнне.</text>
+  <text key="ender.config.xml_invalid">XML-конфігурацыя небяспечная або небяспечная.</text>
+  <text key="ender.config.xml_attributes_missing">XML-конфігурацыя ўваход не мае патрэбных атрибутаў.</text>
+  <text key="ender.config.xml_duplicate">У XML-конфігурацыі з&#x27;яўляецца дублічны ключ.</text>
+  <text key="ender.config.xml_integer_invalid">XML-конфігурацыя ў цяперашні час не працуе.</text>
+  <text key="ender.config.xml_float_invalid">Узнагароджанне XML-конфігурацыі дзесятнага з&#x27;яўляецца невялікай.</text>
+  <text key="ender.config.xml_boolean_invalid">XML Configuration Boolean з&#x27;яўляецца небяспечным.</text>
+  <text key="ender.config.xml_type_unsupported">Кніга XML не падтрымліваецца.</text>
+  <text key="ender.config.xml_encode_failed">Стварэнне не можа быць зашифрована як XML.</text>
+  <text key="ender.config.value_unsupported">Узнагароджанне не падпарадкоўваецца.</text>
+  <text key="ender.config.path_invalid">Узнагароджанне маршруту невядома.</text>
+  <text key="ender.config.values_invalid">Кніга мае непаўнавартасны тып значэння.</text>
+</translations>

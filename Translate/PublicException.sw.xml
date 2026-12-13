@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Njia ya faili ya usanidi inahitajika.</text>
+  <text key="ender.config.file_unreadable">Faili ya usanidi haiwezi kusomwa.</text>
+  <text key="ender.config.read_failed">Uunganisho haukuweza kusomwa.</text>
+  <text key="ender.config.directory_unwritable">Mwongozo wa ufungaji hauwezi kuandikwa.</text>
+  <text key="ender.config.temporary_create_failed">Faili ya usanidi wa muda haikuweza kuundwa.</text>
+  <text key="ender.config.temporary_write_failed">Faili ya usanidi wa muda haikuweza kuandikwa.</text>
+  <text key="ender.config.replace_failed">Faili ya usanidi haiwezi kubadilishwa.</text>
+  <text key="ender.config.format_unsupported">Muundo huu wa muundo haujaungwa mkono.</text>
+  <text key="ender.config.json_invalid">Uunganisho wa JSON sio sahihi.</text>
+  <text key="ender.config.root_invalid">Mpangilio lazima uwe na ramani kwenye mizizi yake.</text>
+  <text key="ender.config.json_encode_failed">Mfumo huu hauwezi kutumika kama mfumo wa JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Mipangilio ya YAML inahitaji ugani wa PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Uunganisho wa YAML ni batili.</text>
+  <text key="ender.config.yaml_encode_failed">Mfumo wa uendeshaji hauwezi kutambulishwa kama YAML.</text>
+  <text key="ender.config.xml_root_invalid">Mpangilio wa XML una kipengele cha mizizi isiyo sahihi.</text>
+  <text key="ender.config.xml_extension_missing">Mipangilio ya XML inahitaji ugani wa PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Mpangilio wa XML ni batili au sio salama.</text>
+  <text key="ender.config.xml_attributes_missing">Kuingia kwa usanidi wa XML ni kukosa sifa zinazohitajika.</text>
+  <text key="ender.config.xml_duplicate">Mpangilio wa XML una ufunguo wa duplicate.</text>
+  <text key="ender.config.xml_integer_invalid">Uunganisho wa XML ni batili.</text>
+  <text key="ender.config.xml_float_invalid">Configuration ya XML ni batili.</text>
+  <text key="ender.config.xml_boolean_invalid">Mpangilio wa XML boolean sio sahihi.</text>
+  <text key="ender.config.xml_type_unsupported">Aina ya usanidi wa XML haijasaidiwa.</text>
+  <text key="ender.config.xml_encode_failed">Mipangilio haiwezi kutambulishwa kama XML.</text>
+  <text key="ender.config.value_unsupported">Thamani ya usanidi haikubaliwa.</text>
+  <text key="ender.config.path_invalid">Njia ya kuingia ni batili.</text>
+  <text key="ender.config.values_invalid">Mpangilio wa muundo una aina ya thamani isiyosaidiwa.</text>
+</translations>

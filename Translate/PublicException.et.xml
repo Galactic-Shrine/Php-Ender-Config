@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Nõutav on konfiguratsioonifaili asukoht.</text>
+  <text key="ender.config.file_unreadable">Seadistustefaili ei saa lugeda.</text>
+  <text key="ender.config.read_failed">Konfiguratsiooni lugemine nurjus.</text>
+  <text key="ender.config.directory_unwritable">Seadistuste kataloog ei ole kirjutatav.</text>
+  <text key="ender.config.temporary_create_failed">Ajutise seadistustefaili loomine nurjus.</text>
+  <text key="ender.config.temporary_write_failed">Ajutise seadistustefaili kirjutamine nurjus.</text>
+  <text key="ender.config.replace_failed">Konfiguratsioonifaili asendamine nurjus.</text>
+  <text key="ender.config.format_unsupported">See konfiguratsioonivorming ei ole toetatud.</text>
+  <text key="ender.config.json_invalid">JSON- i seadistus on vigane.</text>
+  <text key="ender.config.root_invalid">Konfiguratsioon peab sisaldama kaardistust selle juure juures.</text>
+  <text key="ender.config.json_encode_failed">Seadistusi ei saa kodeerida JSON- ina.</text>
+  <text key="ender.config.yaml_extension_missing">YAML-i konfiguratsioon nõuab PHP YAML laiendust.</text>
+  <text key="ender.config.yaml_invalid">YAML- i seadistus on vigane.</text>
+  <text key="ender.config.yaml_encode_failed">Seadistusi ei saa kodeerida YAML- ina.</text>
+  <text key="ender.config.xml_root_invalid">XML- konfiguratsioonil on vigane juurelement.</text>
+  <text key="ender.config.xml_extension_missing">XML-konfiguratsioon nõuab PHP DOM laiendust.</text>
+  <text key="ender.config.xml_invalid">XML konfiguratsioon on vigane või ebaturvaline.</text>
+  <text key="ender.config.xml_attributes_missing">XML- konfiguratsiooni kirjel puuduvad vajalikud atribuudid.</text>
+  <text key="ender.config.xml_duplicate">XML- konfiguratsioon sisaldab duplikaatvõtit.</text>
+  <text key="ender.config.xml_integer_invalid">XML- seadistuste täisarv on vigane.</text>
+  <text key="ender.config.xml_float_invalid">XML- konfiguratsiooni kümnendkoht on vigane.</text>
+  <text key="ender.config.xml_boolean_invalid">XML- konfiguratsiooni tõeväärtus on vigane.</text>
+  <text key="ender.config.xml_type_unsupported">XML- konfiguratsiooni tüüp ei ole toetatud.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguratsiooni ei saa kodeerida XML- ina.</text>
+  <text key="ender.config.value_unsupported">Seadistuse väärtus ei ole toetatud.</text>
+  <text key="ender.config.path_invalid">Seadistuste asukoht on vigane.</text>
+  <text key="ender.config.values_invalid">Konfiguratsioon sisaldab toetamata väärtustüüpi.</text>
+</translations>

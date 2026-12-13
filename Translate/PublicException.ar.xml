@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">ويلزم إيجاد مسار لملف التكوين.</text>
+  <text key="ender.config.file_unreadable">ولا يمكن قراءة ملف التشكيلة.</text>
+  <text key="ender.config.read_failed">ولا يمكن قراءة التشكيلة.</text>
+  <text key="ender.config.directory_unwritable">دليل التكوين غير قابل للكتابة.</text>
+  <text key="ender.config.temporary_create_failed">ولا يمكن إنشاء ملف التشكيلة المؤقتة.</text>
+  <text key="ender.config.temporary_write_failed">ولا يمكن كتابة ملف التشكيلة المؤقتة.</text>
+  <text key="ender.config.replace_failed">ولا يمكن استبدال ملف التشكيلة.</text>
+  <text key="ender.config.format_unsupported">هذا الشكل غير مدعوم.</text>
+  <text key="ender.config.json_invalid">إعدادات JSON غير صالحة.</text>
+  <text key="ender.config.root_invalid">ويجب أن تتضمن التشكيلة خريطة من جذورها.</text>
+  <text key="ender.config.json_encode_failed">تعذّر ترميز الإعدادات بصيغة JSON.</text>
+  <text key="ender.config.yaml_extension_missing">ويتطلب تشكيلة YAML تمديداً لنظام PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">إعدادات YAML غير صالحة.</text>
+  <text key="ender.config.yaml_encode_failed">ولا يمكن تصنيف التشكيلة على أنها من طراز YAML.</text>
+  <text key="ender.config.xml_root_invalid">عنصر الجذر في إعدادات XML غير صالح.</text>
+  <text key="ender.config.xml_extension_missing">وتتطلب تشكيلة نظام إدارة الموارد البشرية تمديداً لإدارة الشؤون الإنسانية.</text>
+  <text key="ender.config.xml_invalid">إعدادات XML غير صالحة أو غير آمنة.</text>
+  <text key="ender.config.xml_attributes_missing">ولا توجد سمات لازمة لتشكيل نظام XML.</text>
+  <text key="ender.config.xml_duplicate">وتحتوي تشكيلة نظام &amp;quot; XML &amp;quot; على مفتاح مزدوج.</text>
+  <text key="ender.config.xml_integer_invalid">وثلاجة لتشكيل اكسML باطلة.</text>
+  <text key="ender.config.xml_float_invalid">إن عشري لتشكيل الأشعة السينية غير صحيح.</text>
+  <text key="ender.config.xml_boolean_invalid">فصيلة (إكس إم إل) باطلة</text>
+  <text key="ender.config.xml_type_unsupported">ولا يوجد أي دعم لتشكيل نظام XML.</text>
+  <text key="ender.config.xml_encode_failed">ولا يمكن تشفير التشكيلة على أنها من طراز XML.</text>
+  <text key="ender.config.value_unsupported">قيمة التكوين غير مدعومة.</text>
+  <text key="ender.config.path_invalid">طريق التكوين غير صحيح</text>
+  <text key="ender.config.values_invalid">وتحتوي التشكيلة على نوع من القيمة غير المدعومة.</text>
+</translations>

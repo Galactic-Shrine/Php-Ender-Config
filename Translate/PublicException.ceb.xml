@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Ang configuration file path mao ang kinahanglan.</text>
+  <text key="ender.config.file_unreadable">Ang configuration file mao ang hindi mag-read.</text>
+  <text key="ender.config.read_failed">Ang konfiguransiya wala mag-anap.</text>
+  <text key="ender.config.directory_unwritable">Ang configuration directory mao ang wala sa napulo.</text>
+  <text key="ender.config.temporary_create_failed">Ang temporary configuration file mao ang hindi makuha.</text>
+  <text key="ender.config.temporary_write_failed">Ang temporary configuration file mao ang wala sa napulo.</text>
+  <text key="ender.config.replace_failed">Ang configuration file mao ang wala sa pag-usup.</text>
+  <text key="ender.config.format_unsupported">Ang configuration format mao ang wala sa suporta.</text>
+  <text key="ender.config.json_invalid">Ang configuration sa JSON mao ang invalid.</text>
+  <text key="ender.config.root_invalid">Ang configuration mao ang kinabuhi sa mapuping sa iyang root.</text>
+  <text key="ender.config.json_encode_failed">Ang konfiguransiya mao ang hindi nag-coded sa JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Ang konfigurasyon sa YAML nag-awa ang PHP YAML extension.</text>
+  <text key="ender.config.yaml_invalid">Ang YAML configuration mao ang invalid.</text>
+  <text key="ender.config.yaml_encode_failed">Ang konfiguransiya mao ang hindi nag-kod sa YAML.</text>
+  <text key="ender.config.xml_root_invalid">Ang XML configuration adunay usa ka invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">Ang konfigurasyon sa XML nagkakaiban ang PHP DOM extension.</text>
+  <text key="ender.config.xml_invalid">Ang XML configuration mao ang invalid o unsafe.</text>
+  <text key="ender.config.xml_attributes_missing">Ang usa ka XML configuration entry mao ang usa ka mga atributes nga mahibalo.</text>
+  <text key="ender.config.xml_duplicate">Ang XML configuration adunay usa ka duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">Ang usa ka XML configuration integer mao ang halaga.</text>
+  <text key="ender.config.xml_float_invalid">Ang usa ka XML configuration decimal mao ang halaga.</text>
+  <text key="ender.config.xml_boolean_invalid">Ang usa ka XML configuration boolean mao ang halaga.</text>
+  <text key="ender.config.xml_type_unsupported">Ang usa ka XML configuration type mao ang wala sa pag-usup.</text>
+  <text key="ender.config.xml_encode_failed">Ang configuration mao ang hindi nag-coded sa XML.</text>
+  <text key="ender.config.value_unsupported">Ang usa ka configuration value mao ang wala.</text>
+  <text key="ender.config.path_invalid">Ang configuration path mao ang invalid.</text>
+  <text key="ender.config.values_invalid">Ang configuration adunay usa ka unsupported value type.</text>
+</translations>

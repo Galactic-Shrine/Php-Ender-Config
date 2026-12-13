@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Es necessari un fil de configuracion.</text>
+  <text key="ender.config.file_unreadable">Lo fichièr de configuracion es pas legit.</text>
+  <text key="ender.config.read_failed">La configuracion se pòt pas legir.</text>
+  <text key="ender.config.directory_unwritable">Lo directori de configuracion es pas escrichable.</text>
+  <text key="ender.config.temporary_create_failed">Lo fichièr de configuracion temporara es pas possible de crear.</text>
+  <text key="ender.config.temporary_write_failed">Lo fichièr de configuracion temporara es pas possible d&#x27;escriure.</text>
+  <text key="ender.config.replace_failed">Lo fichièr de configuracion es pas remplaçat.</text>
+  <text key="ender.config.format_unsupported">Aqueste format de configuracion es pas supportat.</text>
+  <text key="ender.config.json_invalid">La configuracion JSON es invalida.</text>
+  <text key="ender.config.root_invalid">La configuracion pòt contenir un mapping a sa raïna.</text>
+  <text key="ender.config.json_encode_failed">La configuracion pòt pas èsser encodada coma JSON.</text>
+  <text key="ender.config.yaml_extension_missing">La configuracion YAML requere l&#x27;extension PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">La configuracion YAML es invalida.</text>
+  <text key="ender.config.yaml_encode_failed">La configuracion pòt pas èsser encodada coma YAML.</text>
+  <text key="ender.config.xml_root_invalid">La configuracion XML a un element de raïm invalida.</text>
+  <text key="ender.config.xml_extension_missing">La configuracion XML requere l&#x27;extension PHP DOM.</text>
+  <text key="ender.config.xml_invalid">La configuracion XML es inexistenta o insegura.</text>
+  <text key="ender.config.xml_attributes_missing">L&#x27;entrada de la configuracion XML manca d&#x27;atributs requerits.</text>
+  <text key="ender.config.xml_duplicate">La configuracion XML contenguèt una clau duplica.</text>
+  <text key="ender.config.xml_integer_invalid">Una configuracion XML entièra es invalida.</text>
+  <text key="ender.config.xml_float_invalid">Una configuracion XML decimal es invalida.</text>
+  <text key="ender.config.xml_boolean_invalid">Un boolean de configuracion XML es invalid.</text>
+  <text key="ender.config.xml_type_unsupported">Un tipe de configuracion XML es pas suportat.</text>
+  <text key="ender.config.xml_encode_failed">La configuracion pòt pas èsser encodada coma XML.</text>
+  <text key="ender.config.value_unsupported">Un valor de configuracion es pas suportat.</text>
+  <text key="ender.config.path_invalid">Lo sistèma de configuracion es inexistent.</text>
+  <text key="ender.config.values_invalid">La configuracion contenguèt un tipe de valor non suportat.</text>
+</translations>

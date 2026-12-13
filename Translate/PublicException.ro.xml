@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Este necesară o cale de configurare a fișierului.</text>
+  <text key="ender.config.file_unreadable">Fișierul de configurare nu poate fi citit.</text>
+  <text key="ender.config.read_failed">Configuraţia nu a putut fi citită.</text>
+  <text key="ender.config.directory_unwritable">Dosarul de configurare nu este scris.</text>
+  <text key="ender.config.temporary_create_failed">Fișierul de configurare temporară nu a putut fi creat.</text>
+  <text key="ender.config.temporary_write_failed">Fișierul de configurare temporară nu a putut fi scris.</text>
+  <text key="ender.config.replace_failed">Fișierul de configurare nu a putut fi înlocuit.</text>
+  <text key="ender.config.format_unsupported">Acest format de configurare este nesuportat.</text>
+  <text key="ender.config.json_invalid">Configuraţia JSON este invalidă.</text>
+  <text key="ender.config.root_invalid">Configurația trebuie să conțină o cartografiere la rădăcina sa.</text>
+  <text key="ender.config.json_encode_failed">Configuraţia nu a putut fi codificată ca JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Configuraţia YAML necesită extensia PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Configuraţia YAML este invalidă.</text>
+  <text key="ender.config.yaml_encode_failed">Configurația nu a putut fi codificată ca YAML.</text>
+  <text key="ender.config.xml_root_invalid">Configurația XML are un element rădăcină invalid.</text>
+  <text key="ender.config.xml_extension_missing">Configurația XML necesită extensia PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Configurația XML este invalidă sau nesigură.</text>
+  <text key="ender.config.xml_attributes_missing">O intrare de configurare XML lipsește atributele necesare.</text>
+  <text key="ender.config.xml_duplicate">Configurația XML conține o cheie duplicată.</text>
+  <text key="ender.config.xml_integer_invalid">Un număr întreg de configurare XML este invalid.</text>
+  <text key="ender.config.xml_float_invalid">O zecimală a configurației XML nu este validă.</text>
+  <text key="ender.config.xml_boolean_invalid">Un boolean de configurare XML nu este valid.</text>
+  <text key="ender.config.xml_type_unsupported">Un tip de configurare XML este nesuportat.</text>
+  <text key="ender.config.xml_encode_failed">Configurația nu a putut fi codificată ca XML.</text>
+  <text key="ender.config.value_unsupported">O valoare de configurare este nesuportată.</text>
+  <text key="ender.config.path_invalid">Calea de configurare este invalidă.</text>
+  <text key="ender.config.values_invalid">Configuraţia conţine un tip de valoare nesusţinut.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">En konfigurationsfilväg krävs.</text>
+  <text key="ender.config.file_unreadable">Konfigurationsfilen kan inte läsas.</text>
+  <text key="ender.config.read_failed">Konfigurationen kunde inte läsas.</text>
+  <text key="ender.config.directory_unwritable">Konfigurationskatalogen är inte skrivbar.</text>
+  <text key="ender.config.temporary_create_failed">Den tillfälliga konfigurationsfilen kunde inte skapas.</text>
+  <text key="ender.config.temporary_write_failed">Den tillfälliga konfigurationsfilen kunde inte skrivas.</text>
+  <text key="ender.config.replace_failed">Konfigurationsfilen kan inte ersättas.</text>
+  <text key="ender.config.format_unsupported">Detta konfigurationsformat stöds inte.</text>
+  <text key="ender.config.json_invalid">JSON konfigurationen är ogiltig.</text>
+  <text key="ender.config.root_invalid">Konfigurationen måste innehålla en kartläggning vid dess rot.</text>
+  <text key="ender.config.json_encode_failed">Konfigurationen kunde inte kodas som JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML-konfiguration kräver PHP YAML-förlängning.</text>
+  <text key="ender.config.yaml_invalid">YAML-konfigurationen är ogiltig.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurationen kunde inte kodas som YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML-konfigurationen har ett ogiltigt rotlement.</text>
+  <text key="ender.config.xml_extension_missing">XML-konfiguration kräver PHP DOM-förlängning.</text>
+  <text key="ender.config.xml_invalid">XML konfigurationen är ogiltig eller osäker.</text>
+  <text key="ender.config.xml_attributes_missing">En XML-konfigurationsinmatning saknas nödvändiga attribut.</text>
+  <text key="ender.config.xml_duplicate">XML-konfigurationen innehåller en dubblett nyckel.</text>
+  <text key="ender.config.xml_integer_invalid">Ett XML-konfigurationsintegrat är ogiltigt.</text>
+  <text key="ender.config.xml_float_invalid">En XML konfiguration decimal är ogiltig.</text>
+  <text key="ender.config.xml_boolean_invalid">En XML konfiguration boolean är ogiltig.</text>
+  <text key="ender.config.xml_type_unsupported">En XML-konfigurationstyp stöds inte.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurationen kunde inte kodas som XML.</text>
+  <text key="ender.config.value_unsupported">Ett konfigurationsvärde stöds inte.</text>
+  <text key="ender.config.path_invalid">Konfigurationsvägen är ogiltig.</text>
+  <text key="ender.config.values_invalid">Konfigurationen innehåller en osupporterad värdetyp.</text>
+</translations>

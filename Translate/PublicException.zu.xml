@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">I-configuration file path isikhwama.</text>
+  <text key="ender.config.file_unreadable">I-file ye-configuration ayikeza kuqala.</text>
+  <text key="ender.config.read_failed">I-configuration ayikwazi kuqala.</text>
+  <text key="ender.config.directory_unwritable">I-configuration directory ayikuthunyelwe.</text>
+  <text key="ender.config.temporary_create_failed">I-file ye-configuration ye-temporary ayikwazi ukuvelisa.</text>
+  <text key="ender.config.temporary_write_failed">I-file ye-configuration ye-temporary ayikwazi kubhalwe.</text>
+  <text key="ender.config.replace_failed">I-file ye-configuration ayikwazi kubhalwe.</text>
+  <text key="ender.config.format_unsupported">I-configuration format isizindiza.</text>
+  <text key="ender.config.json_invalid">I-JSON ibhizinisi ayikwazi.</text>
+  <text key="ender.config.root_invalid">I-configuration must contain a maping at its root.</text>
+  <text key="ender.config.json_encode_failed">I-configuration ayikwazi ku-cod as JSON.</text>
+  <text key="ender.config.yaml_extension_missing">I-YAML ibhizinisi kufanele i-PHP YAML ibhizinisi.</text>
+  <text key="ender.config.yaml_invalid">I-YAML ibhizinisi ayikwazi.</text>
+  <text key="ender.config.yaml_encode_failed">I-configuration ayikwazi ku-cod as YAML.</text>
+  <text key="ender.config.xml_root_invalid">I-XML ibhizinisi kuyinto ibhizinisi ibhizinisi ibhizinisi ibhizinisi.</text>
+  <text key="ender.config.xml_extension_missing">I-XML ibhizinisi kufuneka i-PHP DOM ibhizinisi.</text>
+  <text key="ender.config.xml_invalid">I-XML ibhizinisi kuyinto isikhumba noma isikhumba.</text>
+  <text key="ender.config.xml_attributes_missing">Umthamo ye-XML ye-configuration ayikeza i-atributs ezivela.</text>
+  <text key="ender.config.xml_duplicate">I-XML ibhizinisi kuyinto ibhizinisi ye-Duplicate.</text>
+  <text key="ender.config.xml_integer_invalid">Umthamo ye-XML ye-integration ye-cloud ye-cloud ye-cloud ye-cloud ye-cloud ye-cloud ye-cloud.</text>
+  <text key="ender.config.xml_float_invalid">Umthamo ye-XML ye-Decimal isikhumba.</text>
+  <text key="ender.config.xml_boolean_invalid">I-XML configuration boolean ayikho.</text>
+  <text key="ender.config.xml_type_unsupported">I-tipe ye-XML ye-configuration isizindiza.</text>
+  <text key="ender.config.xml_encode_failed">I-configuration ayikwazi ku-cod as XML.</text>
+  <text key="ender.config.value_unsupported">I-configuration value is isizindiza.</text>
+  <text key="ender.config.path_invalid">I-configuration path kuyinto inkinga.</text>
+  <text key="ender.config.values_invalid">I-configuration ayikeza i-imeyili ye-imeyili ye-imeyili.</text>
+</translations>

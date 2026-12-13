@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">די קובץ קובץ קובץ קובץ קובץ נדרש.</text>
+  <text key="ender.config.file_unreadable">אין די קובץ די קובץ די קובץ די קובץ די קובץ.</text>
+  <text key="ender.config.read_failed">אין די קונפליקט האט אפשר לקרוא.</text>
+  <text key="ender.config.directory_unwritable">דער דיקטור אין דיקטור אין דיקטור.</text>
+  <text key="ender.config.temporary_create_failed">אין די קובץ איז אפשר לייצר.</text>
+  <text key="ender.config.temporary_write_failed">אין די קובץ איז אפשר לכתוב.</text>
+  <text key="ender.config.replace_failed">אין די קובץ איז אפשר להחליף.</text>
+  <text key="ender.config.format_unsupported">דער גרייקט איז לא תומך.</text>
+  <text key="ender.config.json_invalid">די JSON קאַמפּאַפאַטיונג איז אַ פאַטיש.</text>
+  <text key="ender.config.root_invalid">די פּרייַבן איז אַ פּרייַבן אויף די שורש.</text>
+  <text key="ender.config.json_encode_failed">די קוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.</text>
+  <text key="ender.config.yaml_extension_missing">יאמל קוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.</text>
+  <text key="ender.config.yaml_invalid">דער יאמל איז אַ פאַקלייקט.</text>
+  <text key="ender.config.yaml_encode_failed">די קוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.</text>
+  <text key="ender.config.xml_root_invalid">די XML קונפליקט האט אַ אינפלייקט שורש.</text>
+  <text key="ender.config.xml_extension_missing">די XML Configuration requires the PHP DOM extension. די XML Configuration requires the PHP DOM extension.</text>
+  <text key="ender.config.xml_invalid">די XML קונפליקט איז אינטליגנטיע או חסר אבטחה.</text>
+  <text key="ender.config.xml_attributes_missing">די XML Configuration Input איז געפירט אין דרישה אקטריפט.</text>
+  <text key="ender.config.xml_duplicate">די XML קונפליקט אין די די די די די די די די די די די די די די די די די די די.</text>
+  <text key="ender.config.xml_integer_invalid">אין די XML Configuration Integrator אין די XML Configuration Integrator אין די XML Configuration Integrator אין די XML Configuration Integrator.</text>
+  <text key="ender.config.xml_float_invalid">אין די XML Configuration Decimal אין די XML Configuration Decimal אין די XML Configuration.</text>
+  <text key="ender.config.xml_boolean_invalid">אַ XML Configuration Boolean איז אַ פאַלאַל.</text>
+  <text key="ender.config.xml_type_unsupported">אַ XML קאַפאַפאַטיאָן טיפוסי איז לא תומך.</text>
+  <text key="ender.config.xml_encode_failed">די קוואַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַפאַ.</text>
+  <text key="ender.config.value_unsupported">אין די ערך קונפליקט איז לא תומך.</text>
+  <text key="ender.config.path_invalid">אין די קייט אין אינטליגנציה.</text>
+  <text key="ender.config.values_invalid">די פּרייַבן איז אַ ערך טיפוסי אין תמיכה.</text>
+</translations>

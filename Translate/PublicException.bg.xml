@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Изисква се конфигурационен файлов път.</text>
+  <text key="ender.config.file_unreadable">Конфигурационният файл не може да бъде прочетен.</text>
+  <text key="ender.config.read_failed">Конфигурацията не може да бъде прочетена.</text>
+  <text key="ender.config.directory_unwritable">Директорията на конфигурацията не се пише.</text>
+  <text key="ender.config.temporary_create_failed">Не може да бъде създаден временен конфигурационен файл.</text>
+  <text key="ender.config.temporary_write_failed">Временното конфигурационно досие не може да бъде написано.</text>
+  <text key="ender.config.replace_failed">Конфигурационният файл не може да бъде заменен.</text>
+  <text key="ender.config.format_unsupported">Форматът на конфигурацията не е поддържан.</text>
+  <text key="ender.config.json_invalid">Конфигурацията на JSON е невалидна.</text>
+  <text key="ender.config.root_invalid">Конфигурацията трябва да съдържа карта в корена си.</text>
+  <text key="ender.config.json_encode_failed">Конфигурацията не може да бъде кодирана като JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Конфигурацията YAML изисква разширението на PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Конфигурацията на YAML е невалидна.</text>
+  <text key="ender.config.yaml_encode_failed">Конфигурацията не може да бъде кодирана като YAML.</text>
+  <text key="ender.config.xml_root_invalid">Конфигурацията XML има невалиден коренен елемент.</text>
+  <text key="ender.config.xml_extension_missing">Конфигурацията XML изисква разширението PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Конфигурацията XML е невалидна или опасна.</text>
+  <text key="ender.config.xml_attributes_missing">Липсват необходимите атрибути на XML конфигурацията.</text>
+  <text key="ender.config.xml_duplicate">Конфигурацията XML съдържа дубликатен ключ.</text>
+  <text key="ender.config.xml_integer_invalid">Общото число на XML конфигурацията е невалидно.</text>
+  <text key="ender.config.xml_float_invalid">Десетичният знак на XML конфигурацията е невалиден.</text>
+  <text key="ender.config.xml_boolean_invalid">Настройката XML е невалидна.</text>
+  <text key="ender.config.xml_type_unsupported">Типът XML конфигурация не се поддържа.</text>
+  <text key="ender.config.xml_encode_failed">Конфигурацията не може да бъде кодирана като XML.</text>
+  <text key="ender.config.value_unsupported">Конфигурационната стойност не се поддържа.</text>
+  <text key="ender.config.path_invalid">Конфигурационният път е невалиден.</text>
+  <text key="ender.config.values_invalid">Конфигурацията съдържа неподдържан тип стойност.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Mae&#x27;r ffeil configuration yn cael ei ddefnyddio.</text>
+  <text key="ender.config.file_unreadable">Mae&#x27;r ffeil configuration yn cael ei leedu.</text>
+  <text key="ender.config.read_failed">Mae&#x27;r ffeil yn cael ei leith.</text>
+  <text key="ender.config.directory_unwritable">Mae&#x27;r ffatri configuration yn cael ei ffatri.</text>
+  <text key="ender.config.temporary_create_failed">Mae&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil.</text>
+  <text key="ender.config.temporary_write_failed">Mae&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil.</text>
+  <text key="ender.config.replace_failed">Mae&#x27;r ffeil configuration yn cael ei gynhyrchu.</text>
+  <text key="ender.config.format_unsupported">Mae&#x27;r format yn cael ei gynhyrchu.</text>
+  <text key="ender.config.json_invalid">Mae&#x27;r cwsmeriaid JSON yn defnydd.</text>
+  <text key="ender.config.root_invalid">Mae&#x27;r ffeil yn cael ei wneud yn y ffeil yn y coron.</text>
+  <text key="ender.config.json_encode_failed">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML cwsmeriaid yn cael ei ddefnyddio y PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Mae&#x27;r yaml yn cael ei ddefnyddio.</text>
+  <text key="ender.config.yaml_encode_failed">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y YAML.</text>
+  <text key="ender.config.xml_root_invalid">Mae&#x27;r cwsmeriaid XML yn cael ei wneud yn un element cwsmeriaid yn defnydd.</text>
+  <text key="ender.config.xml_extension_missing">Mae&#x27;r cwsmeriaid XML yn cael ei ddefnyddio ar gyfer PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Mae&#x27;r cwsmeriaid XML yn defnydd o defnydd o defnydd.</text>
+  <text key="ender.config.xml_attributes_missing">Mae&#x27;r ffatri XML yn cael ei ffatri atriadau ar gyfer.</text>
+  <text key="ender.config.xml_duplicate">Mae&#x27;r cwsmeriaid XML yn cynnwys un cwsmeriaid duplicate.</text>
+  <text key="ender.config.xml_integer_invalid">Ymchwiliad XML yn cael ei ddefnyddio.</text>
+  <text key="ender.config.xml_float_invalid">Mae&#x27;r decimal yn cael ei ddefnyddio yn XML.</text>
+  <text key="ender.config.xml_boolean_invalid">Mae&#x27;r XML configuration boolean yn defnyddiol.</text>
+  <text key="ender.config.xml_type_unsupported">Mae&#x27;r tip XML yn cael ei gynhyrchu.</text>
+  <text key="ender.config.xml_encode_failed">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn XML.</text>
+  <text key="ender.config.value_unsupported">Mae&#x27;r cwsmeriaid yn cael ei gynhyrchu.</text>
+  <text key="ender.config.path_invalid">Mae&#x27;r ffeil yn cael ei ffeil.</text>
+  <text key="ender.config.values_invalid">Mae&#x27;r ffeil yn cynnwys&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Umnini: Umnini: Umnini: Umnini: Umnini: Umnini: Umnini: Umnini: Umnini:</text>
+  <text key="ender.config.file_unreadable">Konfiguration fichi ko ba le.</text>
+  <text key="ender.config.read_failed">Konfiguration ko ba le.</text>
+  <text key="ender.config.directory_unwritable">Konfiguration Directory, ayakabisa.</text>
+  <text key="ender.config.temporary_create_failed">The temporary configuration faili a ko ba ku.</text>
+  <text key="ender.config.temporary_write_failed">The temporary configuration faili a ko ba ku ku ku.</text>
+  <text key="ender.config.replace_failed">Konfiguration faili ba ba ba ba ba ba.</text>
+  <text key="ender.config.format_unsupported">Tuba ya Konfiguration.</text>
+  <text key="ender.config.json_invalid">JSON konfiguransi ya ku.</text>
+  <text key="ender.config.root_invalid">Konfiguration ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.config.json_encode_failed">Konfiguration ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigura ye-PHP YAML extension.</text>
+  <text key="ender.config.yaml_invalid">YAML konfiguransi ya ku.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguration ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba</text>
+  <text key="ender.config.xml_root_invalid">XML configuration a a a a a a a a a a a a a a a</text>
+  <text key="ender.config.xml_extension_missing">XML konfigura ye-PHP DOM.</text>
+  <text key="ender.config.xml_invalid">XML configuration ya ku ku ku ku ku ku.</text>
+  <text key="ender.config.xml_attributes_missing">A XML configuration entry ku ku ku ku ku.</text>
+  <text key="ender.config.xml_duplicate">XML configuration ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.config.xml_integer_invalid">XML Konfiguration Integrator (XML Konfiguration Integrator)</text>
+  <text key="ender.config.xml_float_invalid">XML Konfiguration Decimal ya ku ku ku.</text>
+  <text key="ender.config.xml_boolean_invalid">XML configuration boolean ya ku.</text>
+  <text key="ender.config.xml_type_unsupported">XML configuration tiyo siyo.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguration ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.config.value_unsupported">Umnini umnini umnini umnini</text>
+  <text key="ender.config.path_invalid">Konfiguration Path is invalid.</text>
+  <text key="ender.config.values_invalid">Konfiguration ku ku ku ku ku ku ku ku ku ku ku ku ku</text>
+</translations>

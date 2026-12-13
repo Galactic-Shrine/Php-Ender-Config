@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Konfiguration file path.</text>
+  <text key="ender.config.file_unreadable">Konfiguration file no no no no no no.</text>
+  <text key="ender.config.read_failed">Konfiguration ko ba ko ba ko ba ko ba.</text>
+  <text key="ender.config.directory_unwritable">Konfiguration Directory, no no no no no no no.</text>
+  <text key="ender.config.temporary_create_failed">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.config.temporary_write_failed">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.config.replace_failed">Konfiguration file no no no no no no.</text>
+  <text key="ender.config.format_unsupported">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.config.json_invalid">JSON Konfiguration، Mako، Mako، Mako.</text>
+  <text key="ender.config.root_invalid">Konfiguration mushi a mapping at its root.</text>
+  <text key="ender.config.json_encode_failed">Konfiguration ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.config.yaml_invalid">YAML Konfiguration، YAML Configuration، YAML Configuration، YAML Configuration، YAML Configuration، YAML Configuration، YAML Configuration، YAML Configuration، YAML Configuration.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguration ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba</text>
+  <text key="ender.config.xml_root_invalid">XML configuration a invalid root element.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration، PHP DOM extension.</text>
+  <text key="ender.config.xml_invalid">XML konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure, xml konfigure.</text>
+  <text key="ender.config.xml_attributes_missing">A XML configuration entry is missing the required attributes. - A XML configuration entry is missing the required attributes.</text>
+  <text key="ender.config.xml_duplicate">XML configuration mango a duplicate key.</text>
+  <text key="ender.config.xml_integer_invalid">A XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer، a XML configuration integer.</text>
+  <text key="ender.config.xml_float_invalid">XML configuration decimal, a xML configuration decimal, a xML configuration decimal.</text>
+  <text key="ender.config.xml_boolean_invalid">XML configuration boolean, ko.</text>
+  <text key="ender.config.xml_type_unsupported">XML configuration type no.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguration ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.config.value_unsupported">Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon Mon</text>
+  <text key="ender.config.path_invalid">Konfiguration Route, ko, ko.</text>
+  <text key="ender.config.values_invalid">Konfiguration، a no-supported value type.</text>
+</translations>

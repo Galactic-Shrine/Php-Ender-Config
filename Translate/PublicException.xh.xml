@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Umthamo ye-file ye-configuration ye-file ye-configuration ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file ye-file.</text>
+  <text key="ender.config.file_unreadable">Iifayile ye-configuration ayikeza kuqala.</text>
+  <text key="ender.config.read_failed">I-configuration ayikwazi ukufumana.</text>
+  <text key="ender.config.directory_unwritable">I-configuration directory ayikwazi kubandakanya.</text>
+  <text key="ender.config.temporary_create_failed">I-file ye-temporary ye-configuration ayikwazi ukuvelisa.</text>
+  <text key="ender.config.temporary_write_failed">I-file ye-configuration ye-temporary ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration ye-configuration.</text>
+  <text key="ender.config.replace_failed">Iifayile ye-configuration ayikwazi kubasetyenziswa.</text>
+  <text key="ender.config.format_unsupported">I-configuration format yi-konfiguration format yi-konfiguration format yi-konfiguration format yi-konfiguration format yi-konfiguration format.</text>
+  <text key="ender.config.json_invalid">I-JSON iinkonfiguration ayikwazi.</text>
+  <text key="ender.config.root_invalid">I-configuration must contain a maping kwi-root.</text>
+  <text key="ender.config.json_encode_failed">I-configuration ayisetyenziselwa ukuba i-JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML ubungakanani kufuneka i-PHP YAML ubungakanani.</text>
+  <text key="ender.config.yaml_invalid">I-YAML ibhizinisi iyatholakala.</text>
+  <text key="ender.config.yaml_encode_failed">I-configuration ayisetyenziswa njengoko YAML.</text>
+  <text key="ender.config.xml_root_invalid">I-XML iinkonfiguration ayikeza iinkonfiguration ye-root.</text>
+  <text key="ender.config.xml_extension_missing">I-XML ubungakanani kufuneka i-PHP DOM ubungakanani.</text>
+  <text key="ender.config.xml_invalid">I-XML ibhizinisi iyakufumana okanye i-Invalid.</text>
+  <text key="ender.config.xml_attributes_missing">Umgangatho ye-XML ye-configuration ayikeza iingcebiso ezininzi.</text>
+  <text key="ender.config.xml_duplicate">I-XML iinkonfiguration ayikeza iinkonfiguration ye-Duplicate.</text>
+  <text key="ender.config.xml_integer_invalid">Umthamo ye-XML ye-integration ye-XML ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration ye-integration.</text>
+  <text key="ender.config.xml_float_invalid">Umthamo ye-XML ye-Decimal ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML.</text>
+  <text key="ender.config.xml_boolean_invalid">I-XML configuration boolean ayikho.</text>
+  <text key="ender.config.xml_type_unsupported">I-type ye-XML ye-configuration ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML ye-XML.</text>
+  <text key="ender.config.xml_encode_failed">I-configuration ayisetyenziswa ukuba i-XML.</text>
+  <text key="ender.config.value_unsupported">Iimali ye-configuration ayikeza ayikeza.</text>
+  <text key="ender.config.path_invalid">I-configuration path is inkxaso.</text>
+  <text key="ender.config.values_invalid">I-configuration ayikeza i-type ye-value engaphezulu.</text>
+</translations>

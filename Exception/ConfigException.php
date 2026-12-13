@@ -10,7 +10,9 @@
 namespace GalacticShrine\Ender\Config\Exception;
 
 use RuntimeException;
+use GalacticShrine\Translation\Contracts\PublicException;
+use GalacticShrine\Translation\Contracts\TranslatableExceptionInterface;
 
-class ConfigException extends RuntimeException {
-    
+class ConfigException extends RuntimeException implements TranslatableExceptionInterface {
+    use PublicException;
 }

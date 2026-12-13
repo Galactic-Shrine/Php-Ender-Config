@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>ಒಂದು Configuration File Path ಆಗಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>Configuration file ಗಳನ್ನು ಓದಿದರೆ ನೀವು ಓದಬಹುದು.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>Configuration ಎಂಬುದು ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ ನಾವೇನೂ.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>Configuration directory ನ್ನು ತ್ಯಾಜ್ಯಗೊಳಿಸುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>Subscribe to the temporary configuration file ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>Subscribe to the temporary configuration file ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್ ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>Configuration file ನ್ನು ಬಳಸಿಕೊಂಡು ಬಳಸಿಕೊಳ್ಳಬಹುದು.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>This configuration format is not supported. - ಈ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ ಫ್ಯಾಕ್ಟರಿ.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>Subscribe to Filmibeat Kannada ಈ ಚಿತ್ರದಲ್ಲಿ ನಟಿಯರು ನಟಿಸುತ್ತಿದ್ದಾರೆ.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>ಇದು JSON ನ್ನು ಬಳಸುವ ಮೂಲಕ ಸೃಷ್ಟಿಸಲ್ಪಡುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML configuration, PHP YAML extension ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>YAML Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ YAML</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>XML Configuration ನ್ನು ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ ಅನ್ವಯಿಸುವುದರೊಂದಿಗೆ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML configuration, PHP DOM extension ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>XML Configuration Input ನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುವ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಬಳಸುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>XML Configuration ಮತ್ತು Duplicate Key ಗಳನ್ನು ಹೊಂದಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>XML Configuration Integrator ಇತ್ಯಾದಿ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>XML Configuration Decimal ನ್ನು ಇಟ್ಟುಕೊಳ್ಳಲು ಸಾಧ್ಯವಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>XML Configuration Boolean ಇರುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>XML Configuration Type ನ್ನು ಬಳಸಿಕೊಂಡು ಬಳಸಿಕೊಳ್ಳಬಹುದು.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>ಇದು XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ, XML ನ್ನು ಹೊಂದಿದರೆ.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>Configuration Value ಗಳನ್ನು ಪ್ರಸ್ತಾಪಿಸುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ ಆಧುನಿಕ</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ, ಈ ಪೈಕಿ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

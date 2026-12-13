@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">यसका लागि एक फाइल पथको आवश्यकता छ ।</text>
+  <text key="ender.config.file_unreadable">फाइल पढाई गर्न सकेन ।</text>
+  <text key="ender.config.read_failed">त्यही विपरीत पुस्तक पढ्न सकिएको छ ।</text>
+  <text key="ender.config.directory_unwritable">लिखित निर्देशिका लिनुहोस् ।</text>
+  <text key="ender.config.temporary_create_failed">अस्थायी संगठनात्मक फ़ाइल बनाईन हुन सकेको छैन ।</text>
+  <text key="ender.config.temporary_write_failed">अस्थायी संपादन फाइल लिनुहुन्छ ।</text>
+  <text key="ender.config.replace_failed">फाइल परिवर्तन हुन सकेको छैन ।</text>
+  <text key="ender.config.format_unsupported">यो प्रारूप पनि समर्थित न हो ।</text>
+  <text key="ender.config.json_invalid">जेएसओन संस्करण अयोग्य छ ।</text>
+  <text key="ender.config.root_invalid">त्यसपछिको नेतृत्वमा त्यो व्यवस्थापकीय योग्यता क्षमता उन्नतरूपमा पाइएको छैन ।</text>
+  <text key="ender.config.json_encode_failed">यसका लागि JSON को कोड गर्न सक्नुहुन्छ ।</text>
+  <text key="ender.config.yaml_extension_missing">YAML संरचनाको PHP YAML विस्तार आवश्यक छ।</text>
+  <text key="ender.config.yaml_invalid">YAML संस्करण अयोग्य छ ।</text>
+  <text key="ender.config.yaml_encode_failed">यसका लागि YAML को एन्कोडिंग हुन सकेको छैन ।</text>
+  <text key="ender.config.xml_root_invalid">XML को परिभाषित हुन नसक्दा कोर तत्व छ ।</text>
+  <text key="ender.config.xml_extension_missing">XML configuration को PHP DOM एक्सटेंशन आवश्यक छ।</text>
+  <text key="ender.config.xml_invalid">यसका लागि XML को असुरक्षित र असुरक्षित बनाउँछ ।</text>
+  <text key="ender.config.xml_attributes_missing">एक XML configuration entry मा आवश्यक attributesको अनुपस्थिति छ।</text>
+  <text key="ender.config.xml_duplicate">XML को एक डुप्लिकेट कुंजी छ ।</text>
+  <text key="ender.config.xml_integer_invalid">एक XML संरचना पूरा हुन नसक्दा छ ।</text>
+  <text key="ender.config.xml_float_invalid">एक एक्सएनयूएमएक्स डिजिटल डिजिटल र डिजिटल डिजिटल डिजिटल र डिजिटल डिजिटल डिजिटल र डिजिटल डिजिटल डिजिटल डिजिटल र डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजि</text>
+  <text key="ender.config.xml_boolean_invalid">एक XML configuration boolean अयोग्य छ ।</text>
+  <text key="ender.config.xml_type_unsupported">एक XML संरचना प्रकार समर्थन हुन नसक्ने।</text>
+  <text key="ender.config.xml_encode_failed">यसका लागि XML को कोडिंग हुन सकेको छैन ।</text>
+  <text key="ender.config.value_unsupported">यो मूल्य विस्थापित हुन नसक्दा छ ।</text>
+  <text key="ender.config.path_invalid">यसै निर्माणको मार्ग अभाव छ ।</text>
+  <text key="ender.config.values_invalid">यो मूल्य विगत नै समर्थन गर्न सक्दैन ।</text>
+</translations>

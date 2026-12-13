@@ -17,7 +17,7 @@ final class FileConfigStore implements ConfigStoreInterface {
 
         if ($path === '') {
 
-            throw new ConfigException('Configuration file path cannot be empty.');
+            throw ConfigException::ForPublicMessage('ender.config.file_path_missing', 'A configuration file path is required.', 'Configuration file path cannot be empty.');
         }
     }
 
@@ -30,14 +30,14 @@ final class FileConfigStore implements ConfigStoreInterface {
 
         if (!is_file($this->path) || !is_readable($this->path)) {
 
-            throw new ConfigException(sprintf('Configuration file not readable: %s', $this->path));
+            throw ConfigException::ForPublicMessage('ender.config.file_unreadable', 'The configuration file cannot be read.', sprintf('Configuration file not readable: %s', $this->path));
         }
 
         $content = @file_get_contents($this->path);
 
         if ($content === false) {
 
-            throw new ConfigException(sprintf('Unable to read configuration: %s', $this->path));
+            throw ConfigException::ForPublicMessage('ender.config.read_failed', 'The configuration could not be read.', sprintf('Unable to read configuration: %s', $this->path));
         }
 
         return ConfigFileCodec::decode($this->path, $content);
@@ -49,7 +49,7 @@ final class FileConfigStore implements ConfigStoreInterface {
 
         if (!is_dir($directory) || !is_writable($directory)) {
 
-            throw new ConfigException(sprintf('Configuration directory not writable: %s', $directory));
+            throw ConfigException::ForPublicMessage('ender.config.directory_unwritable', 'The configuration directory is not writable.', sprintf('Configuration directory not writable: %s', $directory));
         }
 
         $content = ConfigFileCodec::encode($this->path, $values);
@@ -57,14 +57,14 @@ final class FileConfigStore implements ConfigStoreInterface {
 
         if ($temporary === false) {
 
-            throw new ConfigException('Unable to allocate temporary configuration file.');
+            throw ConfigException::ForPublicMessage('ender.config.temporary_create_failed', 'The temporary configuration file could not be created.', 'Unable to allocate temporary configuration file.');
         }
 
         try {
 
             if (file_put_contents($temporary, $content, LOCK_EX) !== strlen($content)) {
 
-                throw new ConfigException('Unable to write temporary configuration file.');
+                throw ConfigException::ForPublicMessage('ender.config.temporary_write_failed', 'The temporary configuration file could not be written.', 'Unable to write temporary configuration file.');
             }
 
             if (is_file($this->path)) {
@@ -74,7 +74,7 @@ final class FileConfigStore implements ConfigStoreInterface {
 
             if (!@rename($temporary, $this->path)) {
 
-                throw new ConfigException(sprintf('Unable to replace configuration file: %s', $this->path));
+                throw ConfigException::ForPublicMessage('ender.config.replace_failed', 'The configuration file could not be replaced.', sprintf('Unable to replace configuration file: %s', $this->path));
             }
         } finally {
 

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ur" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>فائل کا روٹ لازمی ہے.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>وضع کردہ فائل پڑھی نہیں جا سکتی۔</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>وضع قطع نہیں پڑھا جا سکا۔</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>فراہم کُنندہ قابلِ استعمال نہیں ہے.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>عارضی اتصال کی فائل نہیں بنائی جاسکتی.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>عارضی وضع کردہ فائل نہ لکھی جا سکی۔</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>وضع کردہ فائل کو تبدیل نہیں کیا جاسکتا تھا.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>یہ وضع قطع شدہ فارم ہے.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>جی‌نہیں ۔</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>اِس کی جڑیں مضبوط کرنے کے لیے اِن پر نقش‌ونگار ڈالنا ضروری ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>اِس کی بناوٹ کو جون‌جی کے طور پر استعمال نہیں کِیا جا سکتا ۔</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>یامیل کی دیکھ بھال PHP YAML توسیع کی ضرورت ہوتی ہے۔</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>یہ نامناسب نہیں ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>ای‌میل کے طور پر اس کی پرورش نہیں کی جا سکتی تھی ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>ایکس ایم ایل کی ترکیب میں ایک ناجائز جڑ کا عنصر پایا جاتا ہے۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>ایکس ایم ایل کی ضرورت ہے PHPDM توسیع.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>ایکس‌میل کی دیکھ‌بھال ناجائز یا غیرقانونی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>ایکس ایم ایل وضعی داخلے کے لیے درکار خصوصیات نہیں ہیں۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>ایکس ایم ایل کی کُنجی ہوتی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>ایکس‌میل کی دیکھ‌بھال کرنے والے شخص کو غلط نہیں لگتا ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>ایکس‌میل کی وضع‌قطع ناجائز ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>ایک XML کیٹ بوہولان غیر صحیح ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>ایکس‌میل کی وضع‌قطع غیر واضح ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>اس کی بناوٹ کو XML کے طور پر کوڈ نہیں کیا جا سکتا تھا.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>ایک حاملہ قدر غیر پائیدار ہوتی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>کنیت صحیح ہے ۔</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>حاملہ میں بے شمار قیمتی نوعیت کا ہوتا ہے۔</target></trans-unit>
+    </body>
+  </file>
+</xliff>

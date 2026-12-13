@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Необхідний шлях конфігураційного файлу.</text>
+  <text key="ender.config.file_unreadable">Файл конфігурації не можна прочитати.</text>
+  <text key="ender.config.read_failed">Конфігурація не може прочитати.</text>
+  <text key="ender.config.directory_unwritable">Конфігурація каталогу не є жорстким.</text>
+  <text key="ender.config.temporary_create_failed">Файл тимчасової конфігурації не може бути створений.</text>
+  <text key="ender.config.temporary_write_failed">Файл тимчасової конфігурації не може бути написаний.</text>
+  <text key="ender.config.replace_failed">Файл конфігурації не можна замінити.</text>
+  <text key="ender.config.format_unsupported">Цей формат конфігурації не підтримується.</text>
+  <text key="ender.config.json_invalid">Конфігурація JSON недійсна.</text>
+  <text key="ender.config.root_invalid">Конфігурація повинна містити картографію в її корені.</text>
+  <text key="ender.config.json_encode_failed">Конфігурація не може бути зашифрована як JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Налаштування YAML вимагає розширення PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Конфігурація YAML недійсна.</text>
+  <text key="ender.config.yaml_encode_failed">Конфігурація не може бути зашифрована як YAML.</text>
+  <text key="ender.config.xml_root_invalid">Налаштування XML недійсним елементом кореня.</text>
+  <text key="ender.config.xml_extension_missing">Налаштування XML вимагає розширення PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Налаштування XML недійсним або небезпечним.</text>
+  <text key="ender.config.xml_attributes_missing">Увімкнення XML не потрібно атрибутів.</text>
+  <text key="ender.config.xml_duplicate">Налаштування XML містить дублікати ключа.</text>
+  <text key="ender.config.xml_integer_invalid">Ціль конфігурації XML недійсний.</text>
+  <text key="ender.config.xml_float_invalid">Декілька конфігурації XML недійсна.</text>
+  <text key="ender.config.xml_boolean_invalid">Конфігурація XML недійсна.</text>
+  <text key="ender.config.xml_type_unsupported">Тип конфігурації XML не підтримується.</text>
+  <text key="ender.config.xml_encode_failed">Конфігурація не може бути зашифрована як XML.</text>
+  <text key="ender.config.value_unsupported">Вартість конфігурації не підтримується.</text>
+  <text key="ender.config.path_invalid">Шлях конфігурації недійсний.</text>
+  <text key="ender.config.values_invalid">Конфігурація містить непідтримуваний тип значення.</text>
+</translations>

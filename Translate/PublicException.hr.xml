@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Potrebna je konfiguracijska staza datoteke.</text>
+  <text key="ender.config.file_unreadable">Konfiguracijska datoteka se ne može pročitati.</text>
+  <text key="ender.config.read_failed">Konfiguracija se ne može pročitati.</text>
+  <text key="ender.config.directory_unwritable">Direktorat konfiguracije nije pismen.</text>
+  <text key="ender.config.temporary_create_failed">Prijevremeni konfiguracijski datoteka nije mogla biti stvorena.</text>
+  <text key="ender.config.temporary_write_failed">Prijevremeni konfiguracijski datoteka nije mogla biti napisana.</text>
+  <text key="ender.config.replace_failed">Konfiguracijska datoteka nije mogla biti zamijenjena.</text>
+  <text key="ender.config.format_unsupported">Ovaj format konfiguracije nije podržan.</text>
+  <text key="ender.config.json_invalid">Konfiguracija JSON-a je nevažeća.</text>
+  <text key="ender.config.root_invalid">Konfiguracija mora sadržavati mapiranje na njegovom korijenu.</text>
+  <text key="ender.config.json_encode_failed">Konfiguracija se ne može kodirati kao JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Konfiguracija YAML zahtijeva PHP YAML proširenje.</text>
+  <text key="ender.config.yaml_invalid">Konfiguracija YAML-a je nevažeća.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguracija se ne može kodirati kao YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML konfiguracija ima nevažeći element korijena.</text>
+  <text key="ender.config.xml_extension_missing">XML konfiguracija zahtijeva PHP DOM proširenje.</text>
+  <text key="ender.config.xml_invalid">XML konfiguracija je nevažeća ili nesigurna.</text>
+  <text key="ender.config.xml_attributes_missing">Uvod XML konfiguracije nedostaje potrebnih atributa.</text>
+  <text key="ender.config.xml_duplicate">XML konfiguracija sadrži duplicirani ključ.</text>
+  <text key="ender.config.xml_integer_invalid">Jedan integrator XML konfiguracije je nevažeći.</text>
+  <text key="ender.config.xml_float_invalid">Decimalna konfiguracija XML-a je nevažeća.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfiguracija boolean je nevažeća.</text>
+  <text key="ender.config.xml_type_unsupported">XML konfiguracijski tip nije podržan.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguracija se ne može kodirati kao XML.</text>
+  <text key="ender.config.value_unsupported">Vrijednost konfiguracije nije podržana.</text>
+  <text key="ender.config.path_invalid">Konfiguracijski put je nevažeći.</text>
+  <text key="ender.config.values_invalid">Konfiguracija sadrži vrstu vrijednosti koja nije podržana.</text>
+</translations>

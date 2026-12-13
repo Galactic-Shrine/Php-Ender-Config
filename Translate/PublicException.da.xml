@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Der kræves en indstillingsfilsti.</text>
+  <text key="ender.config.file_unreadable">Indstillingsfilen kan ikke læses.</text>
+  <text key="ender.config.read_failed">Indstillingen kunne ikke læses.</text>
+  <text key="ender.config.directory_unwritable">Indstillingsmappen er ikke skrivbar.</text>
+  <text key="ender.config.temporary_create_failed">Den midlertidige indstillingsfil kunne ikke oprettes.</text>
+  <text key="ender.config.temporary_write_failed">Den midlertidige indstillingsfil kunne ikke skrives.</text>
+  <text key="ender.config.replace_failed">Konfigurationsfilen kunne ikke erstattes.</text>
+  <text key="ender.config.format_unsupported">Dette indstillingsformat er ikke understøttet.</text>
+  <text key="ender.config.json_invalid">JSON-konfigurationen er ugyldig.</text>
+  <text key="ender.config.root_invalid">Konfigurationen skal indeholde en kortlægning ved roden.</text>
+  <text key="ender.config.json_encode_failed">Konfigurationen kunne ikke kodes som JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiguration kræver PHP YAML udvidelse.</text>
+  <text key="ender.config.yaml_invalid">YAML-konfigurationen er ugyldig.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurationen kunne ikke kodes som YAML.</text>
+  <text key="ender.config.xml_root_invalid">XML- konfigurationen har et ugyldigt rodelement.</text>
+  <text key="ender.config.xml_extension_missing">XML konfiguration kræver PHP DOM udvidelse.</text>
+  <text key="ender.config.xml_invalid">XML- konfigurationen er ugyldig eller usikker.</text>
+  <text key="ender.config.xml_attributes_missing">En XML- indstillingsindgang mangler nødvendige attributter.</text>
+  <text key="ender.config.xml_duplicate">XML- konfigurationen indeholder en duplikeret nøgle.</text>
+  <text key="ender.config.xml_integer_invalid">Et XML- indstillingsheltal er ugyldigt.</text>
+  <text key="ender.config.xml_float_invalid">Et XML- indstillingsdecimal er ugyldigt.</text>
+  <text key="ender.config.xml_boolean_invalid">En XML- konfiguration boolean er ugyldig.</text>
+  <text key="ender.config.xml_type_unsupported">En XML- indstillingstype er ikke understøttet.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurationen kunne ikke kodes som XML.</text>
+  <text key="ender.config.value_unsupported">En konfigurationsværdi er ikke understøttet.</text>
+  <text key="ender.config.path_invalid">Indstillingsstien er ugyldig.</text>
+  <text key="ender.config.values_invalid">Konfigurationen indeholder en ikke understøttet værditype.</text>
+</translations>

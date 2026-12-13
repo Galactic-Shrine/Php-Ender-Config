@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">נדרש נתיב קובץ תצורה.</text>
+  <text key="ender.config.file_unreadable">לא ניתן לקרוא את קובץ התצורה.</text>
+  <text key="ender.config.read_failed">לא ניתן לקרוא את התצורה.</text>
+  <text key="ender.config.directory_unwritable">מנהל התצורה אינו עצבני.</text>
+  <text key="ender.config.temporary_create_failed">לא ניתן ליצור קובץ תצורה זמני.</text>
+  <text key="ender.config.temporary_write_failed">לא ניתן לכתוב את קובץ התצורה הזמני.</text>
+  <text key="ender.config.replace_failed">לא ניתן להחליף את קובץ התצורה.</text>
+  <text key="ender.config.format_unsupported">פורמט תצורה זה אינו נתמך.</text>
+  <text key="ender.config.json_invalid">התצורה של JSON היא לא חוקית.</text>
+  <text key="ender.config.root_invalid">התצורה חייבת להכיל מיפוי בשורשיה.</text>
+  <text key="ender.config.json_encode_failed">התצורה לא יכולה להיות מקודמת כמו JSON.</text>
+  <text key="ender.config.yaml_extension_missing">YAML תצורה דורשת הרחבה PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">התצורה של YAML היא בלתי חוקית.</text>
+  <text key="ender.config.yaml_encode_failed">התצורה לא יכולה להיות מקודמת כ-YAML.</text>
+  <text key="ender.config.xml_root_invalid">לתצורת XML יש אלמנט שורש לא חוקי.</text>
+  <text key="ender.config.xml_extension_missing">תצורת XML דורשת הרחבה של PHP DOM.</text>
+  <text key="ender.config.xml_invalid">תצורת XML אינה חוקית או לא בטוחה.</text>
+  <text key="ender.config.xml_attributes_missing">כניסת תצורה של XML חסרה תכונות הנדרשות.</text>
+  <text key="ender.config.xml_duplicate">תצורת XML מכילה מפתח כפול.</text>
+  <text key="ender.config.xml_integer_invalid">תצורת XML Integer אינה בתוקף.</text>
+  <text key="ender.config.xml_float_invalid">תצורה של XML decimal אינה בתוקף.</text>
+  <text key="ender.config.xml_boolean_invalid">תצורה של XML היא לא חוקית.</text>
+  <text key="ender.config.xml_type_unsupported">סוג תצורה של XML אינו נתמך.</text>
+  <text key="ender.config.xml_encode_failed">התצורה לא יכולה להיות מקודמת כ-XML.</text>
+  <text key="ender.config.value_unsupported">ערך תצורה אינו נתמך.</text>
+  <text key="ender.config.path_invalid">נתיב התצורה הוא בלתי חוקי.</text>
+  <text key="ender.config.values_invalid">התצורה מכילה סוג של ערך לא נתמך.</text>
+</translations>

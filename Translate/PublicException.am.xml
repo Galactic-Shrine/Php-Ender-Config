@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">አንድ Configuration File Path ይፈልጋሉ.</text>
+  <text key="ender.config.file_unreadable">Configuration ፎቶ ማግኘት አይችልም.</text>
+  <text key="ender.config.read_failed">የኮምፒውተር ሊሆን ይችላል አይደለም.</text>
+  <text key="ender.config.directory_unwritable">የኮምፒውተር ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ ማውጫ</text>
+  <text key="ender.config.temporary_create_failed">የ temporary configuration ፋይበር የተመሠረተ አይችልም.</text>
+  <text key="ender.config.temporary_write_failed">የሙዚቃ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ</text>
+  <text key="ender.config.replace_failed">የ Configuration ፎቶ ማውረድ አይችልም.</text>
+  <text key="ender.config.format_unsupported">ይህ Configuration Format ማረጋገጫ አይችልም.</text>
+  <text key="ender.config.json_invalid">የ JSON መዋቅር አግኝቷል.</text>
+  <text key="ender.config.root_invalid">የኮምፒውተር ውስጥ የኮምፒውተር በኮምፒውተር ውስጥ የኮምፒውተር ይሆናል.</text>
+  <text key="ender.config.json_encode_failed">የኮምፒውተር በ JSON እንደ የኮምፒውተር አይችልም.</text>
+  <text key="ender.config.yaml_extension_missing">YAML መዋቅር የ PHP YAML መዋቅር ያስፈልጋል.</text>
+  <text key="ender.config.yaml_invalid">የ YAML መዋቅር አግኝቷል.</text>
+  <text key="ender.config.yaml_encode_failed">የኮምፒውተር በ YAML እንደ የተመሠረተ አይችልም.</text>
+  <text key="ender.config.xml_root_invalid">የ XML መሣሪያዎች አንድ ቀጣይ ሮድ መሣሪያ አለው.</text>
+  <text key="ender.config.xml_extension_missing">የ XML መዋቅር የ PHP DOM መዋቅር ይፈልጋል.</text>
+  <text key="ender.config.xml_invalid">የ XML መዋቅር አግኝቷል ወይም አግኝቷል.</text>
+  <text key="ender.config.xml_attributes_missing">የ XML መተግበሪያ መተግበሪያ መተግበሪያ የሚፈልጉት መተግበሪያዎች ይሰጣል.</text>
+  <text key="ender.config.xml_duplicate">የ XML መሣሪያ ውስጥ አንድ የዲፕላቲክ ኬብል ያካትታል.</text>
+  <text key="ender.config.xml_integer_invalid">የ XML መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ</text>
+  <text key="ender.config.xml_float_invalid">የ XML መዋቅር decimal አግኝቷል.</text>
+  <text key="ender.config.xml_boolean_invalid">የ XML configuration boolean የተቀለቀ ነው.</text>
+  <text key="ender.config.xml_type_unsupported">የ XML መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ.</text>
+  <text key="ender.config.xml_encode_failed">የክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክ</text>
+  <text key="ender.config.value_unsupported">አንድ መዋቅር መጠን ያግኙን አይደለም.</text>
+  <text key="ender.config.path_invalid">የክፍያ ቻርቦችን አግኝቷል.</text>
+  <text key="ender.config.values_invalid">የኮምፒውተር አንድ የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር የክምፒውተር</text>
+</translations>

@@ -1,0 +1,7 @@
+{
+  "ender.config.file_unreadable": "Файли танзимотро хондан муяссар нашуд.",
+  "ender.config.read_failed": "Хондани танзимот муяссар нашуд.",
+  "ender.config.format_unsupported": "Ин формати танзимот дастгирӣ намешавад.",
+  "ender.config.json_invalid": "Танзимоти JSON нодуруст аст.",
+  "ender.config.yaml_invalid": "Танзимоти YAML нодуруст аст."
+}

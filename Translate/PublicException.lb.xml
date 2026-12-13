@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Et gëtt een Konfiguratioun Datei Path erfordert.</text>
+  <text key="ender.config.file_unreadable">De Konfiguratiounspapier kann net geléiert ginn.</text>
+  <text key="ender.config.read_failed">De Konfiguratioun kann net geléiert ginn.</text>
+  <text key="ender.config.directory_unwritable">De Konfiguratiounskannheet ass net geschriwwen.</text>
+  <text key="ender.config.temporary_create_failed">De temporäre Konfiguratioun Datei kann net gemaach ginn.</text>
+  <text key="ender.config.temporary_write_failed">De temporäre Konfiguratioun Datei kann net geschriwwen ginn.</text>
+  <text key="ender.config.replace_failed">De Konfiguratioun Datei kann net ersetzt ginn.</text>
+  <text key="ender.config.format_unsupported">Dëst Konfiguratioun Format ass nicht unterstützt.</text>
+  <text key="ender.config.json_invalid">De JSON Konfiguratioun ass invalid.</text>
+  <text key="ender.config.root_invalid">D&#x27;Konfiguratioun muss eng Mapping an senger Wurzel enthalten.</text>
+  <text key="ender.config.json_encode_failed">De Konfiguratioun kann net als JSON codéiert ginn.</text>
+  <text key="ender.config.yaml_extension_missing">YAML Konfiguratioun erfordert de PHP YAML Extension.</text>
+  <text key="ender.config.yaml_invalid">De YAML Konfiguratioun ass invalid.</text>
+  <text key="ender.config.yaml_encode_failed">De Konfiguratioun kann net als YAML codéiert ginn.</text>
+  <text key="ender.config.xml_root_invalid">D&#x27;XML Konfiguratioun huet eng invalid Root Element.</text>
+  <text key="ender.config.xml_extension_missing">XML Konfiguratioun erfordert d&#x27;PHP DOM Extension.</text>
+  <text key="ender.config.xml_invalid">De XML Konfiguratioun ass invalid oder unsafe.</text>
+  <text key="ender.config.xml_attributes_missing">An engem XML Konfiguratioun Ingang fehlt déi benötigte Attributen.</text>
+  <text key="ender.config.xml_duplicate">D&#x27;XML Konfiguratioun enthält eng Duplikat-Schlüssel.</text>
+  <text key="ender.config.xml_integer_invalid">Et ass eng XML Konfiguratioun Integratioun invalid.</text>
+  <text key="ender.config.xml_float_invalid">A XML Konfiguratioun Decimal ass invalid.</text>
+  <text key="ender.config.xml_boolean_invalid">A XML Konfiguratioun Boolean ass invalid.</text>
+  <text key="ender.config.xml_type_unsupported">A XML Konfiguratiounstyp ass net unterstützt.</text>
+  <text key="ender.config.xml_encode_failed">De Konfiguratioun kann net als XML encodéiert ginn.</text>
+  <text key="ender.config.value_unsupported">Et ass eng Konfiguratiounwert.</text>
+  <text key="ender.config.path_invalid">De Konfiguratiounsprozess ass invalid.</text>
+  <text key="ender.config.values_invalid">D&#x27;Konfiguratioun enthält eng unsupported Value Type.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Tá cosán comhad cumraíocht ag teastáil.</text>
+  <text key="ender.config.file_unreadable">Ní féidir an comhad cumraíochta a léamh.</text>
+  <text key="ender.config.read_failed">Ní fhéadfaí an chumraíocht a léamh.</text>
+  <text key="ender.config.directory_unwritable">Níl an eolaire chumraíocht inscríofa.</text>
+  <text key="ender.config.temporary_create_failed">Níorbh fhéidir an comhad cumraíochta sealadach a chruthú.</text>
+  <text key="ender.config.temporary_write_failed">Níorbh fhéidir an comhad cumraíochta sealadach a scríobh.</text>
+  <text key="ender.config.replace_failed">Níorbh fhéidir an comhad cumraíochta a chur in ionad.</text>
+  <text key="ender.config.format_unsupported">Tá an fhormáid chumraíocht unsupported.</text>
+  <text key="ender.config.json_invalid">Is é an chumraíocht JSON neamhbhailí.</text>
+  <text key="ender.config.root_invalid">Ní mór léarscáiliú a bheith sa chumraíocht ar a fhréamh.</text>
+  <text key="ender.config.json_encode_failed">Ní fhéadfaí an chumraíocht a ionchódú mar JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Éilíonn YAML chumraíocht an síneadh PHP YAML.</text>
+  <text key="ender.config.yaml_invalid">Is é an chumraíocht YAML neamhbhailí.</text>
+  <text key="ender.config.yaml_encode_failed">Ní fhéadfaí an chumraíocht a ionchódú mar YAML.</text>
+  <text key="ender.config.xml_root_invalid">Tá eilimint fhréamh neamhbhailí ag an gcumraíocht XML.</text>
+  <text key="ender.config.xml_extension_missing">Éilíonn XML chumraíocht an síneadh PHP DOM.</text>
+  <text key="ender.config.xml_invalid">Is é an chumraíocht XML neamhbhailí nó neamhshábháilte.</text>
+  <text key="ender.config.xml_attributes_missing">Tá iontráil cumraíochta XML in easnamh tréithe ag teastáil.</text>
+  <text key="ender.config.xml_duplicate">Tá an chumraíocht XML eochair dúblach.</text>
+  <text key="ender.config.xml_integer_invalid">Tá slánuimhir cumraíochta XML neamhbhailí.</text>
+  <text key="ender.config.xml_float_invalid">Tá deachúil cumraíochta XML neamhbhailí.</text>
+  <text key="ender.config.xml_boolean_invalid">Tá cíocha cumraíochta XML neamhbhailí.</text>
+  <text key="ender.config.xml_type_unsupported">Tá cineál cumraíochta XML gan tacaíocht.</text>
+  <text key="ender.config.xml_encode_failed">Ní fhéadfaí an chumraíocht a ionchódú mar XML.</text>
+  <text key="ender.config.value_unsupported">Tá luach cumraíochta gan tacaíocht.</text>
+  <text key="ender.config.path_invalid">Tá an cosán cumraíochta neamhbhailí.</text>
+  <text key="ender.config.values_invalid">Tá an chumraíocht cineál luach gan tacaíocht.</text>
+</translations>

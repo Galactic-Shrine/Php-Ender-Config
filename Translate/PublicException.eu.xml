@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Konfigurazio-fitxategien bide-izena behar da.</text>
+  <text key="ender.config.file_unreadable">Konfigurazio-fitxategia ezin da irakurri.</text>
+  <text key="ender.config.read_failed">Konfigurazioa ezin izan da irakurri.</text>
+  <text key="ender.config.directory_unwritable">Konfigurazio-direktorioa ez da idazgarria.</text>
+  <text key="ender.config.temporary_create_failed">Ezin izan da aldi baterako konfigurazio fitxategia sortu.</text>
+  <text key="ender.config.temporary_write_failed">Ezin izan da aldi baterako konfigurazio-fitxategia idatzi.</text>
+  <text key="ender.config.replace_failed">Konfigurazio-fitxategia ezin izan da ordeztu.</text>
+  <text key="ender.config.format_unsupported">Konfigurazio-formatu hau ez dago onartuta.</text>
+  <text key="ender.config.json_invalid">JSON konfigurazioa ez da baliozkoa.</text>
+  <text key="ender.config.root_invalid">Konfigurazioak mapaketa bat eduki behar du erroan.</text>
+  <text key="ender.config.json_encode_failed">Konfigurazioa ezin izan da JSON gisa kodetu.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigurazioak PHP YAML hedapena behar du.</text>
+  <text key="ender.config.yaml_invalid">YAML konfigurazioa ez da baliozkoa.</text>
+  <text key="ender.config.yaml_encode_failed">Konfigurazioa ezin izan da YAML gisa kodetu.</text>
+  <text key="ender.config.xml_root_invalid">XML konfigurazioak erro-elementu baliogabea du.</text>
+  <text key="ender.config.xml_extension_missing">XML konfigurazioak PHP DOM hedapena behar du.</text>
+  <text key="ender.config.xml_invalid">XML konfigurazioa ez da baliozkoa edo ez da segurua.</text>
+  <text key="ender.config.xml_attributes_missing">XML konfigurazio-sarrera bat falta da beharrezko atributuak falta dira.</text>
+  <text key="ender.config.xml_duplicate">XML konfigurazioak gako bikoiztua dauka.</text>
+  <text key="ender.config.xml_integer_invalid">XML konfigurazio osokoa ez da baliozkoa.</text>
+  <text key="ender.config.xml_float_invalid">XML konfigurazio hamartar bat ez da baliozkoa.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfigurazio boolearra ez da baliozkoa.</text>
+  <text key="ender.config.xml_type_unsupported">XML konfigurazio mota ez da onartzen.</text>
+  <text key="ender.config.xml_encode_failed">Konfigurazioa ezin izan da XML gisa kodetu.</text>
+  <text key="ender.config.value_unsupported">Konfigurazio-balio bat ez dago onartuta.</text>
+  <text key="ender.config.path_invalid">Konfigurazioaren bide-izena baliogabea da.</text>
+  <text key="ender.config.values_invalid">Konfigurazioak onartzen ez den balio mota dauka.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Bir konfiqurasiya faktoru yolu tələb olunur.</text>
+  <text key="ender.config.file_unreadable">Konfiqurasiya faylı ola bilər.</text>
+  <text key="ender.config.read_failed">Konfiqurasiya ola bilər.</text>
+  <text key="ender.config.directory_unwritable">Konfiqurasiya fakültəsi qeydiyyatdan deyil.</text>
+  <text key="ender.config.temporary_create_failed">Daxili konfiqurasiya faylları yaranmaqla bilər.</text>
+  <text key="ender.config.temporary_write_failed">Daxili konfiqurasiya faylları yazılı ola bilər.</text>
+  <text key="ender.config.replace_failed">Konfiqurasiya faylı əvvəl ola bilər.</text>
+  <text key="ender.config.format_unsupported">Bu konfiqurasiya formatı dəstəklənir.</text>
+  <text key="ender.config.json_invalid">JSON konfiqurasiyası qeyd edir.</text>
+  <text key="ender.config.root_invalid">Konfiqurasiya onun kök bir xəritə dəstək olmalıdır.</text>
+  <text key="ender.config.json_encode_failed">Konfiqurasiya JSON kimi kodlanmış deyil.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfiqurasiyası PHP YAML uzatmasını edir.</text>
+  <text key="ender.config.yaml_invalid">YAML konfiqurasiyası qeyd edir.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiqurasiya YAML kimi kodlanmış deyil.</text>
+  <text key="ender.config.xml_root_invalid">XML konfiqurasiyası qısa bir kök elementi var.</text>
+  <text key="ender.config.xml_extension_missing">XML konfiqurasiyası PHP DOM uzantısını edir.</text>
+  <text key="ender.config.xml_invalid">XML konfiqurasiyası qeyd və ya xüsusi deyil.</text>
+  <text key="ender.config.xml_attributes_missing">XML konfiqurasiya girişi tələb olunan xüsusiyyətlərdir.</text>
+  <text key="ender.config.xml_duplicate">XML konfiqurasiyası bir əsas daxildir.</text>
+  <text key="ender.config.xml_integer_invalid">XML konfiqurasiyası tamadildir.</text>
+  <text key="ender.config.xml_float_invalid">XML konfiqurasiya decimal qeyd edilir.</text>
+  <text key="ender.config.xml_boolean_invalid">XML konfiqurasiyası boolean qeyd edir.</text>
+  <text key="ender.config.xml_type_unsupported">XML konfiqurasiya növü dəstəklənir.</text>
+  <text key="ender.config.xml_encode_failed">Konfiqurasiya XML kimi kodlanmış deyil.</text>
+  <text key="ender.config.value_unsupported">Bir konfiqurasiya dəstəkləyir.</text>
+  <text key="ender.config.path_invalid">Konfiqurasiya yolu mövcuddur.</text>
+  <text key="ender.config.values_invalid">Konfiqurasiya dəstəkləndirilmiş qiymət nömrəsidir.</text>
+</translations>

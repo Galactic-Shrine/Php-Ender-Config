@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Kailangan ang isang configuration file path.</text>
+  <text key="ender.config.file_unreadable">Ang talaksang pagsasaayos ay hindi mabasa.</text>
+  <text key="ender.config.read_failed">Ang kaayusan ay hindi mabasa.</text>
+  <text key="ender.config.directory_unwritable">Hindi maaaring alisin ang direktoryo ng directory.</text>
+  <text key="ender.config.temporary_create_failed">Ang pansamantalang talaksang pagsasaayos ay hindi maaaring likhain.</text>
+  <text key="ender.config.temporary_write_failed">Ang pansamantalang talaksang pagsasaayos ay hindi maaaring isulat.</text>
+  <text key="ender.config.replace_failed">Ang talaksang pagsasaayos ay hindi maaaring palitan.</text>
+  <text key="ender.config.format_unsupported">Ang kaayusang ito ng pagsasaayos ay hindi suportado.</text>
+  <text key="ender.config.json_invalid">Ang pagsasaayos ng JSON ay walang bisa.</text>
+  <text key="ender.config.root_invalid">Ang pagkakaayos ay dapat na naglalaman ng mapa sa ugat nito.</text>
+  <text key="ender.config.json_encode_failed">Ang kaayusan ay hindi maaaring italaga bilang JSON.</text>
+  <text key="ender.config.yaml_extension_missing">Ang YAML configuration ay nangangailangan ng PHP YAML extension.</text>
+  <text key="ender.config.yaml_invalid">Ang HAML configuration ay hindi tanggap.</text>
+  <text key="ender.config.yaml_encode_failed">Ang pagsasaayos ay hindi maaaring i-record bilang YAML.</text>
+  <text key="ender.config.xml_root_invalid">Ang XML configuration ay may hindi tanggap na ugat na elemento.</text>
+  <text key="ender.config.xml_extension_missing">Ang XML configuration ay nangangailangan ng PHP DOM extension.</text>
+  <text key="ender.config.xml_invalid">Ang XML configuration ay hindi tanggap o hindi ligtas.</text>
+  <text key="ender.config.xml_attributes_missing">Ang isang XML configuration entry ay nawawala ang kinakailangang mga katangian.</text>
+  <text key="ender.config.xml_duplicate">Ang XML configuration ay naglalaman ng isang kopyang susi.</text>
+  <text key="ender.config.xml_integer_invalid">Ang isang XML configuration integer ay hindi tanggap.</text>
+  <text key="ender.config.xml_float_invalid">Ang isang XML configuration erythropoietin ay hindi tanggap.</text>
+  <text key="ender.config.xml_boolean_invalid">Ang isang XML configuration boole ay walang bisa.</text>
+  <text key="ender.config.xml_type_unsupported">Ang isang XML configuration type ay hindi suportado.</text>
+  <text key="ender.config.xml_encode_failed">Ang pagsasaayos ay hindi maaaring i-record bilang XML.</text>
+  <text key="ender.config.value_unsupported">Ang isang halaga ng pagsasaayos ay hindi matututulan.</text>
+  <text key="ender.config.path_invalid">Ang landas ng pagsasaayos ay walang bisa.</text>
+  <text key="ender.config.values_invalid">Ang pagkakaayos ay naglalaman ng di - matututulang uri ng halaga.</text>
+</translations>

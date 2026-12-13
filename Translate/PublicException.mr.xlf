@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.config.file_path_missing" xml:space="preserve"><source>A configuration file path is required.</source><target>एक कॉन्फ़िगरेशन फाइल मार्ग आवश्यक आहे.</target></trans-unit>
+      <trans-unit id="ender.config.file_unreadable" xml:space="preserve"><source>The configuration file cannot be read.</source><target>कॉन्फ़िगरेशन फाइल वाचू शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.read_failed" xml:space="preserve"><source>The configuration could not be read.</source><target>कॉन्फ़िगरेशन वाचू शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.directory_unwritable" xml:space="preserve"><source>The configuration directory is not writable.</source><target>कॉन्फ़िगरेशन निर्देशिका लिहिणे शक्य नाही.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_create_failed" xml:space="preserve"><source>The temporary configuration file could not be created.</source><target>अस्थायी कॉन्फ़िगरेशन फ़ाइल तयार होऊ शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.temporary_write_failed" xml:space="preserve"><source>The temporary configuration file could not be written.</source><target>अस्थायी कॉन्फ़िगरेशन फाइल लिहिण्यात येत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.replace_failed" xml:space="preserve"><source>The configuration file could not be replaced.</source><target>कॉन्फ़िगरेशन फाइल बदलू शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.format_unsupported" xml:space="preserve"><source>This configuration format is unsupported.</source><target>ही कॉन्फ़िगरेशन फॉर्मेट समर्थित नाही.</target></trans-unit>
+      <trans-unit id="ender.config.json_invalid" xml:space="preserve"><source>The JSON configuration is invalid.</source><target>JSON कॉन्फ़िगरेशन अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.root_invalid" xml:space="preserve"><source>The configuration must contain a mapping at its root.</source><target>संकल्पनामध्ये त्याचे रूटवर एक मैपिंग दाखल करणे आवश्यक आहे.</target></trans-unit>
+      <trans-unit id="ender.config.json_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as JSON.</source><target>संकल्पना JSON म्हणून कोडिंग करू शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_extension_missing" xml:space="preserve"><source>YAML configuration requires the PHP YAML extension.</source><target>YAML कॉन्फ़िगरेशनसाठी PHP YAML एक्सटेंशनची आवश्यकता आहे.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_invalid" xml:space="preserve"><source>The YAML configuration is invalid.</source><target>YAML कॉन्फ़िगरेशन अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.yaml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as YAML.</source><target>कॉन्फ़िगरेशन कोडिंग करणार नाही YAML म्हणून.</target></trans-unit>
+      <trans-unit id="ender.config.xml_root_invalid" xml:space="preserve"><source>The XML configuration has an invalid root element.</source><target>XML कॉन्फ़िगरेशनमध्ये अयोग्य रूट तत्व आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_extension_missing" xml:space="preserve"><source>XML configuration requires the PHP DOM extension.</source><target>XML कॉन्फ़िगरेशनसाठी PHP DOM एक्सटेंशन आवश्यक आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_invalid" xml:space="preserve"><source>The XML configuration is invalid or unsafe.</source><target>XML कॉन्फ़िगरेशन अयोग्य किंवा असुरक्षित आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_attributes_missing" xml:space="preserve"><source>An XML configuration entry is missing required attributes.</source><target>एक XML कॉन्फ़िगरेशन इनपुट आवश्यक आती कमी आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_duplicate" xml:space="preserve"><source>The XML configuration contains a duplicate key.</source><target>XML कॉन्फ़िगरेशनमध्ये एक डुप्लिकेट कुंजी आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_integer_invalid" xml:space="preserve"><source>An XML configuration integer is invalid.</source><target>एक XML कॉन्फ़िगरेशन समग्र अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_float_invalid" xml:space="preserve"><source>An XML configuration decimal is invalid.</source><target>XML कॉन्फ़िगरेशन डेसिमल अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_boolean_invalid" xml:space="preserve"><source>An XML configuration boolean is invalid.</source><target>XML कॉन्फ़िगरेशन बोलेन अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.xml_type_unsupported" xml:space="preserve"><source>An XML configuration type is unsupported.</source><target>XML कॉन्फ़िगरेशन प्रकार समर्थन नाही.</target></trans-unit>
+      <trans-unit id="ender.config.xml_encode_failed" xml:space="preserve"><source>The configuration could not be encoded as XML.</source><target>कॉन्फ़िगरेशन XML म्हणून कोडिंग करू शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.config.value_unsupported" xml:space="preserve"><source>A configuration value is unsupported.</source><target>एक कॉन्फ़िगरेशन मूल्य समर्थित नाही.</target></trans-unit>
+      <trans-unit id="ender.config.path_invalid" xml:space="preserve"><source>The configuration path is invalid.</source><target>कॉन्फ़िगरेशन मार्ग अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.config.values_invalid" xml:space="preserve"><source>The configuration contains an unsupported value type.</source><target>कॉन्फ़िगरेशनमध्ये अज्ञात मूल्य प्रकार आहे.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

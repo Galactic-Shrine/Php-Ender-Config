@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">د configuration فائل پړاو اړتیا لري.</text>
+  <text key="ender.config.file_unreadable">Konfiguration فایله کولای شي نه وي.</text>
+  <text key="ender.config.read_failed">Konfiguration کولای شي په لټه کې نه وي.</text>
+  <text key="ender.config.directory_unwritable">د کنفروشن د ډایټریټ کولی شي نه.</text>
+  <text key="ender.config.temporary_create_failed">د موقت جوړولو فایله کولای شي نه جوړ کړي.</text>
+  <text key="ender.config.temporary_write_failed">د موقت جوړولو فایله کولای شي نلري.</text>
+  <text key="ender.config.replace_failed">د کنټرول فایله کولای شي نه بدل شي.</text>
+  <text key="ender.config.format_unsupported">د دې configuration فارمتو د حمایت نه دی.</text>
+  <text key="ender.config.json_invalid">د JSON جوړښت غیر فعال دی.</text>
+  <text key="ender.config.root_invalid">د کنټرول باید د خپل ریډو کې د کارپوریشن شامل دي.</text>
+  <text key="ender.config.json_encode_failed">د کنفونیکشن د JSON په توګه کوډ شوي نده.</text>
+  <text key="ender.config.yaml_extension_missing">د YAML تنظیم لپاره د PHP YAML تمدید اړتیا لري.</text>
+  <text key="ender.config.yaml_invalid">د YAML جوړښت غیرفعال دی.</text>
+  <text key="ender.config.yaml_encode_failed">د کنفیکشن د YAML په توګه کوډ شوي نده.</text>
+  <text key="ender.config.xml_root_invalid">د XML جوړولو له غیر فعال ریټ عنصر لري.</text>
+  <text key="ender.config.xml_extension_missing">د XML جوړولو لپاره د PHP DOM جوړولو اړتیا لري.</text>
+  <text key="ender.config.xml_invalid">د XML جوړښت نلري یا ناخوشایند دی.</text>
+  <text key="ender.config.xml_attributes_missing">د XML جوړښت د انټرنیټ د اړتیا وړ انټرنیټونه غیبت کوي.</text>
+  <text key="ender.config.xml_duplicate">د XML جوړښت د دوبله کلید شامل دي.</text>
+  <text key="ender.config.xml_integer_invalid">د XML جوړښت کلینر نلري.</text>
+  <text key="ender.config.xml_float_invalid">د XML جوړولو د decimal غیر فعال دی.</text>
+  <text key="ender.config.xml_boolean_invalid">د XML configuration boolean غیرفعال دی.</text>
+  <text key="ender.config.xml_type_unsupported">د XML جوړښت ډول د حمایت نه دی.</text>
+  <text key="ender.config.xml_encode_failed">د کنفونیکشن د XML په توګه کوډ شوي نده.</text>
+  <text key="ender.config.value_unsupported">د configuration ارزښت د حمایت نه دی.</text>
+  <text key="ender.config.path_invalid">د کنټرول پړاو غیرفعال دی.</text>
+  <text key="ender.config.values_invalid">د کنفورټونه د غیر مدعوم ډول ارزښت شامل دي.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.config.file_path_missing">Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Digg: Dig</text>
+  <text key="ender.config.file_unreadable">Configuration file saag ko.</text>
+  <text key="ender.config.read_failed">Configuration ko bi bi bi bi bi bi bi.</text>
+  <text key="ender.config.directory_unwritable">Configuration Directory ko bi bi bi bi.</text>
+  <text key="ender.config.temporary_create_failed">Digg bi bi bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.config.temporary_write_failed">Digg bi bi bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.config.replace_failed">Configuration file saag ko.</text>
+  <text key="ender.config.format_unsupported">Bu configuration format is no supported.</text>
+  <text key="ender.config.json_invalid">JSON konfiguri neel.</text>
+  <text key="ender.config.root_invalid">Konfiguration mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus mus</text>
+  <text key="ender.config.json_encode_failed">Konfiguration ko ko ko ko ko ko ko ko ko ko ko ko.</text>
+  <text key="ender.config.yaml_extension_missing">YAML konfigure, yaml yaml yaml yaml yaml.</text>
+  <text key="ender.config.yaml_invalid">YAML konfigure neel.</text>
+  <text key="ender.config.yaml_encode_failed">Konfiguration ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko ko</text>
+  <text key="ender.config.xml_root_invalid">XML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration, xML configuration.</text>
+  <text key="ender.config.xml_extension_missing">XML configuration.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.</text>
+  <text key="ender.config.xml_invalid">XML konfigure ci ci ci ci ci ci ci ci</text>
+  <text key="ender.config.xml_attributes_missing">XML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries, xML configuration entries.</text>
+  <text key="ender.config.xml_duplicate">XML konfigure ci-fi ci-fi.</text>
+  <text key="ender.config.xml_integer_invalid">XML configuration integer bi bi bi bi bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.config.xml_float_invalid">XML configuration decimal beeg.</text>
+  <text key="ender.config.xml_boolean_invalid">XML configuration boolean bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.config.xml_type_unsupported">XML configuration tiype is no supported.</text>
+  <text key="ender.config.xml_encode_failed">Konfiguration ko ko ko ko ko ko ko ko XML.</text>
+  <text key="ender.config.value_unsupported">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.config.path_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.config.values_invalid">Configuration-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni</text>
+</translations>

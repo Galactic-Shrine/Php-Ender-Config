@@ -132,7 +132,7 @@ final class ConfigRepository {
 
         if ($path === '' || preg_match('/\A[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\z/D', $path) !== 1) {
 
-            throw new ConfigException(sprintf('Invalid dotted configuration path: %s', $path));
+            throw ConfigException::ForPublicMessage('ender.config.path_invalid', 'The configuration path is invalid.', sprintf('Invalid dotted configuration path: %s', $path));
         }
 
         return explode('.', $path);
@@ -148,7 +148,7 @@ final class ConfigRepository {
             }
         } elseif ($value !== null && !is_scalar($value)) {
 
-            throw new ConfigException('Configuration must contain only arrays, scalars and null.');
+            throw ConfigException::ForPublicMessage('ender.config.values_invalid', 'The configuration contains an unsupported value type.', 'Configuration must contain only arrays, scalars and null.');
         }
     }
 
