@@ -1,40 +1,41 @@
-# Ender Config
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Ender Framework banner with silver lettering and a purple orbit" /></p>
 
-Composer name: `ender/config`. Namespace: `GalacticShrine\Ender\Config\`.
-Requires PHP 8.4+. No Symfony or Twig dependency.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender Config</h1>
 
-Provides a typed-in-practice `ConfigRepository` with nested dot-path access,
-`get`, `has`, `set`, `remove`, `merge`, `load` and `save`, backed by a
-`ConfigStoreInterface`.
+<p align="center"><strong>Short name</strong> Ender Config<br />
+<strong>Acronym</strong> G.S.E.C.F.<br />
+<strong>Language</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
+<strong>Repository</strong> Php-Ender-Config<br />
+<strong>Composer package</strong> ender/config</p>
 
-- `MemoryConfigStore`: tests, bootstrapping and ephemeral settings.
-- `FileConfigStore`: JSON, PHP; XML when `ext-dom` is installed; YAML when
-  `ext-yaml` is installed. Writes use a temporary file plus rename.
-- `ConfigRepository::merge()` recursively merges associative maps, but
-  **replaces lists** instead of merging list indices.
+<p align="center"><strong>English</strong> | <a href="README.fr.md">Français</a></p>
 
-```php
-$repository = new \GalacticShrine\Ender\Config\ConfigRepository();
-$store = new \GalacticShrine\Ender\Config\Storage\FileConfigStore(__DIR__ . '/config.json');
-$repository->load($store);
-$repository->set('app.debug', true);
-$repository->save($store);
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-805500?style=flat-square" alt="Status · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-BSD--3--Clause-21604A?style=flat-square" alt="License · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-The XML schema is a `<configuration>` element containing nested `<entry
-key="..." type="array|string|integer|float|boolean|null">` elements.
-YAML has no implicit fallback to Symfony YAML. You must install `ext-yaml` or
-implement an external adapter using `ConfigStoreInterface`.
+<p align="center">Ender Config organizes application settings and lets callers read or change nested values by path. Applications can replace the storage backend. <a href="GUIDE.md">Technical guide</a>. <strong>This project is in alpha and is not ready for production use.</strong></p>
 
-### Security
+<h2 align="center"><a name="contributors"></a>Contributors</h2>
 
-PHP config files run PHP code during loading and must be trusted. Do not accept
-configuration file paths or plugin-provided PHP config from untrusted users.
-File storage does not provide cross-process locking for database-like concurrent
-writes; consider a transactional backend for that use case.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-Config/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-Doctrine DBAL and its document store are available in the independent ender/doctrine-dbal package. The ender/storage-config bridge connects versioned stores to this configuration contract; neither is a required dependency of this component.
+<h2 align="center">License</h2>
 
-### Alpha.11 optional versioned storage
-
-The independent `ender/storage-config` bridge now adapts `ender/storage` (SQLite, JSON, MySQL, YAML) to this configuration contract, with stale-write rejection. Existing file/memory stores remain supported. This does not add an ORM or a required storage dependency to `ender/config`.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
